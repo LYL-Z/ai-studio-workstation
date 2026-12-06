@@ -1,0 +1,5 @@
+# 大文件与生成物不入库
+02-assets/fonts/
+02-assets/shot-*.png
+04-render/*.mp4
+05-qc/frame-*.png

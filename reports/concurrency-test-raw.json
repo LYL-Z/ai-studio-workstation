@@ -1,0 +1,42 @@
+﻿[
+    {
+        "test":  "dual-process-race",
+        "pass":  true,
+        "detail":  "exit=0,2"
+    },
+    {
+        "test":  "process-exit-keeps-lease",
+        "pass":  true,
+        "detail":  "third_exit=2"
+    },
+    {
+        "test":  "non-holder-release-refused",
+        "pass":  true,
+        "detail":  "exit=2"
+    },
+    {
+        "test":  "non-holder-renew-refused",
+        "pass":  true,
+        "detail":  "exit=2"
+    },
+    {
+        "test":  "holder-renew",
+        "pass":  true,
+        "detail":  "exit=0"
+    },
+    {
+        "test":  "holder-release",
+        "pass":  true,
+        "detail":  "exit=0"
+    },
+    {
+        "test":  "expired-lease-reclaimed",
+        "pass":  true,
+        "detail":  "take=0 old_renew=2"
+    },
+    {
+        "test":  "claim-dual-process",
+        "pass":  true,
+        "detail":  "exit=0,1"
+    }
+]

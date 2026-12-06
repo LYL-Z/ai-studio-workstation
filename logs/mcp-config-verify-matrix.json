@@ -1,0 +1,23 @@
+[
+  {
+    "server": "playwright",
+    "exit": 0,
+    "handshake": true,
+    "tools": 25,
+    "serverName": "Playwright"
+  },
+  {
+    "server": "ai-studio-fs",
+    "exit": 0,
+    "handshake": true,
+    "tools": 16,
+    "serverName": "secure-filesystem-server"
+  },
+  {
+    "server": "comfyui",
+    "exit": 0,
+    "handshake": true,
+    "tools": 41,
+    "serverName": "comfy-mcp"
+  }
+]

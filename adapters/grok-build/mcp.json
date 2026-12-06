@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ai-studio": {
+      "command": "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "args": [
+        "D:\\AI-Studio\\mcp-servers\\studio_mcp.py"
+      ]
+    }
+  }
+}

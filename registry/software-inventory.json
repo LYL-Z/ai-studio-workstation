@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-05T22:45:00-08:00",
+  "method": "本机命令实测；版本号取自 --version / 包元数据 / manifest.json",
+  "system": {
+    "os": "Windows 11 家庭版中文版",
+    "build": "26300",
+    "cpu": "Intel Core Ultra 9 290HX Plus",
+    "cores": 24,
+    "logical_processors": 24,
+    "ram_gb": 63.68,
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "vram_mib": 24463,
+    "nvidia_driver": "617.42",
+    "cuda_umd": "13.4",
+    "disk_c_free_gb": 12,
+    "disk_d_free_gb": 276
+  },
+  "runtimes": {
+    "python_workbuddy": "3.13.14",
+    "python_comfy_venv": "3.13.12",
+    "node": "22.23.4",
+    "npm": "10.9.9",
+    "git": "2.55.0.windows.3",
+    "java": "21.0.12",
+    "rustc": "installed (version not recorded)",
+    "ffmpeg": "8.1.1-full_build (GPLv3 build: --enable-gpl --enable-version3)",
+    "ffprobe": "8.1.1-full_build",
+    "blender": "5.2.2 LTS",
+    "comfyui_desktop": "v0.29.0-env1",
+    "comfyui_core": "v0.28.0 / commit 07642324",
+    "torch_in_comfy_venv": "2.12.1+cu130 (cuda available=true)",
+    "blender_mcp": "2.0.0 / mcp-for-blender 2.0.0 (D:/The Memory/_uv-tools)"
+  },
+  "observed_running_agents": [
+    {"agent": "doubao-personal", "process": "jianying-mcp", "version": "@capcut/jianying-mcp@0.8.96"},
+    {"agent": "doubao-work", "process": "jianying-mcp", "version": "@capcut/jianying-mcp@0.8.96"},
+    {"agent": "openclaw", "process": "gateway", "port": 18789}
+  ],
+  "not_installed": ["grok CLI", "jq", "wget", "make", "ImageMagick magick"],
+  "policy": "C 盘空间不足，所有新增依赖安装到 D:/AI-Studio，缓存目录显式重定向"
+}

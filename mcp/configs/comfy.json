@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ai-studio-comfy": {
+      "command": "D:/AI-Studio/tools/py-mcp/Scripts/comfy-mcp.exe",
+      "args": [],
+      "env": {
+        "COMFY_BIN": "D:/AI-Studio/tools/py-mcp/Scripts/comfy.exe",
+        "COMFY_MCP_ASSUME_CONSENT": "",
+        "DISABLE_TELEMETRY": "true",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

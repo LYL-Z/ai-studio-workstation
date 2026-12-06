@@ -1,0 +1,106 @@
+{
+  "label": "ai-studio-fs",
+  "command": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "D:\\AI-Studio\\mcp\\node_modules\\@modelcontextprotocol\\server-filesystem\\dist\\index.js",
+    "D:\\AI-Studio"
+  ],
+  "started_at": "2026-12-06T07:05:51Z",
+  "handshake_ok": true,
+  "protocol_version": "2025-06-18",
+  "server": {
+    "name": "secure-filesystem-server",
+    "version": "2.4.2"
+  },
+  "tools_ok": true,
+  "tool_count": 16,
+  "tools": [
+    {
+      "name": "read_file",
+      "description": "Read the complete contents of a file as text. DEPRECATED: Use read_text_file instead.",
+      "has_input_schema": true
+    },
+    {
+      "name": "read_text_file",
+      "description": "Read the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if th",
+      "has_input_schema": true
+    },
+    {
+      "name": "read_media_file",
+      "description": "Read a file and return it as a base64-encoded content block with its MIME type. Image and audio files are returned as image/audio content; a",
+      "has_input_schema": true
+    },
+    {
+      "name": "read_multiple_files",
+      "description": "Read the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare",
+      "has_input_schema": true
+    },
+    {
+      "name": "write_file",
+      "description": "Create a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without wa",
+      "has_input_schema": true
+    },
+    {
+      "name": "append_file",
+      "description": "Append text to the end of a file, creating the file if it does not exist. The existing content is never changed or replaced. The text is app",
+      "has_input_schema": true
+    },
+    {
+      "name": "edit_file",
+      "description": "Make line-based edits to a text file. Edits apply in order, each to the result of the ones before it, and each replaces the first match of i",
+      "has_input_schema": true
+    },
+    {
+      "name": "create_directory",
+      "description": "Create a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exist",
+      "has_input_schema": true
+    },
+    {
+      "name": "list_directory",
+      "description": "List the files and directories directly inside a path, each marked [FILE] or [DIR]. Use it to see what a directory contains; when you also n",
+      "has_input_schema": true
+    },
+    {
+      "name": "list_directory_with_sizes",
+      "description": "List the files and directories directly inside a path with each file's size, marked [FILE] or [DIR], sorted by name or by size, largest firs",
+      "has_input_schema": true
+    },
+    {
+      "name": "directory_tree",
+      "description": "Get a recursive tree view of files and directories as a JSON structure. Each entry includes 'name', 'type' (file/directory), and 'children' ",
+      "has_input_schema": true
+    },
+    {
+      "name": "move_file",
+      "description": "Move or rename files and directories. Can move files between directories and rename them in a single operation. If the destination exists, t",
+      "has_input_schema": true
+    },
+    {
+      "name": "copy_file",
+      "description": "Copy a file to a new location, without reading its content into the conversation. Copies one regular file, keeping its permissions and modif",
+      "has_input_schema": true
+    },
+    {
+      "name": "search_files",
+      "description": "Find files and directories by NAME, not by content: this tool never reads or searches inside files. It walks the tree under 'path' and match",
+      "has_input_schema": true
+    },
+    {
+      "name": "get_file_info",
+      "description": "Retrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, p",
+      "has_input_schema": true
+    },
+    {
+      "name": "list_allowed_directories",
+      "description": "Returns the list of directories that this server is allowed to access. Subdirectories within these allowed directories are also accessible. ",
+      "has_input_schema": true
+    }
+  ],
+  "error": null,
+  "stderr_tail": [
+    "Secure MCP Filesystem Server running on stdio",
+    "Effective allowed directories (from the command line):",
+    "  D:\\AI-Studio"
+  ],
+  "instructions": ""
+}

@@ -1,0 +1,51 @@
+{
+  "project": "AI-STUDIO / TEASER 001",
+  "file": "04-render/ai-studio-teaser-v0.1.mp4",
+  "generated_at": "2026-12-06T15:10:00+08:00",
+  "container": {
+    "duration_s": 22.0,
+    "size_bytes": 8719527,
+    "bit_rate_bps": 3170737
+  },
+  "video": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 528,
+    "duration_s": 22.0
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 1,
+    "duration_s": 22.0,
+    "integrated_lufs": -17.2,
+    "true_peak_dbfs": -8.5
+  },
+  "qc": {
+    "black_frames": 0,
+    "av_duration_delta_s": 0.0,
+    "subtitle_track": "burned-in",
+    "subtitle_language": "zh-CN",
+    "frame_samples": ["05-qc/frame-2.png", "05-qc/frame-10.png", "05-qc/frame-18.png", "05-qc/frame-21.png"]
+  },
+  "generation": {
+    "engine": "ComfyUI 0.30.1",
+    "torch": "2.12.1+cu130",
+    "gpu": "NVIDIA RTX 5090 Laptop 24463 MiB",
+    "template": "image_sdxl_simple",
+    "checkpoint": "sd_xl_base_1.0.safetensors",
+    "resolution": "1344x768",
+    "steps": 30,
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "cfg": 7,
+    "prompt_ids": [
+      "2595527b-8d44-4d21-af53-ab2d56b64db7",
+      "0c915d88-7265-4d67-83f8-f22f516bb55f",
+      "5f1c0998-ff26-4f25-8c46-07deccbb8462"
+    ]
+  },
+  "result": "PASS"
+}

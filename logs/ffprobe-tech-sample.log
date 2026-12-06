@@ -1,0 +1,32 @@
+$ C:\Users\Lenovo\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-8.1.1-full_build\bin\ffprobe.EXE -v error -show_entries format=duration,size,bit_rate:stream=codec_name,codec_type,width,height,avg_frame_rate,sample_rate,channels -of json D:\AI-Studio\projects\trailer-tech-sample\deliverables\ai-studio-signal-tech-sample.mp4
+
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "24/1"
+        },
+        {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "avg_frame_rate": "0/0"
+        }
+    ],
+    "format": {
+        "duration": "20.000000",
+        "size": "1813767",
+        "bit_rate": "725506"
+    }
+}
+

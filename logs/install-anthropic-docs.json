@@ -1,0 +1,199 @@
+
+T   skills 
+|
+|  Tip: use the --yes (-y) and --global (-g) flags to install without prompts.
+|
+•  Selected 9 skills: algorithmic-art, brand-guidelines, docx, frontend-design, pdf, pptx, theme-factory, web-artifacts-builder, xlsx
+
+|
+o  Installation Summary -------------------+
+|                                          |
+|                                          |
+|  Document Skills                         |
+|                                          |
+|  ~\.agents\skills\docx                   |
+|    universal: Codex                      |
+|    symlink → Grok Build, Claude Code     |
+|                                          |
+|  ~\.agents\skills\pdf                    |
+|    universal: Codex                      |
+|    symlink → Grok Build, Claude Code     |
+|                                          |
+|  ~\.agents\skills\pptx                   |
+|    universal: Codex                      |
+|    symlink → Grok Build, Claude Code     |
+|                                          |
+|  ~\.agents\skills\xlsx                   |
+|    universal: Codex                      |
+|    symlink → Grok Build, Claude Code     |
+|                                          |
+|  Example Skills                          |
+|                                          |
+|  ~\.agents\skills\algorithmic-art        |
+|    universal: Codex                      |
+|    symlink → Grok Build, Claude Code     |
+|                                          |
+|  ~\.agents\skills\brand-guidelines       |
+|    universal: Codex                      |
+|    symlink → Grok Build, Claude Code     |
+|                                          |
+|  ~\.agents\skills\frontend-design        |
+|    universal: Codex                      |
+|    symlink → Grok Build, Claude Code     |
+|                                          |
+|  ~\.agents\skills\theme-factory          |
+|    universal: Codex                      |
+|    symlink → Grok Build, Claude Code     |
+|                                          |
+|  ~\.agents\skills\web-artifacts-builder  |
+|    universal: Codex                      |
+|    symlink → Grok Build, Claude Code     |
+|                                          |
++------------------------------------------+
+
+[
+  {
+    "name": "algorithmic-art",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "4a85abfeaa09f2dd2c4b76c85d57b65f61dc10d55c3cca245989cee8897c2be5",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\algorithmic-art",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": null
+  },
+  {
+    "name": "brand-guidelines",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "10067cdd9be9cd5d97c741fc6e25830135afa0e11cc71e567b75763e26d08799",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\brand-guidelines",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": null
+  },
+  {
+    "name": "docx",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "20881307726dc87b9a1b0b2f9770ae869c2753081faedb5f89249d89a94e30a2",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\docx",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": null
+  },
+  {
+    "name": "frontend-design",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\frontend-design",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": null
+  },
+  {
+    "name": "pdf",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "c9c58ce1e1c334d4beb50dfe97aee27aee1d074aed17b3aa1df03b8982028200",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\pdf",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": null
+  },
+  {
+    "name": "pptx",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "e3c37c284de3a271a7e135d0cea5ead7cfaf002b83719d72e958963ccc5dd52f",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\pptx",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": null
+  },
+  {
+    "name": "theme-factory",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "f426a07c06316201360be19324f2689c5bd3ab2d1669848c9383c321efa4386f",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\theme-factory",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": null
+  },
+  {
+    "name": "web-artifacts-builder",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "7a081b86fd5068d3ca2c4d9c059956634feff65ccbf1c39c3d34a6e5d0971139",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\web-artifacts-builder",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": null
+  },
+  {
+    "name": "xlsx",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "5100b54957a73ce2cb55933b224a483793f5f71555a181f287f43f94a9c1e149",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\xlsx",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": null
+  }
+]

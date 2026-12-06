@@ -1,0 +1,547 @@
+
+T   skills 
+|
+|  Tip: use the --yes (-y) and --global (-g) flags to install without prompts.
+|
+•  Installing all 15 skills
+
+|
+o  Installation Summary ----------------------------+
+|                                                   |
+|  ~\.agents\skills\brainstorming                   |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\diagnosing-superpowers          |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\dispatching-parallel-agents     |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\executing-plans                 |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\finishing-a-development-branch  |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\receiving-code-review           |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\requesting-code-review          |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\subagent-driven-development     |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\systematic-debugging            |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\test-driven-development         |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\using-git-worktrees             |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\using-superpowers               |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\verification-before-completion  |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\writing-plans                   |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
+|  ~\.agents\skills\writing-skills                  |
+|    universal: Codex                               |
+|    symlink → Grok Build, Claude Code              |
+|                                                   |
++---------------------------------------------------+
+|
+o  Security Risk Assessments --------------------------------------------------+
+|                                                                              |
+|                                  Gen               Socket            Snyk    |
+|  brainstorming                   Safe              0 alerts          Low     |
+|  Risk                                                                        |
+|  diagnosing-superpowers          Safe              0 alerts          Med     |
+|  Risk                                                                        |
+|  dispatching-parallel-agents     Safe              0 alerts          Low     |
+|  Risk                                                                        |
+|  executing-plans                 Safe              0 alerts          Low     |
+|  Risk                                                                        |
+|  finishing-a-development-branch  Safe              0 alerts          Low     |
+|  Risk                                                                        |
+|  receiving-code-review           Safe              0 alerts          Med     |
+|  Risk                                                                        |
+|  requesting-code-review          Safe              0 alerts          Low     |
+|  Risk                                                                        |
+|  subagent-driven-development     Safe              0 alerts          Low     |
+|  Risk                                                                        |
+|  systematic-debugging            Med Risk          0 alerts          Low     |
+|  Risk                                                                        |
+|  test-driven-development         Safe              0 alerts          Low     |
+|  Risk                                                                        |
+|  using-git-worktrees             Safe              0 alerts          Low     |
+|  Risk                                                                        |
+|  using-superpowers               Med Risk          0 alerts          Low     |
+|  Risk                                                                        |
+|  verification-before-completion  Safe              0 alerts          Low     |
+|  Risk                                                                        |
+|  writing-plans                   Safe              0 alerts          Low     |
+|  Risk                                                                        |
+|  writing-skills                  Med Risk          0 alerts          Low     |
+|  Risk                                                                        |
+|                                                                              |
+|  Review before installing:                                                   |
+|  diagnosing-superpowers · Snyk · WARN · MEDIUM                               |
+|    Risk: MEDIUM · 1 issue                                                    |
+|    Review:                                                                   |
+|  https://skills.sh/obra/superpowers/diagnosing-superpowers/security/snyk     |
+|  receiving-code-review · Snyk · WARN · MEDIUM                                |
+|    Risk: MEDIUM · 1 issue                                                    |
+|    Review:                                                                   |
+|  https://skills.sh/obra/superpowers/receiving-code-review/security/snyk      |
+|  systematic-debugging · Gen Agent Trust Hub · WARN · MEDIUM · COMMAND        |
+|  EXECUTION, INDIRECT PROMPT INJECTION                                        |
+|    The skill provides debugging methodologies and a shell script for         |
+|  identifying                                                                 |
+|    problematic tests. A vulnerability in the shell script could allow for    |
+|  command injection                                                           |
+|    if an untrusted search pattern is provided.                               |
+|    Review: https://skills.sh/obra/superpowers/systematic-debugging/security  |
+|  /agent-trust-hub                                                            |
+|  using-superpowers · Gen Agent Trust Hub · WARN · MEDIUM · PROMPT            |
+|  INJECTION, PERSISTENCE, INDIRECT PROMPT INJECTION                           |
+|    The skill uses imperative framing and aggressive instructions to force    |
+|  the agent to                                                                |
+|    prioritize skill invocation over its own internal reasoning and safety    |
+|  filters. It also                                                            |
+|    provides instructions for modifying local configuration files to enable   |
+|  specific                                                                    |
+|    platform features.                                                        |
+|    Review: https://skills.sh/obra/superpowers/using-superpowers/security/ag  |
+|  ent-trust-hub                                                               |
+|  writing-skills · Gen Agent Trust Hub · WARN · MEDIUM · COMMAND EXECUTION,   |
+|  DYNAMIC EXECUTION, PROMPT INJECTION, INDIRECT PROMPT INJECTION              |
+|    This skill provides a comprehensive framework for creating and testing    |
+|  AI agent skills                                                             |
+|    using a Test-Driven Development (TDD) approach. It includes utilities     |
+|  for rendering                                                               |
+|    Graphviz diagrams and methodologies for ensuring agent compliance         |
+|  through the use of                                                          |
+|    psychological persuasion principles. Security considerations include the  |
+|   dynamic                                                                    |
+|    execution of external commands and the use of instructional patterns      |
+|  designed to                                                                 |
+|    override agent reasoning processes.                                       |
+|    Review:                                                                   |
+|  https://skills.sh/obra/superpowers/writing-skills/security/agent-trust-hub  |
+|                                                                              |
+|  Details: https://skills.sh/obra/superpowers                                 |
+|                                                                              |
++------------------------------------------------------------------------------+
+
+[
+  {
+    "name": "brainstorming",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "a7424777b7f81e3eb9b4556d29fe233553736d8255780d3e1feea190fef61fef",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\brainstorming",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "diagnosing-superpowers",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "44d0295c3d59d6418f80c96e40d8e7b7ece99513ab6e63e5d04b1cf87cc5bbab",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\diagnosing-superpowers",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 1 issue",
+          "reviewUrl": "https://skills.sh/obra/superpowers/diagnosing-superpowers/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "dispatching-parallel-agents",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "d799e464fdfb0edc80b3b7ad7cce03e64ee07fc5db231c988688a81438503659",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\dispatching-parallel-agents",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "executing-plans",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "58b364f6e3f64602c7cfd0b34ceaad9de95d41fe7e4b46b274843ba19fc01ccc",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\executing-plans",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "finishing-a-development-branch",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "7e24d821d45b8f10773edd9f1a4be2fac90eedae4f8fc8e70e34e27e44d3f3c0",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\finishing-a-development-branch",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "receiving-code-review",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "528d336858d6f7d22cfcb887a249409ce682cb7d37a939cb15a82f2576a35876",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\receiving-code-review",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 1 issue",
+          "reviewUrl": "https://skills.sh/obra/superpowers/receiving-code-review/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "requesting-code-review",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "32bcc25e8c3315d0150f646ee0067c9d4bfbc7719c34012db9c202e17cce8a14",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\requesting-code-review",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "subagent-driven-development",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "da0ad5e635b6ff70c2b6dbf25e51ae6ca1cad6beebfc61a791195675468c492e",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\subagent-driven-development",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "systematic-debugging",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "79ff0583175346e39431b0dc713b223edd1bd7a7ea2b6c8b78b2fb9a3fed6782",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\systematic-debugging",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "medium",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Gen Agent Trust Hub",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "The skill provides debugging methodologies and a shell script for identifying problematic tests. A vulnerability in the shell script could allow for command injection if an untrusted search pattern is provided.",
+          "categories": [
+            "COMMAND_EXECUTION",
+            "INDIRECT_PROMPT_INJECTION"
+          ],
+          "reviewUrl": "https://skills.sh/obra/superpowers/systematic-debugging/security/agent-trust-hub"
+        }
+      ],
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "test-driven-development",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "2782702b2cf69ace085ed30d067b6f8bfd2d777ad51770fc5bdae9cb5c1b5c04",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\test-driven-development",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "using-git-worktrees",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "b69324cb5e5ba5b846fc2ae2811616008dc6f19858245100e472713190d4c9e4",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\using-git-worktrees",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "using-superpowers",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "6a9104fac7e16c3cec2bc118943aefd331cac35b4cfabd427cea4dc16337c6a5",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\using-superpowers",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "medium",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Gen Agent Trust Hub",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "The skill uses imperative framing and aggressive instructions to force the agent to prioritize skill invocation over its own internal reasoning and safety filters. It also provides instructions for modifying local configuration files to enable specific platform features.",
+          "categories": [
+            "PROMPT_INJECTION",
+            "PERSISTENCE",
+            "INDIRECT_PROMPT_INJECTION"
+          ],
+          "reviewUrl": "https://skills.sh/obra/superpowers/using-superpowers/security/agent-trust-hub"
+        }
+      ],
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "verification-before-completion",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "09b0e3a4689c1c38a3b8fc6ef57a1d4165aa33c0013d546dbde9dd348941a319",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\verification-before-completion",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "writing-plans",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "ef082ddb5354d736059397133b3682e8a0c85c57906affe47c9da354cbb7c91e",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\writing-plans",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  },
+  {
+    "name": "writing-skills",
+    "status": "installed",
+    "source": "obra/superpowers",
+    "ref": null,
+    "hash": "50d87a4c2c6a9d60156ccfdbe844e0a11678968157e494a8a8c02377c273483a",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\writing-skills",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "medium",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Gen Agent Trust Hub",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "This skill provides a comprehensive framework for creating and testing AI agent skills using a Test-Driven Development (TDD) approach. It includes utilities for rendering Graphviz diagrams and methodologies for ensuring agent compliance through the use of psychological persuasion principles. Security considerations include the dynamic execution of external commands and the use of instructional patterns designed to override agent reasoning processes.",
+          "categories": [
+            "COMMAND_EXECUTION",
+            "DYNAMIC_EXECUTION",
+            "PROMPT_INJECTION",
+            "INDIRECT_PROMPT_INJECTION"
+          ],
+          "reviewUrl": "https://skills.sh/obra/superpowers/writing-skills/security/agent-trust-hub"
+        }
+      ],
+      "details": "https://skills.sh/obra/superpowers"
+    }
+  }
+]

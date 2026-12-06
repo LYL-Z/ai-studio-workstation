@@ -1,0 +1,22 @@
+$ C:\Users\Lenovo\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-8.1.1-full_build\bin\ffmpeg.EXE -y -hide_banner -i D:\AI-Studio\projects\trailer-tech-sample\frames\frame_0096.png D:\AI-Studio\projects\trailer-tech-sample\stills\frame-0096.jpg
+
+
+Input #0, png_pipe, from 'D:\AI-Studio\projects\trailer-tech-sample\frames\frame_0096.png':
+  Duration: N/A, bitrate: N/A
+  Stream #0:0: Video: png, rgb24(pc, gbr/bt709/iec61966-2-1), 1920x1080 [SAR 2834:2834 DAR 16:9], 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (png (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+Output #0, image2, to 'D:\AI-Studio\projects\trailer-tech-sample\stills\frame-0096.jpg':
+  Metadata:
+    encoder         : Lavf62.12.101
+  Stream #0:0: Video: mjpeg, yuv444p(pc, unknown/bt709/iec61966-2-1, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 25 fps, 25 tbn
+    Metadata:
+      encoder         : Lavc62.28.101 mjpeg
+    Side data:
+      EXIF metadata: (54 bytes)
+      CPB properties: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[image2 @ 000002c87af0a4c0] The specified filename 'D:\AI-Studio\projects\trailer-tech-sample\stills\frame-0096.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 000002c87af0a4c0] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[out#0/image2 @ 000002c87af29100] video:42KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.0 q=3.7 Lsize=N/A time=00:00:00.04 bitrate=N/A speed=1.53x elapsed=0:00:00.02    

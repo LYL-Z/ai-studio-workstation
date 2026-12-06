@@ -1,0 +1,30 @@
+START 2026-12-05T22:48:51.4941073-08:00
+[INFO] setup plugin alembic.autogenerate.schemas
+[INFO] setup plugin alembic.autogenerate.tables
+[INFO] setup plugin alembic.autogenerate.types
+[INFO] setup plugin alembic.autogenerate.constraints
+[INFO] setup plugin alembic.autogenerate.defaults
+[INFO] setup plugin alembic.autogenerate.comments
+[WARNING] Failed to detect Torch version
+[WARNING] Could not autodetect AIMDO implementation, assuming Nvidia
+[INFO] Adding extra search path checkpoints D:\Jiuxiao-Lab\Models\checkpoints
+[INFO] Adding extra search path controlnet D:\Jiuxiao-Lab\Models\controlnet
+[INFO] Adding extra search path vae D:\Jiuxiao-Lab\Models\vae
+[INFO] Adding extra search path upscale_models D:\Jiuxiao-Lab\Models\upscale_models
+[INFO] Adding extra search path diffusion_models D:\Jiuxiao-Lab\Models\diffusion_models
+[INFO] Adding extra search path text_encoders D:\Jiuxiao-Lab\Models\text_encoders
+[INFO] Adding extra search path clip D:\Jiuxiao-Lab\Models\text_encoders
+[INFO] Adding extra search path loras D:\Jiuxiao-Lab\Models\loras
+[INFO] Adding extra search path depth D:\Jiuxiao-Lab\Models\depth
+[INFO] Adding extra search path controlnet D:\AI_Models\controlnet
+[INFO] Adding extra search path diffusion_models D:\AI_Models\diffusion_models
+[INFO] Adding extra search path text_encoders D:\AI_Models\text_encoders
+[INFO] Adding extra search path vae D:\AI_Models\vae
+[INFO] Adding extra search path upscale_models D:\AI_Models\upscale_models
+Traceback (most recent call last):
+  File "D:\ComfyUI\ComfyUI\main.py", line 237, in <module>
+    import comfy.utils
+  File "D:\ComfyUI\ComfyUI\comfy\utils.py", line 20, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+EXIT 1 2026-12-05T22:49:02.5586635-08:00

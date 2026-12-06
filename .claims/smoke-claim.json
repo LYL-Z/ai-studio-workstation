@@ -1,0 +1,11 @@
+{
+  "task_id": "smoke-claim",
+  "agent_id": "workbuddy",
+  "claimed_at": 1796539946.3863208,
+  "expires_at": 1796543546.3863208,
+  "scope": [
+    "test-video/storyboard.json"
+  ],
+  "status": "done",
+  "released_at": 1796539947.4248536
+}

@@ -1,0 +1,36 @@
+{
+  "title": "AI-STUDIO 能力矩阵 · 测试预告片",
+  "agent_id": "workbuddy",
+  "created_at": "2026-12-05T22:49:00-08:00",
+  "spec": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "shot_duration_sec": 4.0,
+    "transition_sec": 0.5,
+    "shot_count": 8,
+    "expected_duration_sec": 28.5,
+    "audio_lufs_target": -16.0,
+    "true_peak_max_dbtp": -1.5
+  },
+  "fact_basis": "所有文字均来自本机实测或本次研究结论；无虚构人物、无第一人称记忆、无收费 API 生成画面。",
+  "shots": [
+    {"id": 1, "title": "AI / STUDIO", "subtitle": "四套 Agent · 一座共享工作站", "source": "gradients=s=1920x1080:c0=0x060B18:c1=0x163A5F:speed=0.02", "colors": ["#060B18", "#163A5F"]},
+    {"id": 2, "title": "TOOL ECOSYSTEM", "subtitle": "Skills · MCP · CLI · 专家团", "source": "life=s=1920x1080:mold=10:r=30:ratio=0.12:death_color=0x06101F:life_color=0x35C4F0", "colors": ["#06101F", "#35C4F0"]},
+    {"id": 3, "title": "RTX 5090", "subtitle": "24 GB 显存 · CUDA 13.4 · 本地推理", "source": "mandelbrot=s=960x540:rate=30,scale=1920:1080", "colors": ["#000000", "#4CC9F0"]},
+    {"id": 4, "title": "MCP HANDSHAKE", "subtitle": "Playwright 25 工具 · Comfy 41 工具", "source": "cellauto=s=1920x1080:rule=110:scroll=1,eq=brightness=0.08:contrast=1.25", "colors": ["#080C18", "#7BDFF2"]},
+    {"id": 5, "title": "LOCAL GENERATION", "subtitle": "ComfyUI v0.28 · torch 2.12.1+cu130", "source": "gradients=s=1920x1080:c0=0x1A0B2E:c1=0x6A2C8F:speed=0.015", "colors": ["#1A0B2E", "#6A2C8F"]},
+    {"id": 6, "title": "POST PRODUCTION", "subtitle": "FFmpeg 8.1.1 · NVENC · libass · libvmaf", "source": "color=c=0x0A0F1E:s=1920x1080,noise=alls=8:allf=t,eq=brightness=0.02", "colors": ["#0A0F1E", "#9AA7B8"]},
+    {"id": 7, "title": "ZERO PAID API", "subtitle": "全本地 · 可复现 · 无凭证消耗", "source": "gradients=s=1920x1080:c0=0x04201F:c1=0x0F7A6B:speed=0.02", "colors": ["#04201F", "#0F7A6B"]},
+    {"id": 8, "title": "VERIFY / 2026", "subtitle": "真实产物 · 量化质检 · 版本留痕", "source": "gradients=s=1920x1080:c0=0x05070D:c1=0x2B3E63:speed=0.008", "colors": ["#05070D", "#2B3E63"]}
+  ],
+  "subtitles": [
+    {"start": 0.6, "end": 3.4, "text": "四套 Agent，共享一座本机工作站"},
+    {"start": 4.2, "end": 7.2, "text": "技能、MCP、CLI 与专家能力统一登记"},
+    {"start": 7.9, "end": 10.8, "text": "RTX 5090 24GB，本地推理不出本机"},
+    {"start": 11.4, "end": 14.3, "text": "两次真实 MCP 握手：25 + 41 个工具"},
+    {"start": 14.9, "end": 17.8, "text": "ComfyUI 与 PyTorch CUDA 环境已就绪"},
+    {"start": 18.4, "end": 21.3, "text": "从分镜、字幕、配乐到渲染的全链路"},
+    {"start": 21.9, "end": 24.8, "text": "全程本地生成，未消耗任何收费额度"},
+    {"start": 25.4, "end": 28.2, "text": "成片必须经量化质检，不达标不算交付"}
+  ]
+}

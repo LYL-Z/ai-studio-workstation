@@ -1,0 +1,16 @@
+{
+  "id": "trailer-tech-sample",
+  "title": "SIGNAL 20 second technical sample",
+  "details": "Blender Workbench frames, FFmpeg grade, procedural mix, OTIO timeline.",
+  "depends_on": [],
+  "outputs": [],
+  "status": "done",
+  "owner": "grok-build",
+  "claimed_at": "2026-12-06T07:11:51.688892+00:00",
+  "lease_expires": "2026-12-06T09:11:51.688892+00:00",
+  "result": {
+    "qc_passed": true,
+    "output": "D:\\AI-Studio\\projects\\trailer-tech-sample\\deliverables\\ai-studio-signal-tech-sample.mp4"
+  },
+  "updated_at": "2026-12-06T07:11:51.700640+00:00"
+}

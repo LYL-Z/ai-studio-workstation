@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ai-studio-filesystem": {
+      "command": "C:/Program Files/nodejs/node.exe",
+      "args": [
+        "D:/AI-Studio/mcp/node_modules/@modelcontextprotocol/server-filesystem/dist/index.js",
+        "D:/AI-Studio",
+        "D:/Jensenhuang"
+      ]
+    }
+  }
+}

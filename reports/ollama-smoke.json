@@ -1,0 +1,16 @@
+{
+  "measured_at": "2026-12-06T07:11:52.098581+00:00",
+  "status": "CONDITIONAL",
+  "model": "qwen2.5:32b",
+  "reason": "free VRAM is 6106 MB; this smoke test requires 20000 MB so a 19 GB Q4 weight is not loaded over the desktop session",
+  "gpu": {
+    "available": true,
+    "name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "memory_used_mb": 18357,
+    "memory_total_mb": 24463,
+    "memory_free_mb": 6106,
+    "utilization_gpu": 2,
+    "driver_version": "617.42"
+  },
+  "generation": null
+}

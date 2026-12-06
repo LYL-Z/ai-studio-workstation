@@ -1,0 +1,57 @@
+{
+  "probe": "mcp_handshake.py",
+  "name": "playwright-mcp",
+  "command": [
+    "C:/Users/Lenovo/.workbuddy/binaries/node/versions/22.23.4-6/node.exe",
+    "D:/AI-Studio/tools/playwright-mcp-local/node_modules/@playwright/mcp/cli.js",
+    "--browser",
+    "chrome"
+  ],
+  "started_at": "2026-12-05T22:47:48",
+  "returncode": 0,
+  "stdout_bytes": 21428,
+  "stderr_tail": "",
+  "jsonrpc_messages": 2,
+  "initialize": {
+    "protocolVersion": "2025-06-18",
+    "serverInfo": {
+      "name": "Playwright",
+      "version": "1.66.0-alpha-2026-11-18"
+    },
+    "capabilities": {
+      "tools": {
+        "listChanged": true
+      }
+    }
+  },
+  "tools_count": 25,
+  "tools": [
+    "browser_click",
+    "browser_close",
+    "browser_console_messages",
+    "browser_drag",
+    "browser_drop",
+    "browser_emulate_media",
+    "browser_evaluate",
+    "browser_file_upload",
+    "browser_fill_form",
+    "browser_find",
+    "browser_handle_dialog",
+    "browser_hover",
+    "browser_navigate",
+    "browser_navigate_back",
+    "browser_network_request",
+    "browser_network_requests",
+    "browser_press_key",
+    "browser_resize",
+    "browser_run_code_unsafe",
+    "browser_select_option",
+    "browser_snapshot",
+    "browser_tabs",
+    "browser_take_screenshot",
+    "browser_type",
+    "browser_wait_for"
+  ],
+  "handshake_ok": true,
+  "elapsed_sec": 0.41
+}

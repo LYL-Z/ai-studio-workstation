@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "ai-studio-filesystem": {
+      "command": "C:/Users/Lenovo/.workbuddy/binaries/node/versions/22.23.4-6/node.exe",
+      "args": [
+        "D:/AI-Studio/mcp/node_modules/@modelcontextprotocol/server-filesystem/dist/index.js",
+        "D:/AI-Studio",
+        "D:/Jensenhuang"
+      ]
+    },
+    "ai-studio-playwright": {
+      "command": "C:/Users/Lenovo/.workbuddy/binaries/node/versions/22.23.4-6/node.exe",
+      "args": [
+        "D:/AI-Studio/tools/playwright-mcp-local/node_modules/@playwright/mcp/cli.js",
+        "--headless",
+        "--browser",
+        "chrome"
+      ]
+    },
+    "ai-studio-comfy": {
+      "command": "D:/AI-Studio/tools/py-mcp/Scripts/comfy-mcp.exe",
+      "args": [],
+      "env": {
+        "COMFY_BIN": "D:/AI-Studio/tools/py-mcp/Scripts/comfy.exe",
+        "DISABLE_TELEMETRY": "true",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

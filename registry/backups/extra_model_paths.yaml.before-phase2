@@ -1,0 +1,22 @@
+# JX-VISION-02 / E1 - ComfyUI shared model roots
+# Consumed by ComfyUI via  --extra-model-paths-config <this file>
+# Only verified, hash-checked weights are exposed here.
+jiuxiao_lab:
+  base_path: D:/Jiuxiao-Lab/Models
+  checkpoints: checkpoints
+  controlnet: controlnet
+  vae: vae
+  upscale_models: upscale_models
+  diffusion_models: diffusion_models
+  text_encoders: text_encoders
+  clip: text_encoders
+  loras: loras
+  depth: depth
+
+jiuxiao_verified_disk:
+  base_path: D:/AI_Models
+  controlnet: controlnet
+  diffusion_models: diffusion_models
+  text_encoders: text_encoders
+  vae: vae
+  upscale_models: upscale_models

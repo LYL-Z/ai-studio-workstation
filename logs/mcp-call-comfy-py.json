@@ -1,0 +1,24 @@
+{
+  "name": "comfy-py",
+  "executable": "D:\\AI-Studio\\tools\\py-mcp\\Scripts\\comfy-mcp.exe",
+  "elapsedMs": 11215,
+  "results": [
+    {
+      "tool": "server_info",
+      "args": {},
+      "isError": null,
+      "text": null,
+      "structuredContent": null,
+      "error": null
+    },
+    {
+      "tool": "system_stats",
+      "args": {},
+      "isError": null,
+      "text": null,
+      "structuredContent": null,
+      "error": null
+    }
+  ],
+  "stderr": ""
+}

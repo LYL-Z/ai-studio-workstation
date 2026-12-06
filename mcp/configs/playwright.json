@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "ai-studio-playwright": {
+      "command": "C:/Program Files/nodejs/node.exe",
+      "args": [
+        "D:/AI-Studio/tools/playwright-mcp-local/node_modules/@playwright/mcp/cli.js",
+        "--headless",
+        "--browser",
+        "chrome"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": "ai-studio-doubao-work-20261206",
+  "agent_id": "doubao-work",
+  "claimed_at": 1796540922.92214,
+  "expires_at": 1796562522.92214,
+  "scope": [
+    "projects/test-trailer",
+    "mcp/configs",
+    "reports/BASELINE-doubao-work-2026-12-06.md",
+    "registry/agents-inventory-doubao-work.md"
+  ],
+  "status": "done",
+  "released_at": 1796541351.9040983
+}

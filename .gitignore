@@ -1,0 +1,20 @@
+# caches, virtualenvs, and package installs (reproducible, too large, and GitHub rejects files over 100 MB)
+.cache/
+runtimes/
+tools/py-mcp/
+tools/venv/
+tools/**/venv/
+**/.venv/
+tools/playwright-mcp-local/node_modules/
+mcp/node_modules/
+mcp/.playwright-mcp/
+node_modules/
+__pycache__/
+*.pyc
+**/ffmpeg-win-x86_64-v9.0.2.exe
+
+# upstream clones already have their own public repositories and nested .git directories
+skill-src/
+
+# copies of local client configs; may contain tokens
+registry/backups/*.bak

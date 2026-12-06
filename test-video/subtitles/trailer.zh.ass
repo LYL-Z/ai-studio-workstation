@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Noto Sans SC,46,&H00FFFFFF,&H000000FF,&H00101820,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,120,120,70,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.60,0:00:03.40,Default,,0,0,0,,四套 Agent，共享一座本机工作站
+Dialogue: 0,0:00:04.20,0:00:07.20,Default,,0,0,0,,技能、MCP、CLI 与专家能力统一登记
+Dialogue: 0,0:00:07.90,0:00:10.80,Default,,0,0,0,,RTX 5090 24GB，本地推理不出本机
+Dialogue: 0,0:00:11.40,0:00:14.30,Default,,0,0,0,,两次真实 MCP 握手：25 + 41 个工具
+Dialogue: 0,0:00:14.90,0:00:17.80,Default,,0,0,0,,ComfyUI 与 PyTorch CUDA 环境已就绪
+Dialogue: 0,0:00:18.40,0:00:21.30,Default,,0,0,0,,从分镜、字幕、配乐到渲染的全链路
+Dialogue: 0,0:00:21.90,0:00:24.80,Default,,0,0,0,,全程本地生成，未消耗任何收费额度
+Dialogue: 0,0:00:25.40,0:00:28.20,Default,,0,0,0,,成片必须经量化质检，不达标不算交付

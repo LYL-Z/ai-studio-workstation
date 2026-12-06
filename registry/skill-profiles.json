@@ -1,0 +1,32 @@
+{
+  "$comment": "Skill profiles drive link-store-skills.ps1. Only names that exist in the canonical store are linked; unknown names are reported, never invented.",
+  "video": [
+    "cinematic-shot-direction", "storyboard-previsualization", "trailer-editor",
+    "film-editor", "narrative-film", "pacing", "j-l-cuts", "speed-ramps",
+    "colour-grade", "colourist", "camera-motion", "titles", "motion-designer",
+    "motion-graphics", "editing-glossary", "character-designer",
+    "music-bed", "sound-designer", "audio-ducking", "audio-cleanup",
+    "audio-mixing-mastering", "beat-sync",
+    "caption-styling", "embedded-captions",
+    "media-use", "video-use", "general-video", "reverse-any-video",
+    "explainer-video-production", "music-video-production", "talking-head-recut",
+    "video-generation-gateways",
+    "hyperframes", "hyperframes-cli", "hyperframes-registry",
+    "remotion-best-practices", "remotion-create", "remotion-markup", "remotion-render",
+    "remotion-studio", "remotion-captions", "remotion-multimedia", "remotion-elements",
+    "remotion-maps", "remotion-interactivity", "remotion-saas", "remotion-docs",
+    "remotion-license", "remotion-upgrade", "remotion-to-hyperframes"
+  ],
+  "dev": [
+    "brainstorming", "writing-plans", "test-driven-development",
+    "subagent-driven-development", "systematic-debugging",
+    "verification-before-completion", "receiving-code-review", "requesting-code-review",
+    "using-git-worktrees", "using-superpowers",
+    "create-skill", "create-subagent", "find-skills", "mcp-builder", "webapp-testing"
+  ],
+  "docs": [
+    "docx", "pdf", "pptx", "xlsx", "doc-coauthoring", "canvas-design",
+    "brand-guidelines", "frontend-design", "theme-factory", "web-artifacts-builder",
+    "algorithmic-art", "skill-creator"
+  ]
+}

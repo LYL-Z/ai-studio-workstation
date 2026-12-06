@@ -1,0 +1,4 @@
+file 'D:\AI-Studio\outputs\doubao\film\build\s1_slate.mp4'
+file 'D:\AI-Studio\outputs\doubao\film\build\s2_wan.mp4'
+file 'D:\AI-Studio\outputs\doubao\film\build\s3_stats.mp4'
+file 'D:\AI-Studio\outputs\doubao\film\build\s4_end.mp4'

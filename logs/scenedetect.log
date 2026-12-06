@@ -1,0 +1,4 @@
+$ D:\AI-Studio\runtimes\py312\Scripts\python.exe D:\AI-Studio\projects\trailer-tech-sample\detect_scenes.py D:\AI-Studio\projects\trailer-tech-sample\deliverables\ai-studio-signal-tech-sample.mp4
+
+{"scene_count": 0}
+

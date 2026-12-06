@@ -1,0 +1,22 @@
+{
+  "title": "SIGNAL",
+  "purpose": "technical sample of the local picture, edit, grade, mix, and encode path",
+  "picture_source": "blender-workbench+ffmpeg",
+  "not_included": [
+    "no paid image or video API",
+    "no ComfyUI generation",
+    "no speech synthesis",
+    "soundtrack is a procedural drone, not a downloaded music model"
+  ],
+  "shot": {
+    "lens_mm": 35,
+    "sensor_width_mm": 36,
+    "fps": 24,
+    "resolution": "1920x1080",
+    "exhibition_aspect": "2.39:1 letterbox inside 16:9",
+    "duration_seconds": 20.0,
+    "animated_frames": 192,
+    "hold_seconds": 12
+  },
+  "created_at": "2026-12-06T07:07:23.598431+00:00"
+}

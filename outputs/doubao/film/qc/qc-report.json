@@ -1,0 +1,119 @@
+{
+  "ok": true,
+  "film": "D:\\AI-Studio\\outputs\\doubao\\film\\deliver\\AI-STUDIO_teaser_1080p24.mp4",
+  "bytes": 14251213,
+  "megabytes": 14.25,
+  "duration_s": 12.416,
+  "video": {
+    "codec_name": "h264",
+    "profile": "Main",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "bit_rate": "8991076"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "bit_rate": "184325"
+  },
+  "loudness": {
+    "integrated_lufs": -16.1,
+    "lra_lu": 4.7,
+    "true_peak_dbfs": -8.7
+  },
+  "black_intervals": [],
+  "checks": [
+    {
+      "check": "width",
+      "actual": 1920,
+      "target": 1920,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "height",
+      "actual": 1080,
+      "target": 1080,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "fps",
+      "actual": 24.0,
+      "target": 24.0,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "vcodec",
+      "actual": "h264",
+      "target": "h264",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "pix_fmt",
+      "actual": "yuv420p",
+      "target": null,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "acodec",
+      "actual": "aac",
+      "target": "aac",
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "duration_s",
+      "actual": 12.416,
+      "target": null,
+      "pass": true,
+      "note": "teaser length window"
+    },
+    {
+      "check": "loudness_lufs",
+      "actual": -16.1,
+      "target": -16.0,
+      "pass": true,
+      "note": ""
+    },
+    {
+      "check": "true_peak_dbfs",
+      "actual": -8.7,
+      "target": null,
+      "pass": true,
+      "note": "must stay under -1 dBFS to avoid clipping on playback"
+    },
+    {
+      "check": "unintended_black",
+      "actual": 0,
+      "target": null,
+      "pass": true,
+      "note": "no fully black interval >= 100 ms is expected; plates are tinted, not black"
+    }
+  ],
+  "all_pass": true,
+  "stills": [
+    {
+      "t": 1.9,
+      "file": "D:\\AI-Studio\\outputs\\doubao\\film\\qc\\verify_1p9.jpg"
+    },
+    {
+      "t": 4.6,
+      "file": "D:\\AI-Studio\\outputs\\doubao\\film\\qc\\verify_4p6.jpg"
+    },
+    {
+      "t": 8.2,
+      "file": "D:\\AI-Studio\\outputs\\doubao\\film\\qc\\verify_8p2.jpg"
+    },
+    {
+      "t": 11.2,
+      "file": "D:\\AI-Studio\\outputs\\doubao\\film\\qc\\verify_11p2.jpg"
+    }
+  ]
+}

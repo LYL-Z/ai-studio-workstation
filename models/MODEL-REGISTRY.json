@@ -1,0 +1,41 @@
+{
+  "measured_at": "2026-12-06T07:55:00Z",
+  "inference_this_phase": false,
+  "models": [
+    {
+      "id": "sdxl-1.0",
+      "path": "D:\\Jiuxiao-Lab\\Models\\checkpoints\\sd_xl_base_1.0.safetensors",
+      "bytes": 6944357376,
+      "listed_by_unetloader": false,
+      "note": "Checkpoint slot, not UNETLoader. File size remeasured as 6.46 GB. Generation not rerun."
+    },
+    {
+      "id": "wan2.1-t2v-1.3b-fp16",
+      "path": "D:\\AI_Models\\diffusion_models\\wan2.1_t2v_1.3B_fp16.safetensors",
+      "bytes": 2834677760,
+      "listed_by_unetloader": true,
+      "companions": [
+        "D:\\AI_Models\\vae\\wan_2.1_vae.safetensors",
+        "D:\\AI_Models\\text_encoders\\umt5_xxl_fp8_e4m3fn_scaled.safetensors"
+      ]
+    },
+    {
+      "id": "qwen-image-2512-fp8",
+      "path": "D:\\Jiuxiao-Lab\\Models\\ComfyUI\\diffusion_models\\qwen_image_2512_fp8_e4m3fn.safetensors",
+      "bytes": 20435484672,
+      "listed_by_unetloader": true,
+      "blocker": "Lightning 4-step LoRA file not present. Standard path is now visible."
+    },
+    {
+      "id": "qwen-image-edit-2511",
+      "path": "D:\\Jiuxiao-Lab\\Models\\ComfyUI\\diffusion_models\\qwen_image_edit_2511_fp8mixed.safetensors",
+      "bytes": 20531904512,
+      "listed_by_unetloader": true
+    },
+    {
+      "id": "flux-2-klein-4b-fp8",
+      "listed_by_unetloader": true,
+      "note": "Name returned by the live server. Generation not run."
+    }
+  ]
+}

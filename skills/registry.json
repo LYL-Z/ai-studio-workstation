@@ -1,0 +1,29 @@
+{
+  "generated_from": "first-party files written for this workstation",
+  "skills": [
+    {
+      "id": "ai-studio-coordinator",
+      "path": "D:\\AI-Studio\\skills\\ai-studio-coordinator\\SKILL.md",
+      "status": "INSTALLED",
+      "note": "File is on disk. A future Grok session can read it. This session did not hot-load it as a new product skill."
+    },
+    {
+      "id": "workbuddy-ai-studio-shared-workstation",
+      "path": "D:\\AI-Studio\\adapters\\workbuddy\\skill\\SKILL.md",
+      "status": "AVAILABLE",
+      "note": "Prepared for upload. WorkBuddy has not installed it yet."
+    },
+    {
+      "id": "doubao-personal-ai-studio-shared-workstation",
+      "path": "D:\\AI-Studio\\adapters\\doubao-personal\\skill\\SKILL.md",
+      "status": "AVAILABLE",
+      "note": "Prepared for upload. The personal client has not installed it yet."
+    },
+    {
+      "id": "doubao-enterprise-ai-studio-shared-workstation",
+      "path": "D:\\AI-Studio\\adapters\\doubao-enterprise\\skill\\SKILL.md",
+      "status": "AVAILABLE",
+      "note": "Prepared for upload. The enterprise client has not installed it yet."
+    }
+  ]
+}

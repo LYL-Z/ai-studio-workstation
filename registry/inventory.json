@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-06T07:10:00Z",
+  "host": "老黄之友",
+  "os": { "caption": "Windows 11 家庭版 中文版", "version": "10.0.26300", "arch": "x64" },
+  "cpu": { "name": "Intel Core Ultra 9 290HX Plus", "cores": 24, "threads": 24, "base_mhz": 2700 },
+  "ram_gb": 63.7,
+  "gpu": { "name": "NVIDIA GeForce RTX 5090 Laptop GPU", "vram_mib": 24463, "driver": "617.42", "compute_capability": "12.0" },
+  "disks": {
+    "C": { "total_gb": 400.0, "free_gb": 10.7 },
+    "D": { "total_gb": 1505.3, "free_gb": 252.6 }
+  },
+  "toolchain": {
+    "git": "2.56.0.4", "git_lfs": "3.8.1", "gh": "2.96.0",
+    "node": "24.16.0", "npm": "11.13.0", "uv": "0.11.32",
+    "python": ["3.11.9", "3.12.10", "3.13.18(ComfyUI venv)"],
+    "ffmpeg": "8.1.1-full_build (gpl, libass, freetype, ebur128, nvenc, vulkan, libplacebo)",
+    "docker": "29.9.3", "wsl": "2.7.14",
+    "dotnet_sdk": "8.0.422", "jdk": "21.0.12", "cmake": "4.4.3",
+    "matlab": "R2026a", "octave": "11.3.0", "wolframscript": "15.0.1", "origin": "2026b",
+    "blender": "5.2.2", "comfyui": "0.30.1", "torch_comfy": "2.12.1+cu130",
+    "torch_system": "2.6.0+cu124 (sm_120 unsupported)",
+    "ollama": "0.40.19", "lm_studio": "0.4.16"
+  },
+  "agents": {
+    "grok_build": { "version": "3.33.23", "install": "D:\\cursor", "publisher": "Anysphere (Cursor core)", "skills_dir": "C:\\Users\\Lenovo\\.grok\\skills", "skills_entries": 100, "skills_junctioned": 99, "mcp_config": "C:\\Users\\Lenovo\\.cursor\\mcp.json" },
+    "workbuddy": { "version": "5.12.2 (+ WorkBuddy AI 5.11.7)", "skills_dir": "C:\\Users\\Lenovo\\.workbuddy\\skills", "skills_entries": 92, "skills_junctioned": 69, "mcp_config": "C:\\Users\\Lenovo\\.mcp.json (+ ~/.workbuddy/mcp.json)" },
+    "doubao": { "version": "2.37.18", "skills_dir": "C:\\Users\\Lenovo\\.doubao\\skills", "skills_entries": 94, "skills_junctioned": 69 },
+    "doubao_work": { "version": "2.39.21", "skills_dir": "C:\\Users\\Lenovo\\.doubao\\skills (+ session builtin)", "skills_entries": 94, "skills_junctioned": 69 },
+    "claude_code": { "version": "2.1.299", "skills_dir": "C:\\Users\\Lenovo\\.claude\\skills", "skills_entries": 101, "skills_junctioned": 100 },
+    "codex": { "version": "0.154.0", "skills_dir": "C:\\Users\\Lenovo\\.codex\\skills", "skills_entries": 114, "skills_junctioned": 41 }
+  },
+  "skill_store": { "path": "C:\\Users\\Lenovo\\.agents\\skills", "count": 173, "mechanism": "junction from agent dirs" },
+  "mcp_verified": [
+    { "server": "playwright", "version": "1.66.0-alpha-2026-11-18", "tools": 25, "protocol": "2025-06-18", "handshake": true },
+    { "server": "ai-studio-fs", "version": "2.4.2", "tools": 16, "protocol": "2025-06-18", "handshake": true },
+    { "server": "comfyui", "version": "0.11.0", "tools": 41, "protocol": "2025-06-18", "handshake": true }
+  ],
+  "artifacts": {
+    "film": "D:\\AI-Studio\\outputs\\doubao\\film\\deliver\\AI-STUDIO_teaser_1080p24.mp4",
+    "film_duration_s": 12.416, "film_megabytes": 13.59, "film_loudness_lufs": -16.1,
+    "generated_shot": "wan_shot_ripple_00001_.mp4 (49 frames, 832x480, 102.4 s render)",
+    "qc_report": "D:\\AI-Studio\\outputs\\doubao\\film\\qc\\qc-report.json"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:/AI-Studio/tools/py-mcp/Scripts/comfy-mcp.exe"
+  ],
+  "calls": [
+    {
+      "name": "which",
+      "arguments": {}
+    }
+  ],
+  "started_at": "2026-12-05T22:48:08",
+  "returncode": 0,
+  "stderr_tail": "ove exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"D:\\AI-Studio\\tools\\py-mcp\\Lib\\site-packages\\mcp\\server\\mcpserver\\server.py\", line 442, in _handle_call_tool\n    return await self.call_tool(params.name, params.arguments or {}, context)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AI-Studio\\tools\\py-mcp\\Lib\\site-packages\\mcp\\server\\mcpserver\\server.py\", line 548, in call_tool\n    return await self._tool_manager.call_tool(name, arguments, context, convert_result=True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AI-Studio\\tools\\py-mcp\\Lib\\site-packages\\mcp\\server\\mcpserver\\tools\\tool_manager.py\", line 87, in call_tool\n    return await tool.run(arguments, context, convert_result=convert_result)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AI-Studio\\tools\\py-mcp\\Lib\\site-packages\\mcp\\server\\mcpserver\\tools\\base.py\", line 213, in run\n    raise UnexpectedToolError(f\"Error executing tool {self.name}\") from exc\nmcp.server.mcpserver.exceptions.UnexpectedToolError: Error executing tool which\n",
+  "results": {},
+  "ok": false
+}

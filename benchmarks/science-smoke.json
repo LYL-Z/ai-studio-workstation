@@ -1,0 +1,9 @@
+{
+  "measured_at": "2026-12-06T07:07:38.241149+00:00",
+  "status": "VERIFIED",
+  "numpy": "2.5.5",
+  "numpy_mm_800_seconds": 0.006738,
+  "numpy_checksum": 208.80313599358075,
+  "sympy_factor": "x*(x - 1)*(x + 1)",
+  "duckdb_sum": 499999500000
+}

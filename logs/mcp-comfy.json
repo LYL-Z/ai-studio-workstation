@@ -1,0 +1,70 @@
+{
+  "name": "comfy",
+  "executable": "D:\\AI-Studio\\tools\\venv\\Scripts\\comfy-mcp.exe",
+  "args": [],
+  "elapsedMs": 7004,
+  "initialized": true,
+  "protocolVersion": "2024-11-05",
+  "serverInfo": {
+    "name": "comfy-mcp",
+    "version": "0.11.0"
+  },
+  "capabilities": {
+    "prompts": {
+      "listChanged": false
+    },
+    "resources": {
+      "listChanged": false,
+      "subscribe": false
+    },
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "toolCount": 41,
+  "tools": [
+    "server_info",
+    "auth_status",
+    "billing_status",
+    "auth_login",
+    "run_workflow",
+    "generate_image",
+    "list_partner_models",
+    "partner_model_schema",
+    "partner_generate",
+    "emit_partner_workflow",
+    "run_template",
+    "job",
+    "system_stats",
+    "free_memory",
+    "fetch_outputs",
+    "preview_media",
+    "launch_comfyui",
+    "stop_comfyui",
+    "restart_comfyui",
+    "update_comfyui",
+    "switch_comfyui_version",
+    "install_node",
+    "get_logs",
+    "discover",
+    "which",
+    "project",
+    "search_templates",
+    "get_template",
+    "fetch_template",
+    "nodes",
+    "node_dependencies",
+    "workflow_deps",
+    "search_models",
+    "download_model",
+    "download",
+    "upload_file",
+    "validate_workflow",
+    "list_workflow_slots",
+    "list_workflow_notes",
+    "set_workflow_slot",
+    "vary_workflow"
+  ],
+  "stderr": "",
+  "rawMessageCount": 2
+}

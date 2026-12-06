@@ -1,0 +1,30 @@
+{
+  "measured_at": "2026-12-06T07:07:23.710277+00:00",
+  "path": "D:\\AI-Studio\\projects\\trailer-tech-sample\\deliverables\\ai-studio-signal-tech-sample.mp4",
+  "bytes": 1813767,
+  "duration_seconds": 20.0,
+  "fps": 24.0,
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "24/1"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "avg_frame_rate": "0/0"
+  },
+  "checks": {
+    "h264": true,
+    "1920x1080": true,
+    "fps_24": true,
+    "duration_15_to_30": true,
+    "aac": true,
+    "file_nonzero": true
+  },
+  "passed": true
+}

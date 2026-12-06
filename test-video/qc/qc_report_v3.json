@@ -1,0 +1,110 @@
+{
+  "file": "D:\\AI-Studio\\test-video\\output\\workbuddy\\trailer-v3.mp4",
+  "checks": [
+    {
+      "name": "时长",
+      "status": "PASS",
+      "value": 28.5,
+      "limit": "28.5s ±5.0%",
+      "note": "偏差 0.0%"
+    },
+    {
+      "name": "分辨率",
+      "status": "INFO",
+      "value": "1920x1080",
+      "limit": "与简报一致",
+      "note": "需人工比对 video_brief.json"
+    },
+    {
+      "name": "帧率",
+      "status": "INFO",
+      "value": 30.0,
+      "limit": "与简报一致",
+      "note": "需人工比对"
+    },
+    {
+      "name": "音画时长差",
+      "status": "PASS",
+      "value": 0.0,
+      "limit": "≤ 0.05s",
+      "note": "视频 28.500s / 音频 28.500s"
+    },
+    {
+      "name": "集成响度",
+      "status": "PASS",
+      "value": -16.0,
+      "limit": "-16.0±1.5 LUFS",
+      "note": "偏离 0.00 LU"
+    },
+    {
+      "name": "真峰值",
+      "status": "PASS",
+      "value": -4.8,
+      "limit": "≤ -1.5 dBTP",
+      "note": ""
+    },
+    {
+      "name": "疑似黑帧",
+      "status": "PASS",
+      "value": "0 处",
+      "limit": "0 处",
+      "note": "无"
+    },
+    {
+      "name": "疑似过曝帧",
+      "status": "PASS",
+      "value": "0 处",
+      "limit": "0 处",
+      "note": "无"
+    },
+    {
+      "name": "帧亮度范围",
+      "status": "PASS",
+      "value": "28.9 ~ 142.8",
+      "limit": "建议 20 ~ 235",
+      "note": "均值 71.4"
+    },
+    {
+      "name": "抽帧拼图",
+      "status": "PASS",
+      "value": "D:\\AI-Studio\\test-video\\qc\\_frames_sheet.png",
+      "limit": "必看",
+      "note": "请用 Read 工具逐帧目视复核"
+    }
+  ],
+  "verdict": "PASS",
+  "media": {
+    "duration": 28.5,
+    "size_bytes": 35989621,
+    "bit_rate": 10102349,
+    "video": {
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration": 28.5,
+      "nb_frames": 855
+    },
+    "audio": {
+      "codec": "aac",
+      "sample_rate": 48000,
+      "channels": 1,
+      "duration": 28.5
+    },
+    "probe_source": "ffprobe"
+  },
+  "loudness": {
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -4.8,
+    "lra": 0.0
+  },
+  "frame_stats": {
+    "sampled": 29,
+    "luma_min": 28.87,
+    "luma_max": 142.79,
+    "luma_mean": 71.37,
+    "dark_frames": [],
+    "bright_frames": []
+  },
+  "contact_sheet": "D:\\AI-Studio\\test-video\\qc\\_frames_sheet.png"
+}

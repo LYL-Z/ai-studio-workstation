@@ -1,0 +1,18 @@
+# Grok Build — 追加到 ~/.grok/config.toml 的 MCP 片段
+# 追加前备份原文件；Grok 的 MCP 支持范围未在本机文档中确认，重启后必须做一次 tools/list 验证。
+
+[mcp_servers.ai_studio_filesystem]
+command = "C:/Program Files/nodejs/node.exe"
+args = ["D:/AI-Studio/mcp/node_modules/@modelcontextprotocol/server-filesystem/dist/index.js", "D:/AI-Studio", "D:/Jensenhuang"]
+
+[mcp_servers.ai_studio_playwright]
+command = "C:/Program Files/nodejs/node.exe"
+args = ["D:/AI-Studio/tools/playwright-mcp-local/node_modules/@playwright/mcp/cli.js", "--headless", "--browser", "chrome"]
+
+[mcp_servers.ai_studio_comfy]
+command = "D:/AI-Studio/tools/py-mcp/Scripts/comfy-mcp.exe"
+args = []
+
+[mcp_servers.ai_studio_comfy.env]
+COMFY_BIN = "D:/AI-Studio/tools/py-mcp/Scripts/comfy.exe"
+PYTHONIOENCODING = "utf-8"

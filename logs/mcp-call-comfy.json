@@ -1,0 +1,29 @@
+{
+  "name": "comfy",
+  "executable": "D:\\AI-Studio\\tools\\venv\\Scripts\\comfy-mcp.exe",
+  "elapsedMs": 11209,
+  "results": [
+    {
+      "tool": "search_models",
+      "args": {
+        "query": "qwen"
+      },
+      "isError": null,
+      "text": null,
+      "error": null
+    },
+    {
+      "tool": "search_templates",
+      "args": {
+        "query": "qwen image",
+        "type": "image",
+        "exclude_api": true,
+        "limit": 10
+      },
+      "isError": null,
+      "text": null,
+      "error": null
+    }
+  ],
+  "stderr": ""
+}

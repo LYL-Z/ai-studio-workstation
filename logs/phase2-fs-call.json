@@ -1,0 +1,40 @@
+{
+  "exit": 0,
+  "messages": [
+    {
+      "result": {
+        "protocolVersion": "2025-06-18",
+        "capabilities": {
+          "tools": {
+            "listChanged": true
+          },
+          "resources": {
+            "listChanged": true
+          }
+        },
+        "serverInfo": {
+          "name": "secure-filesystem-server",
+          "version": "2.4.2"
+        }
+      },
+      "jsonrpc": "2.0",
+      "id": 1
+    },
+    {
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Allowed directories:\nD:\\AI-Studio\nD:\\Jensenhuang"
+          }
+        ],
+        "structuredContent": {
+          "content": "Allowed directories:\nD:\\AI-Studio\nD:\\Jensenhuang"
+        }
+      },
+      "jsonrpc": "2.0",
+      "id": 2
+    }
+  ],
+  "stderr": "Secure MCP Filesystem Server running on stdio\nEffective allowed directories (from the command line):\n  D:\\AI-Studio\n  D:\\Jensenhuang\nClient does not support MCP Roots, using allowed directories set from server args: [ 'D:\\\\AI-Studio', 'D:\\\\Jensenhuang' ]\nEffective allowed directories (from the command line):\n  D:\\AI-Studio\n  D:\\Jensenhuang\n"
+}

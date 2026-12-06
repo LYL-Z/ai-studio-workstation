@@ -1,0 +1,77 @@
+{
+  "probe": "mcp_handshake.py",
+  "name": "comfy-mcp",
+  "command": [
+    "D:/AI-Studio/tools/py-mcp/Scripts/comfy-mcp.exe"
+  ],
+  "started_at": "2026-12-05T22:47:53",
+  "returncode": 0,
+  "stdout_bytes": 80900,
+  "stderr_tail": "",
+  "jsonrpc_messages": 2,
+  "initialize": {
+    "protocolVersion": "2025-06-18",
+    "serverInfo": {
+      "name": "comfy-mcp",
+      "version": "0.11.0"
+    },
+    "capabilities": {
+      "prompts": {
+        "listChanged": false
+      },
+      "resources": {
+        "listChanged": false,
+        "subscribe": false
+      },
+      "tools": {
+        "listChanged": false
+      }
+    }
+  },
+  "tools_count": 41,
+  "tools": [
+    "auth_login",
+    "auth_status",
+    "billing_status",
+    "discover",
+    "download",
+    "download_model",
+    "emit_partner_workflow",
+    "fetch_outputs",
+    "fetch_template",
+    "free_memory",
+    "generate_image",
+    "get_logs",
+    "get_template",
+    "install_node",
+    "job",
+    "launch_comfyui",
+    "list_partner_models",
+    "list_workflow_notes",
+    "list_workflow_slots",
+    "node_dependencies",
+    "nodes",
+    "partner_generate",
+    "partner_model_schema",
+    "preview_media",
+    "project",
+    "restart_comfyui",
+    "run_template",
+    "run_workflow",
+    "search_models",
+    "search_templates",
+    "server_info",
+    "set_workflow_slot",
+    "stop_comfyui",
+    "switch_comfyui_version",
+    "system_stats",
+    "update_comfyui",
+    "upload_file",
+    "validate_workflow",
+    "vary_workflow",
+    "which",
+    "workflow_deps"
+  ],
+  "handshake_ok": true,
+  "elapsed_sec": 2.51
+}

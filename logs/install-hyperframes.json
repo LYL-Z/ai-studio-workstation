@@ -1,0 +1,427 @@
+
+T   skills 
+|
+|  Tip: use the --yes (-y) and --global (-g) flags to install without prompts.
+|
+•  Installing all 9 skills
+
+|
+o  Installation Summary ---------------------+
+|                                            |
+|                                            |
+|  Core Skills                               |
+|                                            |
+|  ~\.agents\skills\hyperframes              |
+|    universal: Codex                        |
+|    symlink → Grok Build, Claude Code       |
+|                                            |
+|  ~\.agents\skills\hyperframes-cli          |
+|    universal: Codex                        |
+|    symlink → Grok Build, Claude Code       |
+|                                            |
+|  ~\.agents\skills\hyperframes-registry     |
+|    universal: Codex                        |
+|    symlink → Grok Build, Claude Code       |
+|                                            |
+|  ~\.agents\skills\media-use                |
+|    universal: Codex                        |
+|    symlink → Grok Build, Claude Code       |
+|                                            |
+|  ~\.agents\skills\reverse-any-video        |
+|    universal: Codex                        |
+|    symlink → Grok Build, Claude Code       |
+|                                            |
+|  ~\.agents\skills\style-sampling           |
+|    universal: Codex                        |
+|    symlink → Grok Build, Claude Code       |
+|                                            |
+|  General                                   |
+|                                            |
+|  ~\.agents\skills\figma                    |
+|    universal: Codex                        |
+|    symlink → Grok Build, Claude Code       |
+|                                            |
+|  ~\.agents\skills\remotion-to-hyperframes  |
+|    universal: Codex                        |
+|    symlink → Grok Build, Claude Code       |
+|                                            |
+|  ~\.agents\skills\slideshow                |
+|    universal: Codex                        |
+|    symlink → Grok Build, Claude Code       |
+|                                            |
++--------------------------------------------+
+|
+o  Security Risk Assessments --------------------------------------------------+
+|                                                                              |
+|                           Gen               Socket            Snyk           |
+|  figma                    Safe              0 alerts          High Risk      |
+|  hyperframes              Safe              0 alerts          Med Risk       |
+|  hyperframes-cli          Safe              0 alerts          Med Risk       |
+|  hyperframes-registry     Safe              0 alerts          Med Risk       |
+|  media-use                Med Risk          1 alert           Med Risk       |
+|  remotion-to-hyperframes  Safe              0 alerts          Med Risk       |
+|  reverse-any-video        Safe              0 alerts          High Risk      |
+|  slideshow                Safe              0 alerts          Med Risk       |
+|  style-sampling           Safe              0 alerts          Med Risk       |
+|                                                                              |
+|  Review before installing:                                                   |
+|  figma · Snyk · FAIL · HIGH                                                  |
+|    Risk: HIGH · 2 issues                                                     |
+|    Review: https://skills.sh/heygen-com/hyperframes/figma/security/snyk      |
+|  hyperframes · Snyk · WARN · MEDIUM                                          |
+|    Risk: MEDIUM · 2 issues                                                   |
+|    Review:                                                                   |
+|  https://skills.sh/heygen-com/hyperframes/hyperframes/security/snyk          |
+|  hyperframes-cli · Snyk · WARN · MEDIUM                                      |
+|    Risk: MEDIUM · 2 issues                                                   |
+|    Review:                                                                   |
+|  https://skills.sh/heygen-com/hyperframes/hyperframes-cli/security/snyk      |
+|  hyperframes-registry · Snyk · WARN · MEDIUM                                 |
+|    Risk: MEDIUM · 1 issue                                                    |
+|    Review: https://skills.sh/heygen-com/hyperframes/hyperframes-registry/se  |
+|  curity/snyk                                                                 |
+|  media-use · Gen Agent Trust Hub · WARN · MEDIUM · COMMAND EXECUTION,        |
+|  EXTERNAL DOWNLOADS, REMOTE CODE EXECUTION, CREDENTIALS UNSAFE, DYNAMIC      |
+|  EXECUTION, DATA EXFILTRATION, OBFUSCATION, INDIRECT PROMPT INJECTION        |
+|    The skill has extensive capabilities for media processing, including      |
+|  running local                                                               |
+|    binaries, installing Python packages, and managing credentials. It        |
+|  includes a minified                                                         |
+|    library for audio processing and sends telemetry data to PostHog. It can  |
+|   run media tools                                                            |
+|    and access stored tokens to manage AI credits, so ensure you trust the    |
+|  vendor.                                                                     |
+|    Review: https://skills.sh/heygen-com/hyperframes/media-use/security/agen  |
+|  t-trust-hub                                                                 |
+|  media-use · Socket · WARN · CRITICAL                                        |
+|    1 alert: gptAnomaly                                                       |
+|    Review:                                                                   |
+|  https://skills.sh/heygen-com/hyperframes/media-use/security/socket          |
+|  media-use · Snyk · WARN · MEDIUM                                            |
+|    Risk: MEDIUM · 2 issues                                                   |
+|    Review: https://skills.sh/heygen-com/hyperframes/media-use/security/snyk  |
+|  remotion-to-hyperframes · Snyk · WARN · MEDIUM                              |
+|    Risk: MEDIUM · 1 issue                                                    |
+|    Review: https://skills.sh/heygen-com/hyperframes/remotion-to-hyperframes  |
+|  /security/snyk                                                              |
+|  reverse-any-video · Snyk · FAIL · HIGH                                      |
+|    Risk: HIGH · 2 issues                                                     |
+|    Review:                                                                   |
+|  https://skills.sh/heygen-com/hyperframes/reverse-any-video/security/snyk    |
+|  slideshow · Snyk · WARN · MEDIUM                                            |
+|    Risk: MEDIUM · 1 issue                                                    |
+|    Review: https://skills.sh/heygen-com/hyperframes/slideshow/security/snyk  |
+|  style-sampling · Snyk · WARN · MEDIUM                                       |
+|    Risk: MEDIUM · 2 issues                                                   |
+|    Review:                                                                   |
+|  https://skills.sh/heygen-com/hyperframes/style-sampling/security/snyk       |
+|                                                                              |
+|  Details: https://skills.sh/heygen-com/hyperframes                           |
+|                                                                              |
++------------------------------------------------------------------------------+
+
+[
+  {
+    "name": "figma",
+    "status": "installed",
+    "source": "heygen-com/hyperframes",
+    "ref": null,
+    "hash": "8b33ef0be9ae3900b94dc6ad05b592bb8be200b1ca2b70ae74b615945f4419b2",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\figma",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "high",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "fail",
+          "severity": "high",
+          "summary": "Risk: HIGH · 2 issues",
+          "reviewUrl": "https://skills.sh/heygen-com/hyperframes/figma/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/heygen-com/hyperframes"
+    }
+  },
+  {
+    "name": "hyperframes",
+    "status": "installed",
+    "source": "heygen-com/hyperframes",
+    "ref": null,
+    "hash": "b99cded785633dd5a25434241213de3adde392718ddb99dad2e987bb91936466",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\hyperframes",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 2 issues",
+          "reviewUrl": "https://skills.sh/heygen-com/hyperframes/hyperframes/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/heygen-com/hyperframes"
+    }
+  },
+  {
+    "name": "hyperframes-cli",
+    "status": "installed",
+    "source": "heygen-com/hyperframes",
+    "ref": null,
+    "hash": "f6c3701ab03ddfa0532b6791465daeac8669a89232075d29ce8c093fccd9010a",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\hyperframes-cli",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 2 issues",
+          "reviewUrl": "https://skills.sh/heygen-com/hyperframes/hyperframes-cli/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/heygen-com/hyperframes"
+    }
+  },
+  {
+    "name": "hyperframes-registry",
+    "status": "installed",
+    "source": "heygen-com/hyperframes",
+    "ref": null,
+    "hash": "8d9e1402bb396199a727c7bc7507f4fdfea099d082ef0049e1a259545ce98f1f",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\hyperframes-registry",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 1 issue",
+          "reviewUrl": "https://skills.sh/heygen-com/hyperframes/hyperframes-registry/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/heygen-com/hyperframes"
+    }
+  },
+  {
+    "name": "media-use",
+    "status": "installed",
+    "source": "heygen-com/hyperframes",
+    "ref": null,
+    "hash": "883c1dfc39a88c415d3e2cecb2bd934e559a623ef61de7df6295b290b8b40091",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\media-use",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "medium",
+      "socket": "1 alert",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Gen Agent Trust Hub",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "The skill has extensive capabilities for media processing, including running local binaries, installing Python packages, and managing credentials. It includes a minified library for audio processing and sends telemetry data to PostHog. It can run media tools and access stored tokens to manage AI credits, so ensure you trust the vendor.",
+          "categories": [
+            "COMMAND_EXECUTION",
+            "EXTERNAL_DOWNLOADS",
+            "REMOTE_CODE_EXECUTION",
+            "CREDENTIALS_UNSAFE",
+            "DYNAMIC_EXECUTION",
+            "DATA_EXFILTRATION",
+            "OBFUSCATION",
+            "INDIRECT_PROMPT_INJECTION"
+          ],
+          "reviewUrl": "https://skills.sh/heygen-com/hyperframes/media-use/security/agent-trust-hub"
+        },
+        {
+          "provider": "Socket",
+          "status": "warn",
+          "severity": "critical",
+          "summary": "1 alert: gptAnomaly",
+          "reviewUrl": "https://skills.sh/heygen-com/hyperframes/media-use/security/socket"
+        },
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 2 issues",
+          "reviewUrl": "https://skills.sh/heygen-com/hyperframes/media-use/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/heygen-com/hyperframes"
+    }
+  },
+  {
+    "name": "remotion-to-hyperframes",
+    "status": "installed",
+    "source": "heygen-com/hyperframes",
+    "ref": null,
+    "hash": "9fe6e78f8a3730a6365cf27127e393b75de28b70f1958595fe423f2b5fd2866e",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\remotion-to-hyperframes",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 1 issue",
+          "reviewUrl": "https://skills.sh/heygen-com/hyperframes/remotion-to-hyperframes/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/heygen-com/hyperframes"
+    }
+  },
+  {
+    "name": "reverse-any-video",
+    "status": "installed",
+    "source": "heygen-com/hyperframes",
+    "ref": null,
+    "hash": "629189d5276f0611af7be5de4dca269fe26bac207ed978bb43e2235f5f0fb9ad",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\reverse-any-video",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "high",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "fail",
+          "severity": "high",
+          "summary": "Risk: HIGH · 2 issues",
+          "reviewUrl": "https://skills.sh/heygen-com/hyperframes/reverse-any-video/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/heygen-com/hyperframes"
+    }
+  },
+  {
+    "name": "slideshow",
+    "status": "installed",
+    "source": "heygen-com/hyperframes",
+    "ref": null,
+    "hash": "b0c3701a36602b39c169cbcbde5918e8c0f5dcadf93535d55f0578deb445f24d",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\slideshow",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 1 issue",
+          "reviewUrl": "https://skills.sh/heygen-com/hyperframes/slideshow/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/heygen-com/hyperframes"
+    }
+  },
+  {
+    "name": "style-sampling",
+    "status": "installed",
+    "source": "heygen-com/hyperframes",
+    "ref": null,
+    "hash": "2bfbe82c8a15f38ad5f9ce83d06f22e22aaedf3036100c6735aef25ea8e39663",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\style-sampling",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 2 issues",
+          "reviewUrl": "https://skills.sh/heygen-com/hyperframes/style-sampling/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/heygen-com/hyperframes"
+    }
+  }
+]

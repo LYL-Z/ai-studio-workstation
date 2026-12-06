@@ -1,0 +1,540 @@
+
+T   skills 
+|
+|  Tip: use the --yes (-y) and --global (-g) flags to install without prompts.
+|
+•  Selected 18 skills: audio-ducking, caption-styling, audio-cleanup, beat-sync, camera-motion, colour-grade, colourist, editing-glossary, film-editor, j-l-cuts, motion-designer, music-bed, narrative-film, pacing, sound-designer, speed-ramps, titles, trailer-editor
+
+|
+o  Installation Summary ----------------+
+|                                       |
+|                                       |
+|  Vidmoat Core                         |
+|                                       |
+|  ~\.agents\skills\audio-ducking       |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\caption-styling     |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|    overwrites: Grok Build             |
+|                                       |
+|  Vidmoat Editor                       |
+|                                       |
+|  ~\.agents\skills\audio-cleanup       |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\beat-sync           |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\camera-motion       |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\colour-grade        |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\colourist           |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\editing-glossary    |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\film-editor         |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\j-l-cuts            |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\motion-designer     |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\music-bed           |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\narrative-film      |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\pacing              |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\sound-designer      |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\speed-ramps         |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\titles              |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\trailer-editor      |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
++---------------------------------------+
+|
+o  Security Risk Assessments -----------------------------------------------+
+|                                                                           |
+|                    Gen               Socket            Snyk               |
+|  audio-ducking     Safe              0 alerts          Low Risk           |
+|  caption-styling   Safe              0 alerts          Low Risk           |
+|  audio-cleanup     Safe              0 alerts          Low Risk           |
+|  beat-sync         Safe              0 alerts          Low Risk           |
+|  camera-motion     Safe              0 alerts          Low Risk           |
+|  colour-grade      Safe              0 alerts          Low Risk           |
+|  colourist         Safe              0 alerts          Low Risk           |
+|  editing-glossary  Safe              0 alerts          Low Risk           |
+|  film-editor       Safe              0 alerts          Low Risk           |
+|  j-l-cuts          Safe              0 alerts          Low Risk           |
+|  motion-designer   Safe              0 alerts          Low Risk           |
+|  music-bed         Safe              0 alerts          Low Risk           |
+|  narrative-film    Safe              0 alerts          Low Risk           |
+|  pacing            Safe              0 alerts          Low Risk           |
+|  sound-designer    Safe              0 alerts          Med Risk           |
+|  speed-ramps       Safe              0 alerts          Low Risk           |
+|  titles            Safe              0 alerts          Low Risk           |
+|  trailer-editor    Safe              0 alerts          Med Risk           |
+|                                                                           |
+|  Review before installing:                                                |
+|  sound-designer · Snyk · WARN · MEDIUM                                    |
+|    Risk: MEDIUM · 1 issue                                                 |
+|    Review: https://skills.sh/vidmoat/skills/sound-designer/security/snyk  |
+|  trailer-editor · Snyk · WARN · MEDIUM                                    |
+|    Risk: MEDIUM · 1 issue                                                 |
+|    Review: https://skills.sh/vidmoat/skills/trailer-editor/security/snyk  |
+|                                                                           |
+|  Details: https://skills.sh/vidmoat/skills                                |
+|                                                                           |
++---------------------------------------------------------------------------+
+
+[
+  {
+    "name": "audio-ducking",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "4431e2e52b82e5e7923ec4c510da7f18df6ae19bdf2709a8c88bbc8c7fc92adc",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\audio-ducking",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "caption-styling",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "0b093c9af16883d83b8ec7b7bc82a5e69578219aac064789f6b97b43a9d81652",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\caption-styling",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "audio-cleanup",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "695f9c94f7a7362db7e0399a8e83cc18cb9193d0f5c0f0ae0b6c0402d7d7d308",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\audio-cleanup",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "beat-sync",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "84a72acaa9c589cba653e740076b8f19941bd9fbbb2b1210429abdef07b00b72",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\beat-sync",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "camera-motion",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "f8cfda0d481f64581d2dad3dd7c1c6c02af165eef2685bc4fdda748af030464a",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\camera-motion",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "colour-grade",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "15d6df96aa9cf3a13d3605a94f8abd6e57299db0e60fba0027fdfa3eee568f4c",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\colour-grade",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "colourist",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "4dd8356f8e5afad85f60877959c5c16500108cb526b5afe9f42dd43686de8e61",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\colourist",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "editing-glossary",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "23189f22c65293b8d1ef2bcfbf2737127e8b706316279803fbb7d4ad0a6fff53",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\editing-glossary",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "film-editor",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "e07a6524cc4d06b2260dad00700c2c9643a29ac3e95d04f938e8d99a27dfcd7a",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\film-editor",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "j-l-cuts",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "36181aa0ac290ff5edef3dfb69b46fcc04e49549f8e421c680dd29ff302ab5a1",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\j-l-cuts",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "motion-designer",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "47d0c9766379bc7dc1b0ebfa0db7dcd6c04edb14c5882c02ecf674530a9fa487",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\motion-designer",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "music-bed",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "38bfa425cde3f6140c4254130d6152468bed2b0f21f45053e57d232652c2fc32",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\music-bed",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "narrative-film",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "57a991f87eb088bda6c9609283fa7dda84f0496556b783317dd60793cba12e45",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\narrative-film",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "pacing",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "6eca020c1847bf33556294229a3a16a3fcdaaf81cb1be283306bcefeb00d80bf",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\pacing",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "sound-designer",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "feb0814425d51d7f4efc3e0469945cf24023d1935eee9fea977ba2b4a0fa7528",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\sound-designer",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 1 issue",
+          "reviewUrl": "https://skills.sh/vidmoat/skills/sound-designer/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "speed-ramps",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "4df44879c0eae06dd812c541907c151112da3bb0a6b5801b5cf5ce8e05cd1349",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\speed-ramps",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "titles",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "41c8c3642a3f43e289c2867f57b0d7d1ce7a6b9dc73ce9ee34e0ee5952f99d69",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\titles",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  },
+  {
+    "name": "trailer-editor",
+    "status": "installed",
+    "source": "vidmoat/skills",
+    "ref": null,
+    "hash": "c00592308af7c00e7d3e4ce19178fce84bb6a6664369662fb58fbc21b8657dc4",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\trailer-editor",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 1 issue",
+          "reviewUrl": "https://skills.sh/vidmoat/skills/trailer-editor/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/vidmoat/skills"
+    }
+  }
+]

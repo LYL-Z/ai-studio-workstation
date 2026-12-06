@@ -1,0 +1,11 @@
+{
+  "task_id": "phase2-claim-race",
+  "agent_id": "agent-a",
+  "claimed_at": 1796543186.7759078,
+  "expires_at": 1796546786.7759078,
+  "scope": [
+    "reports"
+  ],
+  "status": "done",
+  "released_at": 1796543186.8706112
+}

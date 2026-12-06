@@ -1,0 +1,17 @@
+{
+  "id": "task-20261206-064345-zk82",
+  "title": "Test handoff: render 5s slate",
+  "from": "doubao",
+  "to": "grok",
+  "priority": "high",
+  "state": "inbox",
+  "created_at": "2026-12-06T06:43:46Z",
+  "acceptance": "mp4 exists, ffprobe ok",
+  "inputs": "",
+  "outputs_dir": "D:\\AI-Studio\\outputs\\doubao",
+  "claimed_by": null,
+  "claimed_at": null,
+  "completed_at": null,
+  "result": null,
+  "reason": null
+}

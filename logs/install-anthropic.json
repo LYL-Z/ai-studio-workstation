@@ -1,0 +1,223 @@
+
+T   skills 
+|
+|  Tip: use the --yes (-y) and --global (-g) flags to install without prompts.
+|
+•  Selected 5 skills: canvas-design, doc-coauthoring, mcp-builder, skill-creator, webapp-testing
+
+|
+o  Installation Summary ----------------+
+|                                       |
+|                                       |
+|  Example Skills                       |
+|                                       |
+|  ~\.agents\skills\canvas-design       |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\doc-coauthoring     |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\mcp-builder         |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\skill-creator       |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
+|  ~\.agents\skills\webapp-testing      |
+|    universal: Codex                   |
+|    symlink → Grok Build, Claude Code  |
+|                                       |
++---------------------------------------+
+|
+o  Security Risk Assessments --------------------------------------------------+
+|                                                                              |
+|                   Gen               Socket            Snyk                   |
+|  canvas-design    Safe              0 alerts          Low Risk               |
+|  doc-coauthoring  Safe              0 alerts          Med Risk               |
+|  mcp-builder      Safe              0 alerts          Med Risk               |
+|  skill-creator    Safe              1 alert           Low Risk               |
+|  webapp-testing   Safe              1 alert           Med Risk               |
+|                                                                              |
+|  Review before installing:                                                   |
+|  doc-coauthoring · Snyk · WARN · MEDIUM                                      |
+|    Risk: MEDIUM · 1 issue                                                    |
+|    Review:                                                                   |
+|  https://skills.sh/anthropics/skills/doc-coauthoring/security/snyk           |
+|  mcp-builder · Snyk · WARN · MEDIUM                                          |
+|    Risk: MEDIUM · 1 issue                                                    |
+|    Review: https://skills.sh/anthropics/skills/mcp-builder/security/snyk     |
+|  skill-creator · Socket · WARN · CRITICAL                                    |
+|    1 alert: gptAnomaly                                                       |
+|    Review:                                                                   |
+|  https://skills.sh/anthropics/skills/skill-creator/security/socket           |
+|  webapp-testing · Socket · WARN · CRITICAL                                   |
+|    1 alert: gptAnomaly                                                       |
+|    Review:                                                                   |
+|  https://skills.sh/anthropics/skills/webapp-testing/security/socket          |
+|  webapp-testing · Snyk · WARN · MEDIUM                                       |
+|    Risk: MEDIUM · 1 issue                                                    |
+|    Review: https://skills.sh/anthropics/skills/webapp-testing/security/snyk  |
+|                                                                              |
+|  Details: https://skills.sh/anthropics/skills                                |
+|                                                                              |
++------------------------------------------------------------------------------+
+
+[
+  {
+    "name": "canvas-design",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "1866477474e694f562261008bb6a817e53f027b6347b062fbd1e2ee2eb83f20d",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\canvas-design",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "low",
+      "flagged": false,
+      "details": "https://skills.sh/anthropics/skills"
+    }
+  },
+  {
+    "name": "doc-coauthoring",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "d32facc16a25b47a21a90e79c1e6c072d342a9e41b595b58b86f869ff33ccc26",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\doc-coauthoring",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 1 issue",
+          "reviewUrl": "https://skills.sh/anthropics/skills/doc-coauthoring/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/anthropics/skills"
+    }
+  },
+  {
+    "name": "mcp-builder",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "5a699fa929d99d7e6b1ebe10f13bf960d9ad452b70bd0733efd5d1de9524e285",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\mcp-builder",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "0 alerts",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 1 issue",
+          "reviewUrl": "https://skills.sh/anthropics/skills/mcp-builder/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/anthropics/skills"
+    }
+  },
+  {
+    "name": "skill-creator",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "2d7f889e6ae93c6c27d699856942c336b5b8644537496987d5571043d059b1dc",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\skill-creator",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "1 alert",
+      "snyk": "low",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Socket",
+          "status": "warn",
+          "severity": "critical",
+          "summary": "1 alert: gptAnomaly",
+          "reviewUrl": "https://skills.sh/anthropics/skills/skill-creator/security/socket"
+        }
+      ],
+      "details": "https://skills.sh/anthropics/skills"
+    }
+  },
+  {
+    "name": "webapp-testing",
+    "status": "installed",
+    "source": "anthropics/skills",
+    "ref": null,
+    "hash": "48cd9a742a59250edec6db89cf081ef5465f365e2133f6d6c5e29c380b754b7d",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills\\webapp-testing",
+    "scope": "global",
+    "agents": [
+      "Grok Build",
+      "Claude Code",
+      "Codex"
+    ],
+    "mode": "symlink",
+    "security": {
+      "gen": "safe",
+      "socket": "1 alert",
+      "snyk": "medium",
+      "flagged": true,
+      "findings": [
+        {
+          "provider": "Socket",
+          "status": "warn",
+          "severity": "critical",
+          "summary": "1 alert: gptAnomaly",
+          "reviewUrl": "https://skills.sh/anthropics/skills/webapp-testing/security/socket"
+        },
+        {
+          "provider": "Snyk",
+          "status": "warn",
+          "severity": "medium",
+          "summary": "Risk: MEDIUM · 1 issue",
+          "reviewUrl": "https://skills.sh/anthropics/skills/webapp-testing/security/snyk"
+        }
+      ],
+      "details": "https://skills.sh/anthropics/skills"
+    }
+  }
+]

@@ -1,0 +1,225 @@
+{
+  "label": "D:\\AI-Studio\\mcp\\servers\\comfy\\.venv\\Scripts\\comfy-mcp.exe ",
+  "command": [
+    "D:\\AI-Studio\\mcp\\servers\\comfy\\.venv\\Scripts\\comfy-mcp.exe"
+  ],
+  "started_at": "2026-12-06T07:08:25Z",
+  "handshake_ok": true,
+  "protocol_version": "2025-06-18",
+  "server": {
+    "name": "comfy-mcp",
+    "version": "0.11.0"
+  },
+  "tools_ok": true,
+  "tool_count": 41,
+  "tools": [
+    {
+      "name": "server_info",
+      "description": "Report the local ComfyUI/comfy-cli environment and verify compatibility.\n\n    Wraps ``comfy env``. Call this first to confirm a local ComfyU",
+      "has_input_schema": true
+    },
+    {
+      "name": "auth_status",
+      "description": "Comfy Cloud credential status for partner-API nodes (read-only; never returns secrets).\n\n    Wraps ``comfy cloud whoami``. Call before runni",
+      "has_input_schema": true
+    },
+    {
+      "name": "billing_status",
+      "description": "Comfy Cloud credit balance, plan tier and job concurrency — READ-ONLY, spends nothing.\n\n    Wraps ``comfy cloud status``. The tool for \"how ",
+      "has_input_schema": true
+    },
+    {
+      "name": "auth_login",
+      "description": "Start Comfy Cloud sign-in; returns an OAuth URL for the USER to open.\n\n    Wraps ``comfy cloud login --no-browser``; sign-in continues in th",
+      "has_input_schema": true
+    },
+    {
+      "name": "run_workflow",
+      "description": "Run a ComfyUI workflow JSON on the ComfyUI this server targets.\n\n    That is this machine unless ``COMFYUI_URL``/``COMFYUI_HOST`` points the",
+      "has_input_schema": true
+    },
+    {
+      "name": "generate_image",
+      "description": "Generate an image from a text prompt — the fast on-ramp.\n\n    Runs the built-in text-to-image template via ``comfy run-template``\n    (overr",
+      "has_input_schema": true
+    },
+    {
+      "name": "list_partner_models",
+      "description": "List the hosted PARTNER models ``partner_generate`` can run.\n\n    Wraps ``comfy generate list`` — the ONLY source of the partner alias\n    c",
+      "has_input_schema": true
+    },
+    {
+      "name": "partner_model_schema",
+      "description": "Show one partner model's callable parameters — the input to ``partner_generate``.\n\n    Wraps ``comfy generate schema <model>``. ``model`` is",
+      "has_input_schema": true
+    },
+    {
+      "name": "partner_generate",
+      "description": "Run a hosted PARTNER model (Flux / Ideogram / DALL·E / Recraft / …) — SPENDS CREDITS.\n\n    Wraps ``comfy generate <model> [--param=value]…``",
+      "has_input_schema": true
+    },
+    {
+      "name": "emit_partner_workflow",
+      "description": "Write a runnable workflow that drives a partner model's NODE on LOCAL ComfyUI.\n\n    Wraps ``comfy generate <model> --emit-workflow <out_path",
+      "has_input_schema": true
+    },
+    {
+      "name": "run_template",
+      "description": "Run a gallery template — fetch, fill params, execute.\n\n    Wraps ``comfy run-template <name> [--param=KEY=VALUE]…`` (fetches the\n    graph, ",
+      "has_input_schema": true
+    },
+    {
+      "name": "job",
+      "description": "Inspect, wait on, watch, or cancel a submitted job — one action per call.\n\n    Wraps the `comfy jobs` family. `action`:\n    - \"status\" (defa",
+      "has_input_schema": true
+    },
+    {
+      "name": "system_stats",
+      "description": "Read the live local ComfyUI's VRAM per device and system RAM.\n\n    Wraps ``comfy system-stats`` (ComfyUI's own ``GET /system_stats``).\n    F",
+      "has_input_schema": true
+    },
+    {
+      "name": "free_memory",
+      "description": "Ask the local ComfyUI to unload models / reset its executor cache.\n\n    Wraps ``comfy free`` (ComfyUI's own ``POST /free``). Pair with\n    `",
+      "has_input_schema": true
+    },
+    {
+      "name": "fetch_outputs",
+      "description": "Download a completed job's output files into ``out_dir``.\n\n    Wraps ``comfy download <prompt_id> --where local -o <out_dir>``.\n    ``url_on",
+      "has_input_schema": true
+    },
+    {
+      "name": "preview_media",
+      "description": "Render local media as a PNG through ``comfy preview``.\n\n    comfy-cli owns classification and creates a thumbnail, video contact sheet,\n    ",
+      "has_input_schema": true
+    },
+    {
+      "name": "launch_comfyui",
+      "description": "Start the LOCAL ComfyUI server, detached, and return once it is up.\n\n    Wraps ``comfy launch --background``, recording its pid so ``stop_co",
+      "has_input_schema": true
+    },
+    {
+      "name": "stop_comfyui",
+      "description": "Stop the LOCAL ComfyUI server that comfy-cli launched.\n\n    Wraps ``comfy stop``. comfy-cli only kills the pid it recorded when IT\n    launc",
+      "has_input_schema": true
+    },
+    {
+      "name": "restart_comfyui",
+      "description": "Restart the LOCAL ComfyUI server: stop the running one, then launch a fresh one.\n\n    Composes ``stop_comfyui`` + ``launch_comfyui`` (no ``c",
+      "has_input_schema": true
+    },
+    {
+      "name": "update_comfyui",
+      "description": "Update the LOCAL install — ComfyUI core, the custom node packs (asks\n    first), or comfy-cli.\n\n    Wraps ``comfy update <target>``.\n\n    Ar",
+      "has_input_schema": true
+    },
+    {
+      "name": "switch_comfyui_version",
+      "description": "Move the LOCAL ComfyUI install to a specific version — DESTRUCTIVE, asks first.\n\n    Wraps ``comfy update comfy --version <version>``: stash",
+      "has_input_schema": true
+    },
+    {
+      "name": "install_node",
+      "description": "Install custom node packs into the LOCAL ComfyUI — runs third-party code, asks first.\n\n    Wraps ``comfy node install <name...> --exit-on-fa",
+      "has_input_schema": true
+    },
+    {
+      "name": "get_logs",
+      "description": "Return the tail of the LOCAL background ComfyUI's captured log file.\n\n    Wraps ``comfy logs --tail <tail>`` — reads comfy-cli's persisted\n ",
+      "has_input_schema": true
+    },
+    {
+      "name": "discover",
+      "description": "Return comfy-cli's self-describing command surface (its own contract).\n\n    Wraps ``comfy discover`` so an agent can learn the CLI's contrac",
+      "has_input_schema": true
+    },
+    {
+      "name": "which",
+      "description": "Report which ComfyUI install/workspace comfy-cli currently targets.\n\n    Wraps ``comfy which``. A lightweight \"which one is selected?\" answe",
+      "has_input_schema": true
+    },
+    {
+      "name": "project",
+      "description": "Report or create the operator-anchored comfy-cli project (`project/1`).\n\n    `action=\"status\"` -> `comfy project status`; `\"init\"` -> `comfy",
+      "has_input_schema": true
+    },
+    {
+      "name": "search_templates",
+      "description": "Search the built-in ComfyUI workflow-template gallery.\n\n    Wraps ``comfy templates ls`` (~558 rows, narrows/pages it). Returns\n    ``{\"tota",
+      "has_input_schema": true
+    },
+    {
+      "name": "get_template",
+      "description": "Show one template's details/schema, and whether your install can run it.\n\n    Wraps ``comfy templates show <name>``. Step 2 of the on-ramp: ",
+      "has_input_schema": true
+    },
+    {
+      "name": "fetch_template",
+      "description": "Write a template's runnable workflow JSON to ``out_path``; report if it can run here.\n\n    Wraps ``comfy templates fetch <name> --out <path>",
+      "has_input_schema": true
+    },
+    {
+      "name": "nodes",
+      "description": "Search, inspect, or graph-walk a node catalog.\n\n    Wraps the `comfy nodes` family (`object_info`, incl. custom nodes).\n    `action`:\n    - ",
+      "has_input_schema": true
+    },
+    {
+      "name": "node_dependencies",
+      "description": "Report a custom node pack's Python dependency requirements vs the installed venv (read-only).\n\n    Wraps ``comfy node deps``. Unlike ``nodes",
+      "has_input_schema": true
+    },
+    {
+      "name": "workflow_deps",
+      "description": "Map a workflow's node classes to the node PACKS that provide them (read-only).\n\n    Wraps ``comfy node deps-in-workflow``. Closes the loop\n ",
+      "has_input_schema": true
+    },
+    {
+      "name": "search_models",
+      "description": "Search / list model files available to the LOCAL ComfyUI install.\n\n    Three modes: ``query`` -> ``comfy models search --text <query>``\n    ",
+      "has_input_schema": true
+    },
+    {
+      "name": "download_model",
+      "description": "Download a model file into the LOCAL ComfyUI models dir, by URL.\n\n    Wraps ``comfy model download --url <url> [--relative-path <path>]\n    ",
+      "has_input_schema": true
+    },
+    {
+      "name": "download",
+      "description": "Track a transfer already started by download_model; does NOT start one.\n\n    Wraps `comfy model download-status`/`download-cancel`. `action`",
+      "has_input_schema": true
+    },
+    {
+      "name": "upload_file",
+      "description": "Upload files from this machine into the target ComfyUI's ``input`` directory.\n\n    Wraps ``comfy upload <files...> --overwrite/--no-overwrit",
+      "has_input_schema": true
+    },
+    {
+      "name": "validate_workflow",
+      "description": "Pre-flight a workflow against a node catalog before running it.\n\n    Wraps ``comfy validate --workflow <path> [--input <object_info.json>]``",
+      "has_input_schema": true
+    },
+    {
+      "name": "list_workflow_slots",
+      "description": "List the agent-tweakable slots a frontend-format workflow exposes.\n\n    Wraps ``comfy workflow slots <path>``. A \"slot\" is a parameter comfy",
+      "has_input_schema": true
+    },
+    {
+      "name": "list_workflow_notes",
+      "description": "List the documentation notes a frontend-format workflow carries.\n\n    Wraps ``comfy workflow notes <path>``. Surfaces ``Note``/``MarkdownNot",
+      "has_input_schema": true
+    },
+    {
+      "name": "set_workflow_slot",
+      "description": "Set one or more slot values on a frontend-format workflow.\n\n    Wraps ``comfy workflow set-slot <path> ADDR=VALUE [ADDR=VALUE ...]`` — the\n ",
+      "has_input_schema": true
+    },
+    {
+      "name": "vary_workflow",
+      "description": "Fan a frontend-format workflow out into variants over slot value lists.\n\n    Wraps ``comfy workflow vary <path> --slot \"ADDR=[v1,v2,...]\" [-",
+      "has_input_schema": true
+    }
+  ],
+  "error": null,
+  "stderr_tail": [],
+  "instructions": "This server drives a ComfyUI the user runs themselves through comfy-cli — by\ndefault the one on this machine (`127.0.0.1:8188`), never Comfy Cloud. Canonical\nflows:\n\n- Call `server_info` FIRST, before anything else, to confirm the local\n  ComfyUI is up and see whether a `comfy_target` remote is configured.\n- Long generations: `run_workflow(wait=False)` -> poll `job(action=\"wait\")` /\n  `job(action="
+}

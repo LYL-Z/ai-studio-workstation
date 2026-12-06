@@ -1,0 +1,24 @@
+{"ts":"2026-12-06T06:43:13Z","agent":"doubao","action":"lock.acquire","target":"gpu","level":"ok","detail":"verify-lock","pid":70520}
+{"ts":"2026-12-06T06:43:14Z","agent":"grok","action":"lock.busy","target":"gpu","level":"warn","detail":"doubao (session doubao, pid 70520, until 2026/12/6 6:53:13)","pid":54600}
+{"ts":"2026-12-06T06:43:20Z","agent":"doubao","action":"lock.release","target":"gpu","level":"info","detail":"","pid":66128}
+{"ts":"2026-12-06T06:43:21Z","agent":"grok","action":"lock.acquire","target":"gpu","level":"ok","detail":"","pid":34960}
+{"ts":"2026-12-06T06:43:23Z","agent":"grok","action":"lock.release","target":"gpu","level":"info","detail":"","pid":54860}
+{"ts":"2026-12-06T06:43:39Z","agent":"doubao","action":"lock.acquire","target":"gpu","level":"ok","detail":"renew-test","pid":36620}
+{"ts":"2026-12-06T06:43:43Z","agent":"doubao","action":"lock.release","target":"gpu","level":"info","detail":"","pid":8036}
+{"ts":"2026-12-06T06:43:46Z","agent":"doubao","action":"task.submit","target":"task-20261206-064345-zk82","level":"ok","detail":"Test handoff: render 5s slate","pid":71136}
+{"ts":"2026-12-06T07:08:47Z","agent":"doubao-work","action":"lock.acquire","target":"gpu","level":"ok","detail":"ComfyUI SDXL generation and MCP validation","pid":22320}
+{"ts":"2026-12-06T07:13:19Z","agent":"doubao-work","action":"lock.release","target":"gpu","level":"info","detail":"","pid":73056}
+{"ts":"2026-12-06T07:44:31Z","agent":"racer-a","action":"lock.acquire","target":"phase2-race","level":"ok","detail":"race","pid":53296}
+{"ts":"2026-12-06T07:44:31Z","agent":"racer-b","action":"lock.busy","target":"phase2-race","level":"warn","detail":"racer-a (session racer-a, pid 53296, until 2026-12-06T08:14:31Z)","pid":62284}
+{"ts":"2026-12-06T07:44:33Z","agent":"racer-c","action":"lock.busy","target":"phase2-race","level":"warn","detail":"racer-a (session racer-a, pid 53296, until 2026-12-06T08:14:31Z)","pid":46692}
+{"ts":"2026-12-06T07:44:36Z","agent":"racer-a","action":"lock.release","target":"phase2-race","level":"info","detail":"","pid":64324}
+{"ts":"2026-12-06T07:44:37Z","agent":"new-holder","action":"lock.acquire","target":"phase2-expired","level":"ok","detail":"phase2-test","pid":39508}
+{"ts":"2026-12-06T07:44:38Z","agent":"new-holder","action":"lock.release","target":"phase2-expired","level":"info","detail":"","pid":68192}
+{"ts":"2026-12-06T07:46:20Z","agent":"racer-a","action":"lock.acquire","target":"phase2-race","level":"ok","detail":"race","pid":51944}
+{"ts":"2026-12-06T07:46:20Z","agent":"racer-b","action":"lock.busy","target":"phase2-race","level":"warn","detail":"racer-a (session racer-a, pid 51944, until 2026-12-06T08:16:20Z)","pid":56696}
+{"ts":"2026-12-06T07:46:21Z","agent":"racer-c","action":"lock.busy","target":"phase2-race","level":"warn","detail":"racer-a (session racer-a, pid 51944, until 2026-12-06T08:16:20Z)","pid":45560}
+{"ts":"2026-12-06T07:46:24Z","agent":"racer-a","action":"lock.release","target":"phase2-race","level":"info","detail":"","pid":40616}
+{"ts":"2026-12-06T07:46:25Z","agent":"new-holder","action":"lock.acquire","target":"phase2-expired","level":"ok","detail":"phase2-test","pid":2656}
+{"ts":"2026-12-06T07:46:26Z","agent":"new-holder","action":"lock.release","target":"phase2-expired","level":"info","detail":"","pid":63168}
+{"ts":"2026-12-06T07:48:43Z","agent":"grok-build","action":"lock.acquire","target":"gpu","level":"ok","detail":"phase2 wan t2v","pid":73064}
+{"ts":"2026-12-06T07:49:59Z","agent":"grok-build","action":"lock.release","target":"gpu","level":"info","detail":"","pid":54676}

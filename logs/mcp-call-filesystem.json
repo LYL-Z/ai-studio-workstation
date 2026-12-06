@@ -1,0 +1,15 @@
+{
+  "name": "filesystem",
+  "executable": "D:\\AI-Studio\\mcp\\node_modules\\@modelcontextprotocol\\server-filesystem\\dist\\index.js",
+  "elapsedMs": 8708,
+  "results": [
+    {
+      "tool": "list_allowed_directories",
+      "args": {},
+      "isError": null,
+      "text": "Allowed directories:\nD:\\AI-Studio\nD:\\Jensenhuang",
+      "error": null
+    }
+  ],
+  "stderr": "Secure MCP Filesystem Server running on stdio\nClient does not support MCP Roots, using allowed directories set from server args: [ 'D:\\\\AI-Studio', 'D:\\\\Jensenhuang' ]\n"
+}

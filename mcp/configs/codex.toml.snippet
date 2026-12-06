@@ -1,0 +1,15 @@
+# Codex CLI — 追加到 ~/.codex/config.toml 的 MCP 片段
+# 追加前备份原文件；不要覆盖已有的 [mcp_servers.*]
+
+[mcp_servers.ai_studio_filesystem]
+command = "C:/Program Files/nodejs/node.exe"
+args = ["D:/AI-Studio/mcp/node_modules/@modelcontextprotocol/server-filesystem/dist/index.js", "D:/AI-Studio", "D:/Jensenhuang"]
+
+[mcp_servers.ai_studio_playwright]
+command = "C:/Program Files/nodejs/node.exe"
+args = ["D:/AI-Studio/tools/playwright-mcp-local/node_modules/@playwright/mcp/cli.js", "--headless", "--browser", "chrome"]
+
+[mcp_servers.ai_studio_comfy]
+command = "D:/AI-Studio/tools/py-mcp/Scripts/comfy-mcp.exe"
+args = []
+env = { COMFY_BIN = "D:/AI-Studio/tools/py-mcp/Scripts/comfy.exe", PYTHONIOENCODING = "utf-8" }
