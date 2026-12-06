@@ -1,0 +1,22 @@
+{
+  "name": "JENSEN HUANG trailer scaffold",
+  "status": "schema_only",
+  "not_a_cut": true,
+  "target_duration_s": 170,
+  "accept_range_s": [150, 180],
+  "picture_rate": 24,
+  "frame_size": "1920x1080",
+  "aspect_candidate": "2.39:1 only when news graphics remain readable",
+  "timebase_note": "Reference recordings are 50 fps. Do not copy their frame numbers onto this 24 fps timeline.",
+  "segments": [
+    {"id": "scrutiny", "in": "00:00:00:00", "out": "00:00:22:00", "intent": "public questioning, seats, documents, silence"},
+    {"id": "origin", "in": "00:00:22:00", "out": "00:00:48:00", "intent": "migration, study, restaurant work, without mythologizing hardship"},
+    {"id": "wager", "in": "00:00:48:00", "out": "00:01:22:00", "intent": "founding, technical risk, failure, team"},
+    {"id": "creation", "in": "00:01:22:00", "out": "00:01:52:00", "intent": "GPU, CUDA, infrastructure as labor and machines, not a product list"},
+    {"id": "return", "in": "00:01:52:00", "out": "00:02:28:00", "intent": "investigation, resignation, statement, reinstatement, continuing oversight"},
+    {"id": "unresolved", "in": "00:02:28:00", "out": "00:02:50:00", "intent": "December hearings already held, future hearing not dramatized, title and question"}
+  ],
+  "audio_tracks": ["dialogue", "room_tone", "foley", "music", "titles"],
+  "rights_rule": "No Oppenheimer picture or music on these tracks.",
+  "synthetic_picture_cap": "Prefer 0 percent. Director approval required above 0, hard cap 10 percent, target cap 5 percent."
+}

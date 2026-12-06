@@ -1,0 +1,743 @@
+
+########## early 2026 answer (pages 68-68) ##########
+----- page 68 -----
+
+68 
+ 
+68
+chip diversion into China.  Is that right?  
+1 
+A 
+That's correct.  
+2 
+Q 
+Okay.  Thank you.   
+3 
+I want to turn now to your relaƟonship with senior oﬃcials in the administraƟon.   
+4 
+Mr. Meeks.  Before you do that, let me just ask, how oŌen did you meet with your legal and 
+5 
+ﬁnance team?   
+6 
+Mr. Huang.  On a variety of things that covers the whole company, fairly regularly.  Tim and 
+7 
+I speak fairly regularly.   
+8 
+Mr. Meeks.  And would you say that in those meeƟngs were conversaƟons in regards to 
+9 
+export controls?   
+10 
+Mr. Levy.  If you're asking about privileged communicaƟons with his aƩorneys, we need to 
+11 
+stay wide of that.   
+12 
+Mr. Meeks.  No, I'm asking about his meeƟngs that he has with his legal and ﬁnance team.   
+13 
+Mr. Levy.  Right.   
+14 
+Mr. Huang.  Tim and I would talk about things.  He would talk to me about things where I 
+15 
+could add value.  Things that his organizaƟon has taken care of, processes that they're expert at –  
+16 
+it is quite rare he would speak to me about those things.   
+17 
+I do have -- Nvidia is a very large company, as you could imagine, and we have complexiƟes 
+18 
+across a whole variety of diﬀerent things.   
+19 
+I don't -- to me, complying with export control laws is criƟcal, complying with all laws is 
+20 
+criƟcal.  However, we have experts that handle so many of these diﬀerent areas, and to the extent 
+21 
+that they know what they're doing, it's rare that they would bring it up to my aƩenƟon.   
+22 
+Mr. Meeks.  The buck stops with you.   
+23 
+Mr. Huang.  Except I was just going to add, sir --  
+24
+
+
+
+########## Blackwell China answer (pages 239-241) ##########
+----- page 239 -----
+
+239 
+ 
+239
+large slew, a very large breadth of technologies.   
+1 
+And together we solve problems as a team.  And by doing so, we get more diverse views, 
+2 
+and we also have the beneﬁt --  
+3 
+Q 
+I apologize, Mr. Huang.   
+4 
+A 
+-- and also we have the beneﬁt of developing future leaders.  
+5 
+Q 
+How many of those people prior to this month were solely responsible for compliance 
+6 
+funcƟons?  
+7 
+A 
+Well, Tim Teter, and that would be one.  And working along with our CFO.  And then 
+8 
+it has to be in collaboraƟon, of course, with our operaƟons team and our ﬁeld operaƟons team.   
+9 
+So the compliance organizaƟon reports into Tim Teter today, but they have to -- he has to 
+10 
+work and his team has to work across a large, large number of execuƟve teams in order to do their 
+11 
+job.  
+12 
+Q 
+Are there any other details you've disclosed to your board related to your relaƟonship 
+13 
+with Alice Huang that have not become public yet or been discussed today?  
+14 
+A 
+Not that I know of.  
+15 
+Q 
+Are there any other details you've disclosed to your board related to Megaspeed that 
+16 
+have not become public yet or have not been discussed today?  
+17 
+A 
+Not that I'm aware.   
+18 
+Q 
+Are there any other details you've disclosed to your board related to chip diversion that 
+19 
+have not become public yet or been discussed today? 
+20 
+A 
+Not that I know of.  
+21 
+Q 
+With respect to any quesƟon you were unable to completely answer today, will you 
+22 
+commit to share a wriƩen response with us?  
+23 
+A 
+We would take it --  
+24
+
+
+----- page 240 -----
+
+240
+Mr. Levy.
+You're asking if -- repeat the question.
+2
+If there's any question where he was not able to completely answer it today,
+3
+will he commit to share a written response with us?
+4
+Mr. Levy.
+We can get back to you.
+5
+Thank you.
+6
+And with that, I will turn to Ranking Member Meeks.
+7
+Mr. Meeks.
+. Thank you.
+8
+I've just got some quick questions I want to ask.
+9
+Do you consider AMD to be your biggest domestic rival in the chip industry?
+10
+Mr. Huang. We have a lot of rivals, sir. Google is a rival, Amazon is a rival, AWs, AMD of
+11
+course.
+But we have rivals. We have many competitors --
+12
+Mr. Meeks.  So you have rivals.
+13
+Mr. Huang.
+We have a lot of rivals.
+14
+Mr. Meeks.
+So was any part of your motivation to sell chips to China an effort to maintain
+15
+your lead over AMD or any of the other rivals?
+16
+Mr. Huang.
+That's a consideration, but our position --
+17
+Mr. Meeks.
+But it has to be because that's part of your job, right?
+18
+Mr. Huang.
+Yeah. Itisa--
+19
+Mr. Meeks.
+That's part of -- you want to make sure that you can -- it's got to be a
+20
+consideration.
+21
+Mr. Huang.
+It is a consideration.
+22
+Mr. Meeks.
+What about to maintain your lead over Huawei?
+23
+Mr. Huang.
+That's a very high consideration, sir.
+24
+Mr. Meeks.
+Okay. And do you consider it an existential threat to Nvidia if Huawei has the
+240
+
+
+----- page 241 -----
+
+241 
+ 
+241
+majority share of the Chinese market?  I think that you basically said yes, right?   
+1 
+Mr. Huang.  Yes, sir.   
+2 
+Mr. Meeks.  Okay.  And did you ever speak about concerns of chip diversion in China with 
+3 
+execuƟves from AMD or any other rival?   
+4 
+Mr. Huang.  Not that I recall, sir.   
+5 
+Mr. Meeks.  Okay.  And did Nvidia and AMD or any other rival ever share best pracƟces 
+6 
+with one another about how to reduce the risk of chip diversion when selling to Chinese customers?   
+7 
+Mr. Huang.  Chip diversion happens when we don't sell to Chinese customers.  When we 
+8 
+sell to Chinese customers, then they would have chips, and they won't need to rely on diverted, 
+9 
+smuggled chips.   
+10 
+Smuggling happens when we fully ban our technology from a market and the only way to get 
+11 
+that technology is through smuggling.   
+12 
+Mr. Meeks.  So we talked about that there were some chips that had been diverted into 
+13 
+China.  And so did diversion to sancƟoned enƟƟes like the military occur?  That's what I want to be 
+14 
+more speciﬁc about.   
+15 
+Mr. Huang.  I don't know that for a fact, sir.  But once a chip is smuggled into a country, 
+16 
+who knows where it shows up?   
+17 
+Mr. Meeks.  And the reason I ask those quesƟons is because, I mean, your statements about 
+18 
+America and America's naƟonal security, et cetera, and it would seem and I would hope that other 
+19 
+companies would be -- you all would talk together, all talk together or have recommendaƟons to the 
+20 
+administraƟon or others, this is what needs to be done for the beƩerment of the United States of 
+21 
+America as opposed to at some Ɵmes trying to get a compeƟƟve advantage over one another.   
+22 
+But I'm running out of Ɵme.  I had a few other outstanding quesƟons I wanted to have 
+23 
+related speciﬁcally to the White House soliciƟng a contribuƟon from Nvidia for the President's 
+24
+
+
+
+########## Teter discussion (pages 44-45) ##########
+----- page 44 -----
+
+44 
+ 
+44
+in the years 2023 or 2024?  
+1 
+A 
+Not in 2023.  Maybe in 2024.  
+2 
+Q 
+With whom?  
+3 
+A 
+I'm sorry?   
+4 
+Q 
+With whom did those conversaƟons take place?  
+5 
+A 
+Tim Teter, my GC.   
+6 
+Q 
+Why would you have been discussing the ownership structure and ownership history of 
+7 
+Megaspeed with Tim Teter in 2024?   
+8 
+Mr. Levy.  And I'd just be careful.  These are aƩorney-client privilege communicaƟons, and 
+9 
+I know you're going to be respecƞul of that.   
+10 
+Mr. Huang.  I don't recall exactly the moment that we -- that I learned about it, but at some 
+11 
+point, I learned that this is a Singaporean company with a Singaporean owner and headquartered in 
+12 
+Singapore, building data centers in Southeast Asia. 
+13 
+  And why would that have caused you to discuss their structure and ownership 
+14 
+history with Mr. Teter?  
+15 
+Mr. Huang.  I don't recall the reason for the conversaƟon.  
+16 
+Chairman Mast.  Do you pay greater aƩenƟon to larger clients?   
+17 
+Mr. Huang.  I pay --  
+18 
+Mr. Levy.  Can you --  
+19 
+Chairman Mast.  Sounded like he had an answer. 
+20 
+Mr. Levy.  Well, the quesƟon to me just wasn't clear.  
+21 
+Chairman Mast.  Do you pay a greater aƩenƟon to larger clients than smaller clients?  
+22 
+Larger purchasers of chips than smaller purchasers of chips?   
+23 
+Mr. Levy.  When you say "pay aƩenƟon," what do you mean by that?   
+24
+
+
+----- page 45 -----
+
+45 
+ 
+45
+Chairman Mast.  Make sure you know more about them, give them more care, work to have 
+1 
+them become larger and larger purchasers.   
+2 
+Do you pay more aƩenƟon to larger purchasers?   
+3 
+Mr. Huang.  It depends on -- it depends on the maƩer at hand.  If it's related to --  
+4 
+Chairman Mast.  You're responsible to your board, are you not, the board you are a part of?   
+5 
+Mr. Levy.  He's trying to answer your quesƟon and you keep interrupƟng him, and I'd just 
+6 
+ask you to allow him to ﬁnish.  
+7 
+Chairman Mast.  I think that was the ﬁrst Ɵme.  It's not a conƟnuaƟon.  
+8 
+Mr. Huang.  It depends on the maƩer that's being discussed.  If it's related to business or 
+9 
+supply or -- it might.  I think the larger the company, obviously, the greater the challenges.  
+10 
+Chairman Mast.  You outlined the size of your company already somewhere north of $3.5 
+11 
+trillion today, maybe south of $4 trillion?  I don't know the exact number, but that would be roughly 
+12 
+the value of your company today?   
+13 
+Mr. Huang.  Approximately.  
+14 
+Chairman Mast.  Approximately.  Again, I don't know the exact answer to that today.   
+15 
+What, approximately, was the value of your company in Q4 of 2023?   
+16 
+Mr. Huang.  I don't recall. 
+17 
+  Do you regularly discuss the ownership history and structure of Nvidia's clients 
+18 
+with Mr. Teter?   
+19 
+Mr. Levy.  I think that's geƫng into aƩorney-client privilege. 
+20 
+  Do you regularly discuss the ownership structure and history of Nvidia clients 
+21 
+with Mr. Teter for no speciﬁc memorable reason?   
+22 
+Mr. Levy.  Again, I think that --  
+23 
+  Let's go oﬀ record, please.   
+24
+
+
+
+########## Kang Wei (pages 150-151) ##########
+----- page 150 -----
+
+150 
+ 
+150
+A 
+Raymond.  
+1 
+Q 
+How did -- could you describe that interacƟon?  
+2 
+A 
+It was an event -- a hosted event by Nvidia where we invited Southeast Asia regional 
+3 
+cloud partners and our sales force, and it was a celebraƟon event in Singapore. 
+4 
+Q 
+So -- 
+5 
+A 
+The event had 40 to 50 people -- 
+6 
+Q 
+I understand, Mr. Huang.  So you remember the details of the event, but you don't 
+7 
+remember who expressed interest in who?  Was it at a later point she began -- you know, things 
+8 
+evolved from a business relaƟonship to something else?  
+9 
+A 
+I made the ﬁrst move.   
+10 
+Q 
+Are you familiar with the name Hu Xiaowei? 
+11 
+A 
+Not that I recall.  
+12 
+Q 
+Are you familiar with the Prince Group?  The Prince Group?  
+13 
+A 
+Not that I know of.  
+14 
+Q 
+Do you have any knowledge or suspicion of how Megaspeed or similar companies 
+15 
+physically smuggled chips into China?  
+16 
+A 
+Not that I know of.  
+17 
+Q 
+You said you're not familiar with Novagate Cloud?  
+18 
+A 
+Who?   
+19 
+Q 
+Novagate Cloud.   
+20 
+A 
+Novagate?   
+21 
+Q 
+Cloud.  A company.   
+22 
+A 
+Not to my recollecƟon.  
+23 
+Q 
+So you've never been involved in a conversaƟon about Novagate Cloud?  
+24
+
+
+----- page 151 -----
+
+151
+A
+Not to my recollection.
+2
+Q
+Are you familiar with Century Litong?
+3
+A
+Not to my recollection.
+4
+Q
+So, in the course of preparing for today, no one discussed with you Novagate Cloud and
+5
+Century Litong being Nvidia cloud partners or associated with Megaspeed?
+6
+Mr. Levy.
+ Whatever he discussed during preparations with counsel would be protected by
+7
+the attorney-client privilege.  If you want to ask the question a different way, feel free.
+8
+BY
+9
+Even amidst this high-profile testimony and all the reporting about the affiliations
+10
+between Novagate Cloud, Century Litong, and Megaspeed, you don't know what those companies
+11
+are?
+12
+A
+[Nonverbal response.]
+13
+Q
+Do you read the news, Mr. Huang, frequently?
+14
+A
+I didn't read that news.
+15
+Q
+Do you read The New York Times?
+16
+A
+I try not to.
+17
+Q
+Do you read
+18
+A
+Not regularly.
+19
+Q
+Do you read The Information?
+20
+A
+Not regularly.
+21
+Q
+Have you read either of those three sources' reporting about this Megaspeed situation?
+22
+A
+I have not.
+23
+Q
+According to news reports, you spoke to your board for hours before your
+24
+reinstatement.  What did you discuss?
+151
+
+
+
+########## end of interview (pages 253-253) ##########
+----- page 253 -----
+
+253 
+ 
+253
+ 
+ 
+ 
+CerƟﬁcate of Deponent/Interviewee 
+1 
+ 
+2 
+ 
+3 
+ 
+I have read the foregoing ____ pages, which contain the correct transcript of the answers made 
+4 
+by me to the quesƟons therein recorded. 
+5 
+ 
+6 
+ 
+7 
+ 
+8 
+ 
+ 
+ 
+ 
+ 
+_____________________________ 
+9 
+ 
+ 
+ 
+ 
+ 
+ 
+Witness Name 
+10 
+ 
+11 
+ 
+12 
+ 
+ 
+ 
+ 
+ 
+_____________________________ 
+13 
+ 
+ 
+ 
+ 
+ 
+ 
+    Date 
+14 
+ 
+15
+
+
+########## procedural rules / oath (pages 9-10) ##########
+----- page 9 -----
+
+9
+1
+response truthful.  A deliberate failure to disclose information can constitute a false statement.
+2
+Doyou understand that?
+3
+Mr. Huang.
+I do.
+4
+Is there any reason you are unable to provide truthful answers to today's
+5
+questions?
+6
+Mr. Huang.
+No.
+7
+The Federal Rules of Evidence, Criminal and Civil Procedure are not applicable
+8
+for today's interview. As committee staff have discussed with your counsel, a witness' attorney may
+9
+not instruct the witness to refuse an answer -- to refuse to answer a question except to preserve a
+10
+11
+derived from common law.  If necessary, we will go off record and stop the clock to address any
+12
+disputed assertions of privileges.
+13
+Finally, I will make a note for the members and staff here today that the content of what we
+14
+discuss here today should remain confidential until the interview concludes. We ask that you not
+15
+speak, post, or otherwise communicate to any outside individuals regarding the specific content of
+16
+this interview until the interview has concluded.
+17
+For this reason, the marked exhibits that we use today will remain with the court reporter so
+18
+that they can go in the official transcript, and any copies of those exhibits will be returned to us when
+19
+we wrap up.
+20
+I would also like to remind everyone present that, pursuant to the procedures agreed
+21
+between the committees and the witness, video or audio recording of this interview will not be
+22
+permitted nor will photography be allowed in the interview room or the anteroom once we have
+23
+begun.I will pause briefly to allow each of the members present to confirm that they understand
+24
+and agree to these procedures on behalf of both themselves and the members of their staff that are
+9
+
+
+----- page 10 -----
+
+10
+present.
+2
+Chairman Mast.  Brian Mast. I agree to these provisions on behalf of myself and all of my
+3
+staff.
+4
+Chairman Moolenaar.John Moolenaar, and I agree to these provisions on behalf of myself
+5
+and all my staff.
+6
+Mr. Meeks.
+Ranking Member Meeks, ranking member of Foreign Affairs. I agree on behalf
+7
+of myself and all of my staff.
+8
+As discussed with counsel for the witness -- sorry.  Do you understand and
+9
+agree to these procedures as just described?
+10
+Mr. Huang.
+Ido.
+11
+As discussed with counsel for the witness, the committees will provide the
+12
+witness and his counsel --
+13
+Mr. Levy.
+Who else is in here?
+14
+ChairmanMast.
+There are no other members in here as I know of right now.
+15
+As discussed with counsel for the witness, the committees will provide the
+16
+witness and his counsel with a reasonable amountof time toreview the transcript for errata or
+17
+requested redactions before publicly releasing the transcript. The witness is invited to submit a
+18
+letter for the record identifying claimed errata, and the committees have agreed to consider
+19
+reasonable requests for redactions, as necessary, to prevent the release of legitimately sensitive
+20
+confidentialinformation.
+21
+Before we begin the first round of questions, we will afford minority, the witness, and counsel
+22
+for the witness the opportunity to offer any preliminary remarks.
+23
+That's all I have. Anything from my minority counterparts before we swear the witness in?
+24
+Chairman Mast.
+Then let's clear the room of those --
+10
+
+
+
+########## KEYWORD: train ##########
+[page 31] ...g.    6  Chairman Moolenaar.  Well, okay.  So let me ask you this:  Do you have a naƟonal  7  security clearance?    8  Mr. Huang.  From Ɵme to Ɵme, sir.    9  Chairman Moolenaar.  Do you receive any training when you receive a naƟonal security  10  clearance on how other intelligence is gained and your responsibiliƟes with that naƟonal security?   11  Is there any government training for that?    12  ...
+[page 31] ...  Do you receive any training when you receive a naƟonal security  10  clearance on how other intelligence is gained and your responsibiliƟes with that naƟonal security?   11  Is there any government training for that?    12  Mr. Huang.  Not that I recall, sir.   13  Chairman Mast.  Which clearance do you hold?    14  Mr. Levy.  Today or in the past?    15  Chairman Mast.  "Hold" refers to the present....
+[page 39] ...9 Chairman Moolenaar. That's correct. 20 Mr. Levy.Yeah. 21 Chairman Moolenaar. But a lot of companies would have -- you know, the government 22 would provide that briefing. 23 But did you do internal training on this? 24 Mr. Levy. On what, sir? 39  ...
+[page 62] ...?   12  A  In the case of -- excuse me.  In the case of legal, it would be Tim Teter.  In the case of  13  ﬁnance, it would be ColeƩe Kress.  And they're both excellent.   14  Q  Are you aware of any training that members of the compliance team receives when  15  they're onboarded about how to do export control compliance?   16  A  I'm not personally aware, but I believe the team is very capable.  17  ...
+[page 95] ... 95    95 A  I don't recall.   1  Q  Would that be something that you would be made aware of?   2  A  I don't know.   3  Q  About your GPUs being potenƟally used to train facial recogniƟon soŌware to idenƟfy  4  groups that have been publicly idenƟﬁed by the United States Government as being part of a  5  genocide?   6  A  I don't know.   7  Q  If that were to come to...
+[page 106] ...o the extent that we are allowed to sell to those companies, are  1  customers.   2  Q  Now, during that interview, you said -- you referred to how DeepSeek used Nvidia's H20  3  chips to opƟmize its training.  Does that sound right?   4  A  I don't recall what I said during that interview.   5  Q  But if I were to say DeepSeek used Nvidia's H20 chips to opƟmize its training, does that  6  sound right ...
+[page 106] ...s H20  3  chips to opƟmize its training.  Does that sound right?   4  A  I don't recall what I said during that interview.   5  Q  But if I were to say DeepSeek used Nvidia's H20 chips to opƟmize its training, does that  6  sound right to you?   7  A  That sounds right.   8  Q  Okay.  A correct statement of fact?    9  Now, do you agree that DeepSeek, as a model, can be used by the Chinese military in ...
+[page 108] ...- so this is a statement that you made in 20 an interview with CNN in or around July 13, 2025. You said -- the first person -- the CNN interview 21 asked if DeepSeek could be dangerous because it was trained in China, and you said, first of all, 22 there's no evidence of that. 23 Does that sound like something you would say? 24 A I don't -- I don't recall the conversation, but DeepSeek is obviously tra...
+[page 108] ...ained in China, and you said, first of all, 22 there's no evidence of that. 23 Does that sound like something you would say? 24 A I don't -- I don't recall the conversation, but DeepSeek is obviously trained in China, and 108  ...
+
+########## KEYWORD: Kang Wei ##########
+[page 125] ... 125    125 In terms of China -- and, you know, I'm going to ask a few quesƟons before turning it  1  on -- turning it over to my colleague.  You've known Kang Wei for many years from the gaming  2  industry.  What was that relaƟonship?  You know, there's Wall Street Journal reporƟng that he  3  actually was working for the Chinese Government to build data cent...
+[page 134] ... Q The last 2 years? The last 5 years? The last 10 years? 2 A Last couple of years. 3 Q Will you share copies of any electronic communications between you or other Nvidia 4 employees and Alice Huang, Kang Wei, or Megaspeed with us? 5 Mr. Levy.  We will consult with counsel for the company and get back to you. 6 BY 7 Q Have you deleted any electronic communications with Alice Huang? 8 A I routinely -- I do...
+[page 135] ... 135 Q Do you use WeChat? 2 A I do not. I use WhatsApp and Messenger. 3 Q Did you ever ask Alice Huang or Kang Wei to help you with a regulatory issue in China, or 4 did either ever connect you with a Chinese Government official? 5 A Could you go slower, please? 6 Q Did you ever ask Alice Huang or Kang Wei to hel...
+[page 135] ...ang or Kang Wei to help you with a regulatory issue in China, or 4 did either ever connect you with a Chinese Government official? 5 A Could you go slower, please? 6 Q Did you ever ask Alice Huang or Kang Wei to help you with a regulatory issue in China, or 7 did either ever connect you with a Chinese Government official? 8 A No. And, specifically, I also don't know the second name. 9 Q Were you aware tha...
+[page 153] ...  Thank you.    19  [Recess.]   20    Okay.  We're going back on record.    21  BY    22  Q  Mr. Huang, I want to loop back quickly to the relaƟonship with the man that we  23  understand to be named Kang Wei.    24  ...
+[page 154] ...minute to read it. 6 This is a Wall Street Journal article from November 12th, 2026, titled, "A Mystery 7 Businessman Introduced Jensen Huang to His Paramour.  It Was Her Husband." 8 It's subtitled, "Kang Wei appeared to accept that his wife Alice Huang was in a romantic 9 relationship and spoke openly of her closeness to the Nvidia chief." 10 There is then a picture at the top of the article. Mr. Huang, ...
+[page 208] ...y written memorialization from the administration beyond what's public of 4 this you have? 5 A I've not personally seen it, but I would expect that it's -- expect it to be so. 6 Q I want to return to Kang Wei.Alice never discussed her husband with you? 7 A I knew she was married because at some point she mentioned it, but, no, she never 8 discussed her husband with me. 9 Q Did she bring that up?  Did you ...
+
+########## KEYWORD: Teter ##########
+[page 29] ...ed those site visits? 13 Mr. Huang.  It was under the supervision of our legal and compliance department. 14 Chairman Mast. Who is in charge of that legal and compliance department? 15 Mr. Huang. Tim Teter. 16 Chairman Mast.  And who did the actual inspections beneath Tim Teter? 17 Mr. Huang. I don't know. 18 BY 19 Q Mr. Huang, as far as you are aware, did Nvidia employ methods other than site visits t...
+[page 29] ...legal and compliance department. 14 Chairman Mast. Who is in charge of that legal and compliance department? 15 Mr. Huang. Tim Teter. 16 Chairman Mast.  And who did the actual inspections beneath Tim Teter? 17 Mr. Huang. I don't know. 18 BY 19 Q Mr. Huang, as far as you are aware, did Nvidia employ methods other than site visits to 20 help verify the physical location of Nvidia chips sold to Megaspeed?...
+[page 44] ... 44    44 in the years 2023 or 2024?   1  A  Not in 2023.  Maybe in 2024.   2  Q  With whom?   3  A  I'm sorry?    4  Q  With whom did those conversaƟons take place?   5  A  Tim Teter, my GC.    6  Q  Why would you have been discussing the ownership structure and ownership history of  7  Megaspeed with Tim Teter in 2024?    8  Mr. Levy.  And I'd just be careful.  These are aƩorney...
+[page 44] ...ry?    4  Q  With whom did those conversaƟons take place?   5  A  Tim Teter, my GC.    6  Q  Why would you have been discussing the ownership structure and ownership history of  7  Megaspeed with Tim Teter in 2024?    8  Mr. Levy.  And I'd just be careful.  These are aƩorney-client privilege communicaƟons, and  9  I know you're going to be respecƞul of that.    10  Mr. Huang.  I don't recall exactly th...
+[page 45] ...t, approximately, was the value of your company in Q4 of 2023?    16  Mr. Huang.  I don't recall.  17    Do you regularly discuss the ownership history and structure of Nvidia's clients  18  with Mr. Teter?    19  Mr. Levy.  I think that's geƫng into aƩorney-client privilege.  20    Do you regularly discuss the ownership structure and history of Nvidia clients  21  with Mr. Teter for no speciﬁc memorab...
+[page 45] ... clients  18  with Mr. Teter?    19  Mr. Levy.  I think that's geƫng into aƩorney-client privilege.  20    Do you regularly discuss the ownership structure and history of Nvidia clients  21  with Mr. Teter for no speciﬁc memorable reason?    22  Mr. Levy.  Again, I think that --   23    Let's go oﬀ record, please.    24  ...
+[page 46] ... 46 [Discussion off the record.] 2 Going back on the record. 3 BY 4 Q Mr. Huang, the question was, do you regularly communicate with Mr. Teter about the 5 ownership structure and history of Nvidia's clients just in general, for no specific reason? 6 A When we were starting to develop businesses with Southeast Asian cloud service 7 providers...
+[page 46] ... important for us to understand as we screen them as a partner what 12 their identities are, what their ownership is, who their customers are. 13 Q Was there any specific reason that you spoke to Mr. Teter about the ownership 14 structureandhistoryofMegaspeedin2024? 15 A It wasn't -- 16 Mr. Levy. . I think that's privilege. 17 Okay. So my understanding is that you're not answering the question because ...
+
+########## KEYWORD: sworn ##########
+[page 11] ...could please now leave. 5 The court reporter will now swear the witness in, after which, Mr. Huang intends to make an 6 initial opening statement that will not count against question time. 7 [Witness sworn.] 8 Mr. Huang. Is this on? 9 Chairman Mast. It is. We hear you clearly. 10 Mr. Huang. Chairman Mast, Ranking Member Meeks, Chairman Moolenaar, Ranking Member 11 Khanna, and congressional staff, thank...
+
+########## KEYWORD: oath ##########
+[page 8] ...t? 15 Mr. Huang. I do. 16 Is there any reason you are unable to provide truthful answers to today's 17 interview questions? 18 Mr. Huang. No. 19 Witnesses that knowingly provide false testimony under oath could be subject 20 to criminal prosecution for perjury under 18 U.s.C., section 1621. This includes, for example, stating 21 that you do not recall something when, in fact, you do. Do you understand...
+[page 15] ...e.  Your company has said publicly  8  and to U.S. Government oﬃcials mulƟple Ɵmes smuggling of AI chips to China is not real.    9  And my quesƟon for you right now is:  Do you sƟll say today, under oath, that there is no  10  evidence of any AI chip diversion?    11  Mr. Huang.  We take export controls seriously.  Our company does.  I do.  When issues  12  are brought to our aƩenƟon, we have a stron...
+
+########## KEYWORD: adjourn ##########
+[page 252] ...ow use that as leverage to shake down either you or your company for future 12 contributions? Yes or no? 13 Mr. Huang. No, sir. 14 We're off the record. 15 [Whereupon, at 8:40 p.m., the interview was adjourned.] 252  ...
+
+########## KEYWORD: recess ##########
+[page 52] ...let everybody mentally reorient themselves and use the restrooms. Does 5, 18 10 minutes work? 19 Mr. Levy. Yeah. 20 Let's go with 10 minutes then. 21 Mr. Levy. Ten sounds good. 22 Off the record. 23 [Recess.] 24 Good morning, Mr. Huang. 52  ...
+[page 89] ... 89 Mr. Huang. Yes, of course. 2 Thank you. 3 Mr. Meeks. Thank you. 4 We'll go off the record. 5 [Recess.] 6 BY 7 Mr. Huang, could we return to a topic that was raised in the prior sessions? 8 So previously there were questions about Megaspeed.  And so my first question to you is, in 9 2024, was Megaspe...
+[page 121] ...19 as being used to surveil Uyghurs 12 in furtherance of China's genocide in the Xinjiang region? 13 A I did not. 14 With that, I'll yield the remainder of my time.  Thank you. 15 Off the record. 16 [Recess.] 121  ...
+[page 153] ...s call?   14  A  I did not.   15  Q  Did you discuss this call with anyone else that is not your counsel?   16  A  Well, I discussed it with my board.   17  Q  Thank you.    18  A  Thank you.    19  [Recess.]   20    Okay.  We're going back on record.    21  BY    22  Q  Mr. Huang, I want to loop back quickly to the relaƟonship with the man that we  23  understand to be named Kang Wei.    24  ...
+[page 183] ...op contact  10  with Alice.  It was someƟme later.  But these two events were independent.    11    We're out of Ɵme.  We can come back to this in the last half hour.  We'll go  12  oﬀ record.   13  [Recess.] 14  ...
+[page 217] ...f the United States. 16 Thank you. 17 One final question for my segment. 18 Mr. Levy. I think we're at time. 19 We're at time. 20 Thank you, Mr. Huang. 21 Mr. Huang. Thank you. 22 Off the record. 23 [Recess.] 24 Let's go ahead and go back on the record and start the clock. There we go. 217  ...
+[page 234] ... 234 [Recess.] 2 Mr. Levy.  Mr. Huang, you were having -- you were responding to questions from Ranking 3 Member Meeks and his counsel about the licensing fee and whether there was a negotiation on the 4 licensin...

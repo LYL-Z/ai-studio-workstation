@@ -1,0 +1,834 @@
+Oral History of Jensen Huang
+
+
+
+            Interviewed by:
+          Douglas Fairbairn
+            Hansen Hsu
+
+
+
+
+
+       Recorded August 9, 2024
+
+
+
+
+
+ CHM Reference number: 2024.0118
+
+ © 2024 Computer History Museum
+
+                                                                              Oral History of Jensen Huang
+
+
+
+Hsu: It is August 9th, 2024, and I am Hanson Hsu with the Computer History Museum, here with Doug
+Fairbairn, also with the Computer History Museum, and we're here with Jensen Huang. Thank you for
+coming. And so, we'll start with where and when were you born and talk about your early years.
+
+
+Jensen: I was born in Taipei, Taiwan, February 17th, 1963. It is the same year that Michael Jordan was
+born, it is the year right before the IBM System 360 was announced. Pretty good year.
+
+
+Hsu: And could you talk about growing up in Taiwan?
+
+
+Jensen: I was there for about five years. My parents, my father got a job to start an oil refinery in
+Thailand. And so, when we were five years old, we moved to Thailand. And we were there for about four
+years or so. And in 1973, there was a coup, and there was a fair amount of unrest in Thailand. We loved
+living in Thailand. I remember a lot about living in Thailand. People were nice, the food was great. Kind of
+fun growing up there. And because of the unrest, my parents thought it would be good for us to come to
+the United States, and so they sent my older brother and I to U.S. And we stayed with our uncle in
+Tacoma, Washington for a few months as we found a private school to go to, a boarding school to go to.
+
+
+And the boarding school happened to be in Oneida, Kentucky, of all places. Clark County, Kentucky. And
+so, we moved there, and we went to school there for a couple years before we hooked up with our
+parents again back in Tacoma, Washington. And that was kind of the port of entry for Asians, for people
+in Asia, coming to the United States, immigrating to the United States. And so, we met up back there
+again, and then we moved down to Oregon, where my father found a job as an instrumentation engineer,
+building paper mills and the beginnings of building fabs and things like that.
+
+
+Hsu: Thank you. So what were your childhood interests? Hobbies, subjects in school, books?
+
+
+Jensen: When I was young, my interests were school. School and sports. And I was on the swim team, I
+was on the table tennis team, also on the soccer team. Somehow, I really enjoyed sports and really
+enjoyed school. And so I did those two things. I played a lot of tennis, played a lot of table tennis. When I
+was 14, I think it was 13 or 14, I started playing table tennis quite seriously. And it was in Oregon at the
+time, and so I played table tennis just about every single day, seven days a week, for about three or four
+years. Got quite good, went to the U.S. Open, went to the U.S. Closed tournaments, and that was a very
+big part of my life, I really enjoyed table tennis. I enjoy table tennis to this day. I don't play it, but I watch it.
+But that was it, school and sports.
+
+
+Hsu: And how do you come to be interested in electronics, or computers?
+
+
+Jensen: Well, I was always good in science and math. And that was probably very heavily influenced by
+my father. He was an engineer, and he was excellent in science and math. His field is instrumentation
+and chemicals, and he's incredible in that field of science and engineering. And so, I was always inspired
+to do the same. And it wasn't until in high school, in a lot of ways, I would have probably been a
+petroleum engineer of all things, if not for high school. And during high school, there was a computer in
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 2 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+our lab, of all things. That computer was a teletype, if you remember, connected to a mainframe. And
+there were some kids that were part of the computer club and the math club and the science club, and so
+I was part of all three clubs. and it turns out, all three clubs had basically the same four people. And so,
+we became good friends. When it was time to go to college, I went to college in the same place that my
+best friend at the time, Dean Verheiden, chose to go to Oregon State, and I thought, Oregon State's just
+fine, and we both enrolled in a field that was very heavy on science and math, and it was engineering.
+And so electrical engineering was the choice that we made. So, between the exposure to computers in
+high school, being part of the club that really enjoyed science and math and computers, that was kind of
+the direction I chose. And it was a great direction. My parents thought that I could have still had a great
+career as a petroleum engineer, but I decided that maybe electrical engineering and computer science
+would be my future, and it turned out okay.
+
+
+Hsu: Could you talk more about your experiences or influences at college and in graduate school?
+
+
+Jensen: I think that meeting the people that I met in high school led to electrical engineering. And while I
+was in electrical engineering, I went to school rather young because I skipped two grades. I was
+particularly young compared to the other kids. The electrical engineering class was something like 250
+people or so, EE Fundies1 at Oregon State University was like 250 people, and 246 boys and four girls,
+and I was the youngest kid. And I remembered seeing Lori, my wife, today, and we met in EE Fundies
+lab. And I was fortunate enough to be in the same lab team as her, and I suggested that we ought to do
+homework together every weekend. And that was my way of asking a girl out for a date, I guess. So my
+pickup line was, "You want to see my homework?" And I knew that was my superpowers. I was good at
+homework, and I did well in school. So every weekend we would get together, and that was probably the
+second-best thing that's ever happened to me. So, the first one was just choosing electrical engineering,
+that was a great thing. And it turned out that choosing electrical engineering put the two of us in the same
+path, and that we've been together ever since. And so those two experiences really formed almost
+everything else.
+
+
+Hsu: Great. Did you have any important influencers, such as mentors, heroes, or teachers?
+
+
+Jensen: I've always found that learning from unusual places and getting advice and insight and
+inspiration from just about everybody that I meet has really formed the way I think. And, of course, we had
+great teachers, Professor Amort and EE Fundies, Dr. Hennessy at Stanford as well as the most important
+books, some of the most important books that shaped our careers, Carver Mead. There are many great
+teachers and influencers in how we think and formed our career. But the things that I found that's been
+the most inspirational to me are people who are making a living. They're gardeners or dishwashers or
+cooks or painters and artists. They're striving to make a living through great craft and doing the best work
+that they can and trying to support their families however they could.
+
+
+One of my favorite memories is when our family went to Kyoto one year and we were going through the
+famous moss garden in what I think is the Silver Temple. And there was a gardener squatting down,
+
+
+1 Electrical Engineering Fundamentals courses
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 3 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+picking moss, and all the tourists kind of walked by him. And I stopped and I was amazed by what he was
+doing. It was incredibly hot in Kyoto in the summer, completely still air. The humidity is so heavy, it's
+intolerable. And all of the tourists are walking as fast as they can to the shade, and here's this gardener
+squatting down, picking moss. And he had a little bamboo picker and a little bamboo basket and no hat,
+just squatting down, picking the moss. And I'm looking at the basket and there's hardly anything in there.
+And I stopped to ask him what he was doing, and his English was perfect. And he said, "I'm taking care of
+my garden." And I said, "But it looks perfect," and he says, "No, if you look carefully, there's some dead
+moss." And he's picking the dead moss. And I said, "But your garden is enormous." And he says, "I have
+plenty of time." And that phrase, "I have plenty of time," I repeat constantly. People come to me all the
+time, "Jensen, you must be really busy." I always say, "I have plenty of time." We were talking earlier, I
+have plenty of time. Whatever I'm working on, I have plenty of time. I don't wear a watch because
+whatever I'm doing is the most important thing at the time.
+
+
+I think learning…with an aspiration for tackling that enormous, beautiful, exquisite garden, one tiny piece
+of moss at a time, and realizing that you have lots of time. If you dedicate yourself to it, prioritize your life
+to do that, you have plenty of time, it's such a great way to live. And I think to this day, I try to live that
+way. If you prioritize your life and you don't pile on a lot of things that are, in the end, not that meaningful
+to you, if you prioritize your life properly and you dedicate yourself to that priority, you have plenty of time
+to do your life's work. And so, these kinds of experiences, meeting people who are elevating their craft,
+whatever it is, dedicating their life to it, working incredibly hard, having such wonderful spirit, doing
+whatever job they have, I love that, and they always lift me, and inspire me.
+
+
+Hsu: Great. Thank you. Talk about your first job, and what did you learn from it?
+
+
+Jensen: Well, my first job, my first regularly paying job was Denny's. My older brother got it for me. I was
+incredibly shy and never left the house and didn't know how to leave the house, except, with my bicycle or
+something. And my older brother is outgoing, loves just being with people, and he got a job as a
+dishwasher and then became a busboy and a waiter at Denny's in downtown Portland. And he said, "You
+ought to come work and get a job," and so he arranged for an interview for me, and, I got a job as a
+dishwasher, and he taught me how to be a dishwasher. Then I became a busboy. He taught me how to
+be a busboy and then became a waiter. He taught me how to be a waiter, and that was my first job. I
+learned the value of hard work, of course, and like everything else, whether it was dishwashing or
+cleaning bathrooms at Denny's or, busing tables or waiting tables, I always did the very best I could and
+left everything on the field, you know. And so in my eight-hour shift, I worked every second of it and did
+the best work that I could and always left it, immaculately for the next shift. And so I got to learn to interact
+with people and became less shy, learned how to be in service to someone else, create a great
+experience for them, listen to complaints, learning how to deal with complaints. And although the
+customer's always right, ultimately, you're also running a business at Denny's, and finding a solution for
+the customer and the business is something that I had to learn along the way. And so, I did all that when I
+was a kid, and I loved that. Yeah, that was my first job.
+
+
+My first job after graduation was AMD, and I loved that job. And I had a choice of just about every
+semiconductor company, and I chose AMD. I was really, really quite excited about the bipolar
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 4 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+microprocessors that this team was building, and it got me exposed to designing large chips. And my part
+of the CPU was the instruction decoder and sequencer and scheduling all of the pipelines, and so that
+was incredibly fun to do. So anyways, those were great jobs.
+
+
+Hsu: Thank you. And could you talk about your role at LSI Logic? What motivated the move, what was
+your role there, and what you learned in your major accomplishments there?
+
+
+Jensen: When I was interviewing for a job at Oregon State University, I got a job offer from just about
+everybody I interviewed with, and I had a choice between AMD, Intel, LSI Logic, National, TI, just about
+all of the semiconductor companies. And in the end, I had to choose between AMD and LSI. I couldn't
+exactly decide, and I ended up choosing AMD because I wanted to go work on building a microprocessor,
+and that was a good decision. I learned a lot about the tradeoff between ECL, TTL, and CMOS, and it
+really helped you hone your understanding of the scaling laws and the tradeoff between performance and
+density and power and AC power versus DC power, static power versus dynamic power. All of those
+learnings and tradeoffs happened in one place for me. So I learned a lot about chip design and tradeoffs
+of various process technologies and how to think about performance and power and density. And so that
+was fun, I really enjoyed that. So I chose to go to AMD.
+
+
+LSI Logic never gave up on me, and it turned out that one of my office mates, she was terrific, and she
+went to a company called LSI Logic and when she got there, she learned from the people there that they
+tried to recruit me out of school. And so, she contacted me again and said, "We're working on some really
+great things at LSI Logic." And now that I worked at AMD, I realized how impactful LSI Logic was going to
+be, and the reason for that is because we built all of our chips by hand at AMD. And it was during the time
+when EDA was becoming more capable. And I remember I was working on my instruction decoder, and I
+downloaded two open-source software packages, Espresso and Equantot. Equantot takes truth tables--
+or takes equations and turns them into truth tables, and Espresso optimizes that truth table to a better,
+more optimized truth table. And so those two open-source tools from Berkeley enabled me to be a lot
+more productive. And although the results still required a lot of massaging and you have to know how to
+use the tools, the results were very impressive, and it made it possible for me to handle much larger
+designs by yourself.
+
+
+So I was smitten by the idea that design tools could enable us to design much larger VLSI systems, which
+was what LSI Logic and another company, VLSI Technology, was doing. And so, I was so excited about
+that, and it wouldn't have been possible for me to see that insight if I hadn't worked at AMD first. And so
+when they reached out to me again from LSI Logic, I realized the potential and the power of the design
+tools to the future of design. It isn't just about understanding of circuitry, it isn't just about understanding a
+process, but it's really about the understanding of these tools, and it's going to enable us to design very
+large systems. And that was a breakthrough. LSI Logic was revolutionary in its understanding of the
+intersection between system design, design tools, and semiconductor design, chip design.
+
+
+That co-design process, if you will, full-stack design process, really influenced how I think about NVIDIA
+computing today. That the importance in, if you will, deep learning, is not just about the chip, it's about the
+system. It's about the tools, the frameworks, and the algorithms all being worked on together to achieve
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 5 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+extraordinary results. And so, in a lot of ways, my first, my intuitions about deep learning, its impact to the
+future of computer science and the future of software, was really influenced probably by what I saw at LSI
+Logic in the beginnings of that.
+
+
+Now, that led to LSI Logic and VLSI Technology, both companies, really enabled the systems companies
+to become chip designers. Remember, the chip industry was chip companies coming up with off-the-shelf
+chips that people would buy, then they would cobble up systems. LSI Logic and VLSI Technology
+enabled systems companies to design exactly the systems, exactly the chips that they want. And in a lot
+of ways, systems on a chip, if you will, concept, was really conceived of even then. And it introduced me
+to a whole lot of companies that were building semiconductor-driven, custom chip-driven systems.
+
+
+One of them was Sun Microsystems. And it was through LSI Logic that I met the founders of NVIDIA.
+They were at Sun Microsystems. And Andy Bechtolsheim was designing a system that was completely
+based on custom chips, Chris and Curtis were building a graphics system based on custom chips. And it
+exposed me to a lot of great people that were great computer scientists working there. And together, we
+built some amazing systems together. From the Sun Dragon system, which was at the time a pioneering
+system for large-scale distributed computing, to the Lego graphics system that Chris and Curtis worked
+on, to the SPARCstation 1 that Andy Bechtolsheim worked on. I was involved in all of those, and it really
+influenced how I thought about system design and inspired me about, what a computer company would
+become someday and how the semiconductor industry and the computer industry, systems companies,
+would really fuse into one. It used to be two industries, and today, if you look at it, it's one industry, one
+giant industry. Where the semiconductor industry starts and ends, where the systems company, system
+industry, computer industry starts and ends, it's completely been overlapped and fused. And so I had the
+early insight of that, seeing the formative years of that, and it really shaped my career.
+
+
+Hsu: Thank you. Doug is going to take over for the next section of the interview. Thank you very much.
+
+
+Jensen: Okay, thank you.
+
+
+Fairbairn: Okay. So now that we've covered the sort of precursor, let's go on to the main event, that is
+NVIDIA. And what I'm going to do is focus on four or five of the major technological changes that NVIDIA
+has gone through, as described on your own website, and try to understand the dynamics of what was
+happening at the time, and your role in sort of shifting the company's focus from one stage to the other.
+
+
+So, I'd like to start with the founding, and that is everybody that's interviewed you has gotten the story of
+the Denny's discussion with your co-founders. And I'd like to dig a little deeper into that. When you first
+sat down for this meeting, did you know what the meeting was about? Had they already described what
+their plan was, or their idea was, and how did that, the ideas as presented at Denny's, evolve before you
+got to the first business plan? That is, what was your input into that, into their vision?
+
+
+Jensen: What we started with in the beginning was Chris and Curtis wanting to start-- wanting to leave
+Sun. I mean, that was the impetus of the entire conversation, and the question is what company can be
+built? Of course, between the three of us, computer graphics, computer science, computer systems,
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 6 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+building chips, was really at the core of our expertise. And in our generation, we were the industry leading
+experts in some of these areas. And so, the question is what kind of company can we build that could
+attract business in the near term, and then what kind of company can it become someday? And some of
+the things that the philosophies of the three of us believed in, there were two-- there were really two
+camps that, two camps in how to do computer graphics at the time. One of them was general purpose
+processors running algorithms. And it really rides on CPU scaling and general purpose processing,
+unified memory, and the whole idea being the vast majority of computer graphics would be software. Ray
+tracing, of course, is the perfect example of that, it was largely a software algorithm.
+
+
+And then there was another group, and it's a rather small group, that believed that acceleration is really
+the best for some types of applications. And computer graphics would be one example of an application
+that really wants to have dedicated pipelines to accelerate the processing of it. And then there are some
+people that are somewhere in between. And so, the idea of computer graphics, which is a very
+computationally intense workload, and in 1993 one of the most talked about workloads in computer
+science, in computing….that spanned a spectrum from general purpose computing all the way to
+accelerated computing. And we thought that we could create a company that could accelerate, design a
+bespoke pipeline dedicated to processing pixels. And that pipeline would, of course, be the formation of
+the first application that we would accelerate, called accelerated computing.
+
+
+During that time, Curtis and David Rosenthal came up with the architecture of the company, the
+architecture of what still largely governs a lot of the way we think about computing today, and the way we
+work today. This idea that hardware, because it has so much software on it, will always be the limiter of
+the company if we don't make it an architecture that could span multiple generations. And how do you
+solve this problem that has hardware that is bespoke to the algorithms, meaning it's a pipeline, not a
+processor with instruction sets, on the one hand. And so you're heavily designed to process a particular
+algorithm pipeline on the one hand, on the other hand, survive multiple generations as the algorithms are
+changing, as the pipeline is changing, and the chip underneath is changing. And so that separation
+between algorithms, device drivers, algorithms, and the hardware, to create a virtualized interface, we call
+it our unified driver architecture.
+
+
+Basically, unified device architecture is kind of like a whole bunch of accelerators could be virtualized with
+an abstraction. That virtualization layer, that way of thinking of our hardware as a virtualized hardware,
+was completely revolutionary. And Chris, Curtis and David Rosenthal came up with that idea, and it
+allowed us to build multiple generations of hardware and be compatible with the software that we're
+building on top. And that observation, that software is a gigantic investment that has to be extended
+through multiple generation on the one hand, allows us to create an installed base on the other hand, and
+for the platform to get better and better over time, is a concept that really is associated with general
+purpose computing. These ideas that are associated with general purpose computing, but not
+acceleration, that we brought to acceleration, and that's why we call it accelerated computing, not
+accelerators.
+
+
+This idea was really formed in 1993, reasoned about from understanding of computing, where the
+investments will go, the interactions between software and hardware, dates all the way back to 1993 and
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 7 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+1994, during the formative years of our company. I'm really proud of that investment, I'm really proud of
+that strategy. Curtis, David Rosenthal, Chris, did a marvelous job in recognizing that and inventing that
+fundamental technology foundation for our company. And that kind of sets the stage, really, Doug, it set
+the stage for us to evolve from a first product 3D graphics accelerator company to a more than one
+algorithm accelerated computing company. It is all because of that virtualization layer, that understanding
+of architecture, understanding of the interplay between software and hardware, that really made it
+possible for us.
+
+
+But the early days, we were focused on what is the application we could sell first, and the first one was
+3D graphics. And the strategy part that got us off the ground was, of course, with every single company,
+3D graphics is a technology, and what product are you going to address? For what market are you going
+to do it, how are you going to make an impact? And we selected something that was also interesting to us
+because we're all of the video game generation, but an observation that almost everybody would be a
+gamer if the number of genres of games would grow and the medium would grow, and the platform reach
+would be high. And so we chose three things that were the perfect three ideas for the company. 3D
+graphics for video games to be taken to the market through a PC, a personal computer. And it was at that
+perfect time of Windows 95, multimedia PCs, and the creation of 3D graphics accelerators that really
+brought it together.
+
+
+Now, of course, at the time, 3D graphics for consumer products was very hard to do, because 3D
+graphics is naturally very computing intensive. On the other hand, the video game market was
+nonexistent, and the 3D graphics video game market was exactly zero. And Windows 95 hadn't come yet,
+and NVIDIA was founded in 1993. And so you have these three circumstances with very low probability of
+success converging. And so it wasn't an easy thing for our company to be formed, and it caused us now
+to think about how do we create a video game market on top of 3D graphics for the PC industry? And so,
+NVIDIA really largely created the PC gaming market. And to this day, we're the primary evangelists of PC
+gaming, we developed the necessary software and go to market, and cultivated developers, created
+libraries to enable them to use 3D graphics hardware, and promoted the eSports and promoted and
+evangelized this whole category and this whole industry. And now PC gaming or video games is the
+largest entertainment genre in the world, and it was precisely zero in 1993 when we started. And so I'm
+proud of the company's ability today to really create new markets.
+
+
+And if you think about accelerated computing, accelerated computing is very different than general
+purpose computing in the sense that unless you go and create the market, there's nothing to accelerate.
+And unless you can come up with algorithms to accelerate it, there will be no market. And so, our
+company is one of those few companies that have solved this chicken and egg. How do we solve this
+simultaneous creation of the technology and the creation of a market? People give us a lot of credit for
+the democratization, if you will, of AI computing on our platform, and give us a lot of credit for cultivating
+the deep learning ecosystem around the world and celebrating the success of it and helping the
+researchers ultimately connect the technology to real applications in the marketplace and really cultivating
+this ecosystem, which is now called the AI revolution.
+
+
+
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 8 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+Now, we started that about 15 years ago, and I think the skill set of simultaneously creating the
+technology and creating the market is something that our company has really done well, and I'm very
+proud of it. And we're doing it for healthcare, for computational biology, we're doing it for quantum
+computing, for quantum classical computers that will be the norm in the future. We're doing it for robotics,
+autonomous vehicles. Each one of these different ecosystems really requires the fundamental invention
+of the algorithms and the computing stack, as well as the market itself and the ecosystems that turns it
+into a large market, and so we're super good at that.
+
+
+Fairbairn: Well, certainly justifiably proud for the position that you've created and the opportunities that
+you've generated in the marketplace. I'd like to go back and drill down into a couple of things because, as
+is well documented, there have been a few stumbles along the way, near-death experiences, in the words
+of others. And I'd like to figure out exactly how you got into it and how you got out of it, so to speak.
+
+
+So the first one, as I understand, you started the development of your first product, you had some
+relationship with Sega to use that in a future product. But it turned out that, due to some changes on the
+part of Microsoft, that product didn't work out. And so, you wound up in a situation where you were in
+short supply of cash and in somewhat a desperate situation. So, what was your role, I mean, you had
+other founders, it was a make-or-break kind of time. What was going through your head, and what was
+going through the heads of the other founders and the employees that sort of turned that around and got
+you back on your feet?
+
+
+Jensen: We've had quite a few near-death experiences. We were the first company to really realize that
+this intersection of 3D graphics, consumer 3D graphics. At the time, a proper 3D graphics system was
+about a million dollars, called the Reality Engine of Silicon Graphics. That's a proper 3D graphics system.
+And it generated images that looked right. And what we wanted to do was to create a system that allows
+for the experience of that million-dollar system, but for a consumer product, $300, $400, $500. And so we
+had to consumerize the technology.
+
+
+And the first attempt at consumerizing that technology made it possible for us to render beautiful images
+with very few transistors and very little memory. And we used it for texture mapping, curved surfaces, so
+that we didn't have to use as much floating point on the CPU that wasn't available at the time, to do the
+transform and lighting. And no Z-buffers, because when memory was $50 per megabyte, I don't think it's
+$50 per gigabyte now, but $50 per megabyte, the amount of memory that you can use is quite limited.
+And if the amount of memory you use is limited, then the bandwidth you can get is limited. And so doing
+the Z-buffer read-modify-write is too bandwidth intensive and uses too much memory.
+
+
+And so, we decided to invent a method of rendering beautiful images without as many triangles, curved
+surfaces, without Z-buffers, basically pre-sorting, and without heavy read-modify-writes associated with
+texture mapping. So we used forward texturing instead of inverse texturing. And so, the three techniques
+really distinguished our architecture, graphics architecture. Unfortunately, those three techniques were
+very hard for developers and ultimately, the thing that I learned in that process is that developers is
+everything. If you don't create an architecture and a computing platform that's easy for developers, that's
+rich enough for developers to develop their ideas and realize their imagination, it is simply not going to be
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 9 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+adopted, no matter how cost effective it is. So it turns out the right answer was triangles instead of curved
+surfaces, inverse texture mapping instead of forward texture mapping, and Z-buffers instead of no Z-
+buffers. We got it exactly wrong. And by the time that we were in our second generation full-in, the first
+generation had plenty of challenges with engineering execution. We learned how to work as a team and
+build chips.
+
+
+But the second generation was on its way when we finally realized that the world is really going to move
+towards the way of doing 3D graphics that we do it today. And that was a very difficult time for the
+company because there are, at this point, 30 different companies that are pursuing the same vision we
+are. And some of them, startups, some of them spun off from large companies and so on and so forth,
+pursuing this consumer 3D graphics marketplace.
+
+
+Meanwhile, we were on the wrong path. And that was a complicated decision for the company, first of all,
+because we were on the wrong path and we were also under contract with Sega, the game console
+company, to build their next generation game console for them. We simultaneously had this contract, and
+a whole bunch of payments that's going to come as a result of that, that's going to sustain the company
+on the one hand. On the other hand, I knew we were going down the wrong path. And so there was a lot
+of discussion in the company. It was quite challenging. Very emotional because you've now spent two
+and a half years doing it the wrong way, and we have obligations to a very large partner. Competitors are
+racing forward, and so the question is what to do. And I think during challenging times like that, the ball of
+wax of decisions and tangled decisions can paralyze almost anybody. If we didn't do that, if we didn't do
+that, we didn't do that, a lot of complicated things.
+
+
+We came to the right decision in the final analysis, because before you think about all of the other
+decisions, what about the contract, what about money? Let's get on the right path. Let's just get on the
+right path. There were questions like, "If we do it the way other people do it, then what's our strategy for
+differentiation?" Well, doing it wrong is not going to help you differentiate, so let's just first do it right, and
+then we'll figure out how to differentiate. Let's get the company on the right path. And then let's figure out
+what to do with the contract, let's get the company on the right path. We'll figure out the money part of the
+second. And so. the realization that we have to get the company on the right path with a lot of debate, a
+lot of people feeling very differently about each part of it, I think we were able to get the company
+grounded on, "Let's just focus on the right technology first." And we'll come up with all kinds of great
+strategies to differentiate, we will solve the contract issues, we'll solve the funding issues. But it has to
+start here.
+
+
+And that ability to ignore all of the consequence of the right decision, and make the right decision first,
+started for us in 1995. And I think a lot of companies are entangled. A lot of decisions, a lot of people are
+so concerned about the consequence of a decision that it keeps you from making the right decision. Make
+the right decision first, the consequence you will think about second. And so it ended up, I called Irmajiri,
+the CEO of Sega at the time, and I told him our circumstance, I told him that we were going down the
+wrong path, and if we would have completed the project, we would have caused Sega to go down the
+wrong path, and asked to be relieved of that contract.
+
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 10 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+But then I asked him also for the money as well, and the reason for that is because without the money,
+we would be out of business. And in his generosity and kindness and good nature, he saw it as a way to--
+he appreciated my honesty, appreciated my frankness, and he appreciated my vulnerability. And as a
+CEO, you have to ask for help, and I'm sure as a CEO, he asked many other people for help in the past.
+And he saw a young CEO that he could help. And without the generosity of Sega, NVIDIA wouldn't be
+here today. Without making that first decision to do the algorithms, the new inverse texture mapping with
+triangles and Z buffers, without making that decision, we wouldn't be here today.
+
+
+And the rest of it, the rest of it is just engineering excellence. The fact of the matter is, I started the
+company with two of the finest engineers on the planet, and I was surrounded by the best of the
+engineers. And when we pivoted and we gave ourselves no time to build what ultimately turned out to be
+the most high-performance consumer 3D graphics processor the world ever seen at the time. And we did
+it in just about nine months, because we had no time left. We changed how we design chips, we changed
+the methodology of verification of chips, we changed how we did almost everything so that we could
+squeeze in the ability to build something extraordinary in the short period of time that we had. And so, the
+equation kind of inverted for us, Doug, instead of saying, "This is the chip we have to build, how long is it
+going to take?" We started with, "This is how much time we have, and how do we build such a thing?"
+And so, we broke everything down, how we did co-design between software and hardware, we adopted
+emulation.
+
+
+There was a company that was going out of business at the time, Ikos. And I called Ikos and asked them,
+"Hey, I heard about this instrument that you're making called emulation, so we could emulate our software
+before we even tape it out." And they said, "No, sorry, we're shutting down because Ikos has gone out of
+business. Nobody wants this emulator." And we said, "Hey, listen, do you have one we could buy
+anyway?" It turned out they had one about to go to scrap that we bought, and we made it work, and we
+became the first chip company to emulate in the world. And now we co-design through emulation, our
+architecture, design, emulation, software, is all co-designed before we tape out. And we started a way of
+designing chips and complicated systems and co-design between software and chips and architecture
+that the world never seen before. And so, I think I think getting the company on the right path and then
+believing that the engineers and your people will do extraordinary things, and make subsequently
+amazing decisions, completely reinvented us. And so that first diving catch, that first life threatening
+experience for our company, formed NVIDIA today. The way we do design is exactly the way we did it
+then.
+
+
+Fairbairn: Okay, thank you for that, that's a great insight. I want to just, since we're limited on time, just
+focus on one other transition. It sounds like you started with a broader vision than just doing computer
+graphics, more accelerated computing. And there was a specific time in which you sort of moved the
+customer focus from not just computer graphics and gaming to a more general scientific computing
+acceleration. Tell me how did you make that decision and what was that process like?
+
+
+Jensen: The journey from computer graphics to physics simulation, that was probably the first journey,
+was an observation that computer graphics or virtual worlds are only so interesting when you make it
+beautiful. Even when you render it beautifully, everything is static, and so you want to bring life to it, you
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 11 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+want to bring physics to it. We're ultimately in the business of simulating virtual worlds. Electromagnetics
+is the first part, light is the first part. But physics is, of course, atomic physics is, of course, a very
+important part of virtual worlds. And so when we got into GPUs and we made it possible for us to render
+images program using software, the next chapter of that was how can we use software utilizing these
+programmable engines to compute physics from computer rendering images to processing, particle
+physics, or fluid dynamics, and bringing the virtual world to life? And that was really the question.
+
+
+And we explored it initially with a language that sat on top of our 32-bit floating point units, and we call
+that CG for graphics to be able to express more complicated algorithms using C, instead of
+programmable shading languages. So that was our first step. We learned a lot in that process, we learned
+that there was a lot of interest, both in our internal consumption for creating physics algorithms and
+bringing world's life, as well externally, people wanted to use it for CT reconstruction, wanted to use it for
+image processing. Seismic processing was surprisingly an interesting application, inverse physics was
+quite interesting. And so we got some early feedback that this was a good direction and of course, the
+company kept pursuing C for graphics, CG to what we now know as CUDA.
+
+
+And at the time, there were a lot of innovation around how to make GPUs more and more programmable.
+And some researchers inside our company came up with a way of turning all of our programmable
+shaders and these pipelines, into something much more general purpose. And the concept of shared
+memory and SMs and CUDA were invented at that time. But anyways, the journey was really about
+becoming more and more expressive, to be able to represent the world of physics in the virtual world
+better. It's really about the idea of simulation.
+
+
+Then then from there, we got some early traction with some customers, and one of them was for seismic
+processing. Schlumberger and WesternGeco, saw the potential of using our GPUs to accelerate seismic
+processing 50, 100x, so that they could reduce the cost of doing seismic processing on these large farms
+of CPU supercomputers. And that gave us confidence that there might be some future in using NVIDIA
+GPUs in scientific computing. Eventually, we convinced the Oak Ridge National Laboratory, one of the
+largest U.S. open scientific computing centers, to use NVIDIA GPUs for their next generation
+supercomputer. And the reason why they chose to do it was because the amount of power necessary for
+scaling these supercomputers was growing exponentially. And we know that Dennard scaling, which is
+related to Moore's law, of course. Dennard scaling has really slowed down. And they needed another way
+of doing computing.
+
+
+And so, they saw the work that we were doing with CUDA and GPU acceleration, GPU computing, and
+they were excited by that, inspired by that. And we built the world's largest supercomputer at its time
+using NVIDIA GPUs, which then exposed us to all kinds of fields of science from molecular dynamics to
+quantum chemistry, to fluids, from biology to material sciences, to climate sciences, environmental
+sciences, just enormous reach of algorithms as a result of that. And one step after another step, we made
+our architecture more and more generalizable without losing its efficiency for acceleration.
+
+
+That balance is one of the artistries of our company. How do you, on the one hand, make your GPU more
+programmable, but not so that it becomes a general-purpose programming system? And so we walked
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 12 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+that fine line very carefully so that we retain the acceleration properties, the many X factors of
+acceleration, and therefore many X factors of energy efficiency and cost efficiency, on the one hand. On
+the other hand, we can explore larger and larger domains of acceleration and processing so that we can
+create a large installed base. And as you know, computing architectures ultimately reach a tipping point
+when the installed base is sufficiently large and its utility is sufficiently high. And that's never been done
+for accelerated computing before. That's never been done for anything short of a general purpose
+processor before. And so we've done something very, very unique for the first time, and we've now
+reinvented computing, if you will, that in the future, almost every computer will be accelerated in some
+way. And that accelerated computing is really the basic way of doing computing going forward.
+
+
+Fairbairn: So, it's good that you've outlined all of these other applications and some of the earlier
+applications, which may not be well known or well understood. The one that everybody is focused on
+today is, of course, machine learning, deep learning, AI and so forth. So tell me, and I'd like to now jump
+to the philosophical level. You are the major player in providing the tools and technology to make AI
+pervasive in many different forms around the world. What's your personal take on the direction AI is
+going, there's obviously people talking about the threats, the opportunities. So how do you look at that,
+given that you are the engine that is fueling this fervor and activity around artificial intelligence?
+
+
+Jensen: Well, AI is fundamental. AI is fundamental for a lot of different reasons. This is unquestionably
+one of the most significant computing transitions we've ever seen. It's fundamental in many ways. First,
+the way that you process software in the future is fundamentally different now because of AI. The vast
+majority of its computation is done in tensors, in linear algebra, in these neural networks. And so the vast
+majority of computation is now done on GPUs, and so the computing model has changed very
+dramatically.
+
+
+The second part is that the software development methodology and the software development tools has
+completely changed. Just as in the early part of our careers, when you designed a chip by hand versus
+using EDA tools to design a chip, the methodology completely changed. How you thought about the chip
+completely changed. Your mental image of your chip changed. When I was designing a chip at AMD, the
+mental image of my chip was transistors and gates, but when I started designing chips using design tools,
+my mental image of my chip was language. And so, the world changed in the representation of the work,
+and the methodology and the tools that you use for the work, the methodology completely changed.
+
+
+The third is the type of things that you can create has changed. The software that we write by hand is
+impossible to handle the diversity and the long tail of the world. The world's data is unstructured. Data is
+noisy, and for many types of simulations and predictions, principled algorithms or heuristics, are simply—
+principled algorithms simply can't scale, heuristics are simply too brittle. And so we need to have a new
+way of writing software that no humans can, and AI is really that method.
+
+
+I've now described three layers. The computing layer has fundamentally changed, the software layer has
+fundamentally changed, and the applications, the algorithms, have fundamentally changed. In a lot of
+ways, because it's so fundamental, it's affecting every single industry from the computer industry, of
+course, and NVIDIA is at the epicenter of that, we're witnessing it firsthand, to every single one of the
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 13 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+large industries in the world that has to apply computers to solve problems. And everything from
+healthcare, of course, retail, of course, digital marketing, of course, manufacturing, transportation,
+logistics, just about every single industry is in the process of being transformed as a result of AI. How we
+develop the software and what the software can develop completely fundamentally changed.
+
+
+Some of the things that we also know is that on the one hand, the potential of productivity gains is
+incredible, the potential of new applications of computing, expanding the reach of computing, incredible.
+
+
+Of course, the capabilities of it are a two-edged sword and so as much as we're investing in the
+capabilities of AI, we have to invest in and innovate in the safety of AI. And so you're seeing just really,
+really thoughtful work and really foundational work being done in artificial intelligence from the way that
+you curate data. You have to use AI to curate data, because the amount of data that we're processing is
+so gigantic, you have to use AI to curate the data to train the AI. And that AI curation process, of course,
+allows us to enhance the data distribution on the one hand, so that we can learn from more data. To pre-
+select good data to expose your AI to take out data that could be highly biasing or toxic or harmful. And
+so using AI to curate data is a whole field of science, and I'm really delighted to see that work. On the
+other extreme, using AI to fine tune the AI, we use now AI to generate synthetic data to fine tune the AI so
+that the AI has skills that are aligned with the values and the needs of the application.
+
+
+And then creating AIs that guardrail the AIs. Guardrailing technology is one of the most important areas.
+So, there's a broad spectrum of innovation in the entire AI ecosystem. Starting from data curation,
+curriculum curation, to fine tuning and synthetic data generation, to guardrailing, to governance, to
+interpretability. All of that, all of that, is all being developed simultaneously in research, in companies
+large, startup companies all over the world. And so I think that the conversation around safe AI is very
+healthy, and it develops, as a result, new methodologies, new techniques, new technologies and new
+companies. And meanwhile, we have to innovate quickly so that we can enable these-- all of this safe AI
+requires AI, in order to guardrail AIs, you need AIs to do that. And so we have to innovate AI technology
+as quickly as possible. This applies to languages. But remember, this applies to robotics and self-driving
+cars, AI is going to be in the computer, but AI will also leave the computer and be in physical AI. And so
+there's a large population of researchers and engineers working on safeguarding AI for physical AI. And
+so functional safety from the computing perspective, algorithm perspective, diversity and redundancy,
+multimodality sensing, all of that inside-out safety, outside-in safety, kind of like air traffic controllers, if you
+will. Just a mountain of research that's been going on in creating safe AI for both language AIs as well as
+physical AIs. And so when you look under the covers where I get to see the developments around the
+world, you'll be enthusiastic, hopeful, and quite proud of the industry doing the work that it's doing.
+
+
+Fairbairn: Okay. I'd like to, again, sort of switch gears and just focus on a couple of personal things. That
+is, you've obviously been extremely successful in growing the company into one of the largest companies
+in the world from nothing. How would you characterize your management style in helping guide the
+company? Some are described as visionaries, technical leaders, business leaders. How would you
+describe your style, if you will, as CEO?
+
+
+
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 14 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+Jensen: Well, the CEO is singularly responsible for the strategy of the company. The CEO is not the only
+person that comes up with a strategy, but singularly responsible for establishing it, ultimately. Although
+CEOs are surrounded by amazing people, and I am truly gifted to be surrounded by the people that I am,
+but the CEO has to set the vision. Where are we going and how are we going to get there? And strategies
+have short-term, medium-term, and long-range strategies, and the CEO has to be the person who
+orchestrates that. And so, on the one hand, I'm surrounded by amazing people, on the other hand, they
+want a future that we all want to work towards, and so the CEO has to be the person that does that.
+
+
+My management style is to simultaneously work in the future and work in the present, and I'm very hands-
+on. I create the conditions by which amazing people could do great work, I tend not to be very
+operational. We have amazing operations teams, and people are running the business, running
+engineering, running operations, running finance, running HR, I've got amazing people who are operating
+the company on a day-to-day basis. So, I take myself out of the day-to-day meetings, and I focus my
+energy on two areas, the areas that create the future and the areas that solve problems for the company
+in the near term so that we're executing our strategy. And so, between my management team and myself,
+I'm the person that could float, if you will. I can work with the researchers one day, work with the
+engineers another day, work with the marketing team another day, work across all of those teams most
+days. And it allows the CEO, it allows me, to be able to float wherever the company needs me. But at all
+times, I'm grounded with the realization that the company needs to have a vision where it's going, and the
+company needs to have strategies to execute towards that vision.
+
+
+And meanwhile, the world is changing all the time. And so, your strategy, short-term, medium-range, and
+long-term strategies are all shape-shifting all the time. And so, the shaping of the strategy, the pivoting of
+the strategy, and its manifestation inside the company and organizations and people, that adaptation, if
+you will, sometimes people call it, when companies do it once every decade, they call it change agents.
+When you do it every single day, I call it leadership. And so we literally are shaping our company to
+execute an evolving strategy in real time.
+
+
+And so that's kind of the nature of our company, our management style is unorthodox in that way, it's
+unconventional in that way. We don't have annual plans and five-year plans, our plans are kind of
+evolving all the time, we have a long-term vision. Of course, we have milestones we're hitting, but
+otherwise, the company is evolving its strategies to accommodate this vision all the time.
+
+
+Fairbairn: Great answer. So given that success in your style and so forth, I'm sure you get many
+questions from other entrepreneurs for advice or whatever. So for a new entrepreneur looking to start a
+company, what do you tell them?
+
+
+Jensen: Well, for entrepreneurs that are starting companies today, I'm a little reluctant to offer too much
+advice. And there are a couple of reasons for that. One reason is their world is different than mine, and
+my world was different than Wilf Corrigan's when he was CEO at LSI Logic, or Jerry Sanders when he
+was CEO at AMD. And so, they were great CEOs, but my world was different, my environment was
+different, my pace was different. And how you build a company is like building a machine, and that
+machinery should take into consideration the context, its environment. Why would you build exactly the
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 15 of 16
+
+                                                                              Oral History of Jensen Huang
+
+
+same machine when it has to go 100 miles an hour versus a machine that wants to go one mile an hour?
+And so, the environment should govern, should dictate what the architecture of that machine is and the
+properties of that machine and the culture of that machine, the operating system of that machine. And so,
+I'm reluctant to offer too much advice, because their world is very different than mine.
+
+
+Second, I also know that a healthy dose of ignorance and irreverence for how hard something is, an
+essential quality of startup CEOs and founders. I love that when I go into a particular new circumstance,
+whether we're building robots or building autonomous vehicles or when we were going into deep learning
+and AI, my first thought was, "How hard can this be?" Well, it turns out to be insanely hard. And it's the
+reason why it hasn't been solved yet. But I always go into it with the attitude, "How hard can this be?" And
+if somebody else has done it, or somebody else will do it, why shouldn't it be us? And so how hard can it
+be?
+
+
+I think when the three of us first founded the company, I think our attitude was, how hard could it be?
+Well, it turns out to be insanely hard. The amount of pain and suffering, setbacks and disappointments
+and surprises, and building exactly the wrong technology and having to learn something brand new. All of
+that, if you were to put all of that on day one, and that realization, I think it would be too scary to start. And
+so, I think one of the best things of an entrepreneur is the concept, the idea that it can't be that hard,
+because they only have one person or two people or five people. You're not going to tackle anything too
+challenging. And so, you either have to solve really small problems, or you have to believe that between
+the five of you, three of you, could tackle the world. How hard could it be? And so, you have to have
+superhuman mindset, even though you don't have superhuman capabilities. And I think that for
+entrepreneurs, I do think that their superpower is a fair dose of ignorance and irreverence and this
+oversized belief in themselves. They ought to keep that for as long as they can. And then over time,
+reality will hit you, and hopefully you have the character to survive it and ordeal through it and the
+cleverness to maneuver through it, and the friendships around you, the teams to support you along the
+way and the company with the sheer will to work through those challenges. You're going to have plenty of
+them. And so maybe that's the advice.
+
+END OF THE INTERVIEW
+
+
+
+
+
+CHM Ref: 2024.0118       © 2024 Computer History Museum              Page 16 of 16

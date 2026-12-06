@@ -1,1 +1,4 @@
+# Large media delivered in R01. GitHub rejects regular files over 100 MB.
 imports/奥本海默/*.mp4 filter=lfs diff=lfs merge=lfs -text
+/projects/jensen-huang/R01/02-workbuddy/originals/2026-12-03_senate-hearing_240p-vp9.webm filter=lfs diff=lfs merge=lfs -text
+/projects/jensen-huang/R01/04-doubao-work/sources/hearing-warner-clip1.mp4 filter=lfs diff=lfs merge=lfs -text

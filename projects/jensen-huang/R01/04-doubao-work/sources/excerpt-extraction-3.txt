@@ -1,0 +1,631 @@
+
+########## licensing fee negotiation ##########
+----- page 234 -----
+
+234
+[Recess.]
+2
+Mr. Levy.  Mr. Huang, you were having -- you were responding to questions from Ranking
+3
+Member Meeks and his counsel about the licensing fee and whether there was a negotiation on the
+4
+licensing fee, and I don't know if the record was clear about whether there was a negotiation over
+5
+that fee. And if you would like to tell the committees whether there was a negotiation over that
+6
+fee, it may be helpful.
+7
+Mr. Huang.
+President Trump started at 50 percent, and 1 thought 50 percent was too high,
+8
+and 1 suggested 15 percent. And then when he decided 25 percent, I accepted that.
+9
+Of course, we would like it to be lower, but we appreciated the opportunity to be able to
+10
+engage the Chinese market. It's great for the industry, it was good for Nvidia, it's good for the
+11
+American industry. And so I wanted to make that clear.
+12
+Thank you, Mr. Huang.
+13
+BY
+14
+Q
+Did you personally get involved to ensure Century Litong or any other Chinese firm
+15
+received chips either directly or through a distributor like, say, Dell or Supermicro, before the export
+16
+ban on the A800 and H800 went into effect?
+17
+A
+I didn't hear your question, and I didn't understand it.
+18
+Q
+Did you personally get involved to ensure Century Litong or any other Chinese firm
+19
+received chips, directly or indirectly, prior to the export ban on the A800 or H800 going into effect?
+20
+A
+I don't recall.
+21
+Q
+Not including Alice Huang, who are your closest personal relationships in China?
+22
+Mr. Levy. Does that -- can you rephrase the question, please?
+23
+BY
+24
+The fact of Alice Huang is well-established.Are there other close friends you consider
+234
+
+
+----- page 235 -----
+
+235 
+ 
+235
+yourself to have in China?  
+1 
+A 
+I have many business associates, but I would not call them close.  
+2 
+Q 
+Have you reported any Chinese naƟonals to your security manager or as a close and 
+3 
+conƟnuing contact on an SF-86 form?  
+4 
+A 
+Not that I know of.  
+5 
+Q 
+Maybe you already answered this, so I apologize, but let's go back to your May 2026 trip 
+6 
+to Beijing.   
+7 
+You boarded Air Force One, not at the original departure desƟnaƟon, I believe, but in Alaska.  
+8 
+Could you shed any light on that?  
+9 
+Mr. Levy.  I don't know that he has tesƟﬁed to that premise of your quesƟon.  Do you want 
+10 
+to ask him about the premise of the quesƟon? 
+11
+
+
+----- page 236 -----
+
+236
+BY
+2
+Q
+Is that premise accurate, that you boarded Air Force One after the other executives?
+3
+A
+Yes.
+4
+Q
+And how did that come to be?
+5
+A
+I don't know, but I believe Air Force One stops in Alaska for refueling before it goes on
+6
+to China.
+7
+Q
+Did you reach out to join the trip?  Did folks reach out to you to join the trip?
+8
+A
+President Trump reached out to me, sir.
+9
+Q
+And what was that conversation or message exchange?
+10
+A
+Generally speaking, I don't remember exactly the specifics of the conversation, but it
+11
+was something along the lines of he noticed that I was not on the trip. And they were -- he was
+12
+bringing along many American business leaders. And the goal is to encourage China to buy more
+13
+American goods.  And he thought that it would be good for me to be on the trip as well.
+14
+Q
+China opened an antitrust case against Nvidia in 2025, I believe.  Did you ask the
+15
+administration to raise it with Beijing?
+16
+A
+Not thatI recall.
+17
+Q
+Did you ask anyone in China to help you resolve this antitrust matter, personally?
+18
+A
+I don't -- not personally.  But I would think that my GC would have done something.
+19
+Q
+Are you aware of anyone at Nvidia reaching out to folks in China to try to resolve the
+20
+antitrust matter?
+21
+A
+I would think it's somebody in China working for Nvidia.
+22
+Q
+Nvidia entered into a $20 billion licensing deal, I believe, with an Al chip startup named
+23
+Groq.
+Did you have any input into that investment decision?
+24
+A
+It wasn't an investment.  It was a licensing.
+236
+
+
+----- page 237 -----
+
+237 
+ 
+237
+Q 
+I apologize.  I'll rephrase.   
+1 
+Did you have any input into that licensing?  
+2 
+A 
+Yes, I did.  
+3 
+Q 
+And what was that input?  
+4 
+A 
+That we should do it.  That we should license this technology from Groq.  
+5 
+Q 
+And what facts and circumstances led to you oﬀering that input?  
+6 
+A 
+Groq's technology was quite novel and diﬀerent from Nvidia's technology, and they had 
+7 
+invested quite signiﬁcantly and produced a technology and a road map that we thought was quite 
+8 
+excellent.  
+9 
+Q 
+Did you discuss Groq with any government oﬃcial or member of the family of a 
+10 
+government oﬃcial?  
+11 
+A 
+Not that I recall.  Not that I know of.  
+12 
+Q 
+What about the investment ﬁrm -- and what about any investment ﬁrm associated with 
+13 
+a family member of a government oﬃcial?  
+14 
+A 
+Not that I know of.  
+15 
+Q 
+In 2025, the administraƟon took out about a 10 or so percent stake in Intel.   
+16 
+Has anyone in the administraƟon raised the idea of the government taking an ownership 
+17 
+stake in Nvidia with you?  
+18 
+A 
+No.  
+19 
+Q 
+Have you tried to get anyone in the government ﬁred based on their advocacy for 
+20 
+export controls or against Nvidia?  
+21 
+A 
+Not that I know of.  I don't believe so.   
+22 
+Q 
+Who at Nvidia makes decisions about which startup companies to invest in, typically?  
+23 
+A 
+It consists of a team of people.  Someone who understands that segment of the 
+24
+
+
+
+########## White House contribution ##########
+----- page 242 -----
+
+242 
+ 
+242
+ballroom project.   
+1 
+So was this the ﬁrst Ɵme that the White House had asked Nvidia for a private donaƟon with 
+2 
+the White House?   
+3 
+Mr. Levy.  Can you repeat the quesƟon, Congressman?   
+4 
+Mr. Meeks.  Was this the ﬁrst Ɵme the White House asked Nvidia for a private donaƟon to 
+5 
+this ballroom?   
+6 
+Mr. Huang.  I don't know, sir. 
+7 
+Mr. Meeks.  Say it again?   
+8 
+Mr. Huang.  I don't know.   
+9 
+Mr. Meeks.  You don't know.  
+10 
+Mr. Huang.  But I do know that they asked for our support for the ballroom.   
+11 
+Mr. Meeks.  And, again, because I don't recall, but who at the White House made that 
+12 
+request of Nvidia?   
+13 
+Mr. Huang.  I don't know.  But it wasn't -- the quesƟon asked of me previously was 
+14 
+whether President Trump did.  I don't know who did, but it wasn't him.   
+15 
+Mr. Meeks.  Was it Secretary Lutnick?   
+16 
+Mr. Huang.  No, sir.  Not that I know.   
+17 
+Mr. Meeks.  Was it Deputy Secretary at BIS Kessler?   
+18 
+Mr. Huang.  I wouldn't think so, sir.   
+19 
+Mr. Meeks.  So you have no idea who it was from the administraƟon that called?  
+20 
+Mr. Huang.  I don't know, sir.  But I would think that it's somebody who does that for a 
+21 
+living, raising money.   
+22 
+Mr. Meeks.  So when this request came did you talk to any other CEOs of public companies 
+23 
+to see whether they had received a similar request from the White House?  
+24
+
+
+----- page 243 -----
+
+243 
+ 
+243
+Mr. Huang.  It was my understanding that other companies were considering that.   
+1 
+Mr. Meeks.  Did you speak to anyone?  
+2 
+Mr. Huang.  I did not, sir. 
+3 
+Mr. Meeks.  Did you -- so you didn't speak with Jamie Dimon, the CEO of JPMorgan Chase, 
+4 
+about the administraƟon's request of a contribuƟon?   
+5 
+Mr. Huang.  I'm sorry.  I was interrupted, sir.   
+6 
+Mr. Meeks.  Did you speak with Mr. Jamie Dimon, the CEO of JPMorgan Chase, about the 
+7 
+administraƟon's request for a contribuƟon?  
+8 
+Mr. Huang.  Not that I recall, sir. 
+9 
+Mr. Meeks.  Okay.  Well, let me ask you this.  Do you recall that Mr. Dimon stated publicly 
+10 
+that Chase was quite conscious of risks we bear by doing anything that looks like being favors or 
+11 
+anything like that?   
+12 
+Mr. Huang.  I don't know whether --  
+13 
+Mr. Meeks.  That was Mr. Dimon's response, not anything that looks like a quid pro quo or 
+14 
+something of that nature.   
+15 
+Mr. Huang.  I don't know who made that comment.  However, that statement, as you 
+16 
+stated, is not disagreeable.  But what was oﬀered to us to support the ballroom, to build, to 
+17 
+upgrade, to enhance the White House for future generaƟons we felt was an honor.   
+18 
+Mr. Meeks.  Yeah.  We went through this already.  What about the Rose Garden?  Is that 
+19 
+an upgrade?  You contributed to that also?   
+20 
+I mean, there's various other things that the President has said is going to be an upgrade -- his 
+21 
+arch, his -- the Rose Garden, whether or not it was the pond.  All this was supposed to 
+22 
+be -- everything he says is more about the big beauƟful something for America, so he says.   
+23 
+Mr. Huang.  But, sir, they don't belong to him.  It belongs to American people.   
+24
+
+
+----- page 244 -----
+
+244 
+ 
+244
+Mr. Meeks.  That's right.  And he did not come to Congress.  Many of those things he 
+1 
+should have come to Congress for, because that's Congress' job.   
+2 
+You're absolutely right.  It's the American people's.  It's not Donald Trump's.  It's the 
+3 
+American people's.   
+4 
+Now, you know JPMorgan Chase did not give any money.  They didn't pay $5.   
+5 
+Mr. Huang.  I didn't know.   
+6 
+Mr. Meeks.  Because they did not want the appearance of any impropriety.  You 
+7 
+understand that?   
+8 
+Mr. Huang.  I didn't know that, sir. 
+9 
+Mr. Meeks.  Okay.  Do you understand about appearances of impropriety?   
+10 
+Mr. Huang.  Yes, sir. 
+11 
+Mr. Meeks.  That never entered your mind in this, with this $25 million?   
+12 
+Mr. Huang.  Our state of mind was --  
+13 
+Mr. Meeks.  Because it was 30 days later --  
+14 
+Mr. Huang.  No.  Our state of mind was it was a great honor to be able to do so, sir. 
+15 
+Mr. Meeks.  Okay.  You stated earlier that Nvidia's board ulƟmately decided to approve the 
+16 
+25 million contribuƟon to the ballroom.   
+17 
+Did any member of the board ever express to you that making such a contribuƟon could look 
+18 
+like favors or a quid pro quo?  You did not, but somebody on the board, somebody just thinking on 
+19 
+behalf of the company, somebody who wants to make sure that they're checking, your ﬁnancial 
+20 
+oﬃcer, your COO, your CFO, anybody said, "Look, we should think about this"?   
+21 
+Mr. Huang.  Maybe so, sir, but I don't recall.  I recall the presentaƟon of this to the board, 
+22 
+and I recall it was presented nicely, and it was an honor for us to parƟcipate.  We thought other 
+23 
+companies were also doing the same because it costs more than $25 million to upgrade.   
+24
+
+
+
+########## board discussion before reinstatement ##########
+----- page 152 -----
+
+152 
+ 
+152
+A 
+We discussed several things.   
+1 
+One is that the administraƟon was willing to speak to the board and help them with 
+2 
+assurance that bringing me back as a CEO would not represent a naƟonal security risk and that I had 
+3 
+not engaged in any unlawful conduct.  And so I spoke to the board that weekend and let them know 
+4 
+that the administraƟon would be willing to talk to them and provide that assurance.   
+5 
+I also spent quite a bit of Ɵme apologizing to the board about my aﬀairs.  And we spoke a lot 
+6 
+about areas where I was not more than candid about my aﬀairs and -- and how in no circumstance 
+7 
+had I been anything but transparent and truthful and forthcoming about our company's strategies 
+8 
+and business and operaƟons.   
+9 
+And so we spent a lot of Ɵme allowing me to apologize and commiƫng and dedicaƟng myself 
+10 
+to improve myself, and that conversaƟon was largely around my relaƟonship with the board.  
+11 
+Q 
+You menƟoned conveying the administraƟon's willingness to help or something of that 
+12 
+nature --   
+13 
+A 
+No.  Willingness to provide assurance, yes.   
+14 
+Q 
+How did you become aware of their willingness to provide assurances?  
+15 
+A 
+Vice President Vance reached out to me.  
+16 
+Q 
+By what means?  Text?  Call?   
+17 
+A 
+Phone call.  
+18 
+Q 
+And was that call prompted by you?  Did he reach out independently?  
+19 
+A 
+I don't know who -- what ulƟmately prompted him, but he reached out to me and told 
+20 
+me that the administraƟon is supporƟve of me coming back as the CEO and that, if it's helpful to 
+21 
+Nvidia's board, that the administraƟon would be available to provide the assurance that my return 
+22 
+does not pose a naƟonal security risk and that there's no -- that I had not conducted in unlawful 
+23 
+conduct.  
+24
+
+
+
+########## opening statement ##########
+----- page 11 -----
+
+11
+Yeah.
+2
+Chairman Mast.
+ -- not essential to be here.
+3
+If all staff who are not authorized to be in the interview room during the
+4
+interview could please now leave.
+5
+The court reporter will now swear the witness in, after which, Mr. Huang intends to make an
+6
+initial opening statement that will not count against question time.
+7
+[Witness sworn.]
+8
+Mr. Huang. Is this on?
+9
+Chairman Mast. It is. We hear you clearly.
+10
+Mr. Huang.
+Chairman Mast, Ranking Member Meeks, Chairman Moolenaar, Ranking Member
+11
+Khanna, and congressional staff, thank you for the opportunity to appear today.
+12
+My name is Jensen Huang. I am chief executive officer of Nvidia. I'm a proud American who
+13
+has lived a dream I could not have experienced anywhere else in the world. My parents sent me to
+14
+the United States when I was 9 years old because they believed in the American Dream.
+15
+I went to middle school in Kentucky, where I learned English, and high school in Oregon, where
+16
+I worked as a busboy and dishwasher at Denny's on weekends. I was interested in math and
+17
+computing from an early age, and I studied electrical engineering in school before cofounding Nvidia
+18
+33 years ago here in the United States.
+19
+I'm proud to share the Nvidia story because it is an American success story.My parents
+20
+believed America could give their son a better future. They could not have imagined that he would
+21
+one day build a company shaping the future of computing.
+22
+We started the company to build graphics chips that would make video games more realistic,
+23
+but at Nvidia's core was a more fundamental idea: designing chips that could tackle problems ordinary
+24
+computers could not handle efficiently.  Our success was far from assured. Early design mistakes
+11
+
+
+----- page 12 -----
+
+12 
+ 
+12
+nearly put the company out of business, and our expansion beyond gaming required years of research 
+1 
+and development.  Demand for our products was uncertain, and many quesƟoned the long-term 
+2 
+importance of our technology.  But, over Ɵme, our technology proved useful not just in video games 
+3 
+but in scienƟﬁc research and arƟﬁcial intelligence.   
+4 
+Nvidia is an American company.  We're proud to be the world leader in advanced compuƟng 
+5 
+technologies, and we are determined to help keep America in the lead.  We employ thousands of 
+6 
+Americans.  We invest in the next generaƟon of American companies, helping entrepreneurs turn 
+7 
+bold ideas into new businesses and industries.  And, together with our supply chain partners, we're 
+8 
+bringing advanced technology manufacturing back to the United States, creaƟng American jobs, and 
+9 
+helping rebuild America's industrial strength.  This is strengthening our economy, making our supply 
+10 
+chains more resilient, and making our NaƟon more secure.   
+11 
+America must win the global AI compeƟƟon.  This is imperaƟve for our naƟonal security, our 
+12 
+economic prosperity, and our naƟonal mission to foster American democraƟc values around the world.   
+13 
+There are earnest policy debates on how America can win the AI race, including its approach to 
+14 
+China and open models.  I respect those who disagree with me about the best path forward.  These 
+15 
+policies involve real risks and diﬃcult tradeoﬀs.  My responsibility is to explain my judgment, 
+16 
+acknowledge those risks, and help the government make informed decisions.  We must protect 
+17 
+America's naƟonal security, sustaining its technology leadership and expanding U.S. global inﬂuence.   
+18 
+Let me explain the principles on America's AI leadership that guide my thinking.  First, our 
+19 
+NaƟon is best served when the world's AI infrastructure is built on American technology.  When 
+20 
+countries and companies build on American infrastructure, they create opportuniƟes for American AI 
+21 
+models to reach new users and American companies to serve new markets.   
+22 
+When American technology sets the global standard for AI infrastructure, it can strengthen U.S. 
+23 
+Government's ability to shape who can access the most advanced technology.  The
+----- page 13 -----
+
+13 
+ 
+13
+5G telecommunicaƟons is a reminder of the strategic importance of leadership in the infrastructure on 
+1 
+which the world depends.  We cannot make the same mistakes we made with 5G and cede AI 
+2 
+infrastructure leadership to China.  RestricƟng U.S. suppliers can give companies, such as Huawei, a 
+3 
+protected home market to build scale, develop technologies and standards that compete with ours, 
+4 
+and expand Chinese inﬂuence around the world.   
+5 
+That doesn't mean every sale should be permiƩed.  Access to advanced technology carries 
+6 
+risk, and naƟonal security must set boundaries.  Within those boundaries, I believe America is 
+7 
+stronger when U.S. companies compete and win.   
+8 
+Second, America should always have access to the most advanced chips ﬁrst and be able to 
+9 
+access more of them than any other country.   
+10 
+Third, open models are important to America's AI leadership and freedom to innovate.  They 
+11 
+can help researchers examine and improve AI, including its cybersecurity and safety, while enabling 
+12 
+startups to build new businesses and establish American companies to reinvent themselves.  The 
+13 
+freedom to build with AI should be broadly shared by all Americans, not limited to a handful of 
+14 
+companies.  Open models help make that possible.   
+15 
+Americans should be able to use both open and closed models with rigorous evaluaƟon and 
+16 
+appropriate safeguards and in accordance with U.S. law and naƟonal security requirements.  We 
+17 
+welcome the opportunity to work construcƟvely with Congress and the administraƟon to develop the 
+18 
+policies that best ensure America's security and success.   
+19 
+On Monday, under my leadership as CEO, we announced a series of corporate acƟons and 
+20 
+policy posiƟons that will help strengthen our company and U.S. naƟonal security.  To be clear, 
+21 
+whatever the policy outcome, the U.S. Government sets policy, and Nvidia's responsibility is to comply 
+22 
+fully.  America's naƟonal security comes ﬁrst, and it is my ﬁrm belief that we comply with all U.S. 
+23 
+naƟonal security and export control laws.  Our obligaƟon to comply is uncondiƟonal.  I take this 
+24
+

@@ -1,0 +1,1204 @@
+
+########## smuggling concession continuation (pages 16-18) ##########
+----- page 16 -----
+
+16 
+ 
+16
+Chairman Mast.  That's what I just said.   
+1 
+Mr. Huang.  Issues are brought to our aƩenƟon, and we do invesƟgate each one of them that 
+2 
+I know of.  And, to the best of our ability, we work with law enforcement to invesƟgate them.   
+3 
+Chairman Mast.  Can you be more speciﬁc?  To invesƟgate what?   
+4 
+Mr. Huang.  Which case -- which case would you like me to talk about?  Is it Megaspeed?   
+5 
+Chairman Mast.  Just as your aƩorney asked me to be more speciﬁc, can you be more speciﬁc 
+6 
+about what is being invesƟgated?  Is that evidence of AI chip diversion of Nvidia chips?   
+7 
+Mr. Levy.  Do you need him to clarify the quesƟon?   
+8 
+Mr. Huang.  In concept?  In concept or speciﬁcally associated with Megaspeed?   
+9 
+Chairman Mast.  Do you believe that Nvidia AI chips are being diverted to China or have 
+10 
+been?   
+11 
+Mr. Huang.  I've seen reports.  And, when we see reports in the news or if the intelligence 
+12 
+community were to bring it to our aƩenƟon, it is my understanding that Nvidia's legal and ﬁnance 
+13 
+team invesƟgate those situaƟons.   
+14 
+Chairman Mast.  I'm going to ask it one more way.  You did not have any issue previously 
+15 
+saying that the idea of -- or illicit diversion of Nvidia products was, quote, "fake news" -- that is a quote 
+16 
+from you -- that illicit diversion of Nvidia products was Huawei propaganda, and very publicly saying to 
+17 
+U.S. Government oﬃcials mulƟple Ɵmes smuggling of AI chips to China is not real.   
+18 
+And so I'm asking you today:  Do you sƟll believe that it is not real, that it is fake news, and 
+19 
+that it is Huawei propaganda that Nvidia chips are being smuggled to China?   
+20 
+Mr. Huang.  It is my personal belief that Nvidia has strong export controls that, when issues 
+21 
+are brought to our aƩenƟon -- that we do invesƟgate them  
+22 
+Chairman Mast.  "Yes" or "no" would be perfect.   
+23 
+Mr. Levy.  To which quesƟon?   
+24
+
+
+----- page 17 -----
+
+17
+Chairman Mast.  Do you believe Nvidia chips are being smuggled to China?  Yes or no?
+2
+Mr. Huang. I believe that I -- I see reports of it. I see reports of it.  And I'm not denying it.
+3
+EXAMINATION
+4
+BY
+5
+Q
+Thank you.
+6
+Mr. Huang, I want to begin with a series of questions regarding Nvidia's business relationship
+7
+with Megaspeed and Megaspeed's affiliates across Southeast Asia. Specifically, we would like to
+8
+learn more about the size, scope, and importance of those companies' purchases of Nvidia GPUs.
+9
+To begin, is it correct that Megaspeed had a network of operating subsidiaries and affiliated
+10
+entities across Southeast Asia, including, among others, the Malaysian company Speedmatrix?
+11
+A
+I don't know.
+12
+Q
+You don't know if Megaspeed had a network of subsidiary and affiliate companies across
+13
+Southeast Asia?
+14
+A
+I don't know.
+15
+Q
+Are you aware of any subsidiary or affiliate companies of Megaspeed?
+16
+A
+Not to my knowledge.
+17
+Q
+Are you aware of any diligence that Nvidia did on Megaspeed before approving
+18
+Megaspeed as a preferred cloud access partner?
+19
+A
+Yes, we did.
+20
+Q
+Would that diligence have included a review of, for example, operating subsidiaries or
+21
+affiliated companies?
+22
+A
+It is my understanding that Nvidia's legal and finance team did a customer screening,
+23
+which is our standard process.
+24
+Q
+Did you have access to that customer screening?
+17
+
+
+----- page 18 -----
+
+18
+A
+I do not -- not to my knowledge.
+2
+Q
+You did not have access to that customer screening?
+3
+A
+I don't recall.
+4
+Q
+In your role as CEO of Nvidia, do you generally have access to all of the information
+5
+available to the company?
+6
+Mr. Levy.
+What do you mean by"access"?
+7
+Can you view it?
+8
+Mr. Levy.
+You mean, can he have the opportunity to look into thousands of, you know,
+9
+terabytes of data and --
+10
+Mr. Huang, was Megaspeed an important business partner?
+11
+Mr. Huang.
+Megaspeed was a business partner.
+12
+Do you generally maintain awareness of your business partners?
+13
+Mr. Levy.
+What do you mean by that?
+14
+BY
+15
+Q
+Mr. Huang, did you ever view any diligence regarding Megaspeed?
+16
+A
+Nvidia has a legal -- a strong legal and finance team, and their purpose is to screen -- in
+17
+addition to many things, their purpose is to screen customers.
+18
+Q
+Mr. Huang, did you ever view any diligence on Megaspeed?
+19
+A
+Not that I recall.
+20
+Q
+Were you ever briefed on any diligence on Megaspeed?
+21
+A
+Not thatl recall.
+22
+Q
+Did you ever discuss Megaspeed with anybody at Nvidia?
+23
+A
+At what timeframe?
+24
+Q
+At any point.
+18
+
+
+
+########## 2023-present framing (pages 38-38) ##########
+----- page 38 -----
+
+38
+Mr. Levy.  How is that pertinent to the --
+2
+Chairman Mast.Because he has a history of relationships with people sexually that have
+3
+connections to China and likely Chinese intelligence.
+4
+So did you have any other sexual relationships with individuals outside of Alice Huang and
+5
+your wife in that same window of time?
+6
+Mr. Levy.  You're asking about Chinese nationals?
+7
+Chairman Mast.  There can be intelligence from any country:  China, Russia, Iran, North
+8
+Korea.
+.Take your pick.
+9
+So, again, Mr. Huang, during that same window of time, did you have a sexual relationship
+10
+with any women outside of your wife and Alice Huang?
+11
+12
+Chairman Mast.  In the time period of 2023 to today.
+13
+Mr. Levy.  And you're asking --
+14
+Chairman Mast. In the time period of 2023 to today, did you have a sexual relationship with
+15
+any woman outside of your wife and Alice Huang?
+16
+Mr. Levy.The scope
+made it very clear, and I think other staff has as well --
+17
+Chairman Mast.
+Between 2023 and today --
+18
+Mr. Levy.
+ -- and none of those topics were individuals --
+19
+Can we go off record and stop the clock for a minute while we discuss this?
+20
+Thank you.
+21
+[Discussion off the record.]
+22
+We're now going back on record.
+23
+BY
+24
+Mr. Huang, in the period between January 1st, 2023, and present, have you had any
+38
+
+
+
+########## Chinese intel interest recall (pages 20-21) ##########
+----- page 20 -----
+
+20
+Chairman Mast.
+What diligence did you do in finding out who Alice Huang was?
+2
+Mr. Huang. Alice Huang? I met Alice Huang.
+3
+Chairman Mast. You did more than meet Alice Huang.
+4
+Mr. Levy.
+Mr. Chairman.
+5
+Chairman Mast. You have something you want to say?
+6
+Mr. Levy. I just would like the tone to be appropriate.
+7
+Chairman Mast.
+.It is appropriate.
+8
+Mr. Huang.
+I'm sorry. What's the question?
+9
+Chairman Mast.
+What diligence did you do on Alice Huang?
+10
+Mr. Huang.
+I don't recall.
+11
+Chairman Mast.
+Continue.
+12
+BY
+13
+Q
+Mr. Huang, what would you say that you do as Nvidia's CEO?
+14
+A
+As the Nvidia CEO, I ultimately have to build a great team around me, working across
+15
+16
+harmonize vision, market dynamics, our company's capabilities to formulate strategies.
+17
+Q
+Mr. Huang, how many direct reports do you have?
+18
+A
+I have something along the lines of 60 direct reports.
+19
+Q
+That seems like a lot of direct reports. Would you say that you are a hands-on CEO?
+20
+A
+Nvidia's organization architecture is quite different.  It was built with a very specific
+21
+vision in mind so that we could build extraordinary systems like the ones we built. No company in
+22
+history has ever been able to create these complicated systems from the ground up, and it's because
+23
+of the organization that we created.
+24
+Our architecture was designed so that we have a deep bench, both expanded capabilities so
+20
+
+
+----- page 21 -----
+
+21
+that we can create these incredible systems, as well as a deep bench so that we have leadership
+2
+resilience and leadership continuity.
+3
+Q
+4
+A "yes" or a "no" answer would be appreciated.
+5
+A
+It depends.
+6
+Q
+Would you say that you are hands-on with regards to relationships with Megaspeed's
+7
+primary business partners?
+8
+Mr. Levy.
+Sorry. Are you asking a question or is Chairman Moolenaar?
+9
+Well, we can go ahead and go to Chairman Moolenaar now.
+10
+Chairman Moolenaar.
+ Okay. I want to understand the -- you mentioned the capable team
+11
+of legal people who you've worked with that you have in place.I'm wondering if you were aware
+12
+that the Ministry of State Security had an interest in Nvidia chips and trying to access information
+13
+about them.
+14
+Mr. Levy. As a general matter, Mr. Chairman?
+15
+Chairman Moolenaar.  As a general matter.
+16
+Mr.Huang.E
+Excuse me, sir. I missed -- I was "generally aware," and I missed a couple of
+17
+words.
+18
+Chairman Moolenaar.
+Of the Ministry of State Security, China -- if they had an interest in
+19
+your technology and gaining access to that technology.
+20
+Mr. Huang. Not that I -- not that I recall, sir.
+21
+Chairman Moolenaar. So you have the most advanced technology in the world. You have
+22
+the most capable staff and team put together to advance that technology, and you are not aware
+23
+that the Ministry of State Security had an interest in that technology?
+24
+Mr. Huang.  Not that I recall, sir.
+21
+
+
+
+########## security clearance (pages 30-30) ##########
+----- page 30 -----
+
+30 
+ 
+30
+Q 
+Mr. Huang, are you aware of reports that Megaspeed diverted chips to China?  
+1 
+A 
+I'm aware of reports.  
+2 
+Q 
+Did you order your legal team or any other team at Nvidia to invesƟgate those reports?  
+3 
+A 
+When those reports are -- when issues are brought to our company, our teams do 
+4 
+invesƟgate them.  
+5 
+Chairman Mast.  But do you tell teams to invesƟgate when you are made aware of reports 
+6 
+of your chips being diverted?   
+7 
+Mr. Levy.  Are you asking when they're already being invesƟgated?   
+8 
+Chairman Mast.  When you are -- become aware of chips being diverted -- like you said, 
+9 
+you're aware of reports -- do you tell your team to invesƟgate?   
+10 
+Mr. Huang.  By the Ɵme I'm aware of these reports, my team has already invesƟgated.  
+11 
+Chairman Mast.  That's wonderful, but do you tell them to do so?   
+12 
+Mr. Huang.  It is my job to set the tone that export control and complying with the law is 
+13 
+criƟcal.  It is my job to make sure that we have a great team in place, and we have a great team in 
+14 
+place.  
+15 
+Chairman Mast.  Would you say that sleeping with the former CEO of a company that is on a 
+16 
+list speciﬁcally for not having chips sent to them for a myriad of reasons sets a good example for 
+17 
+adhering to export controls?   
+18 
+Mr. Huang.  I made a personal mistake.  It is not a good example.   
+19 
+Chairman Mast.  Not a good example of what?   
+20 
+Mr. Huang.  I failed my family.  I've hurt my family.  It's not -- it's not excusable.  I'm not 
+21 
+making an excuse.   
+22 
+Chairman Mast.  What is that relaƟonship to export controls?   
+23 
+Chairman Moolenaar.  You know, I want to follow up on Chairman Mast's quesƟon because I 
+24
+
+
+
+########## Alice relationship / devices (pages 32-35) ##########
+----- page 32 -----
+
+32
+Chairman Mast. You don't know if you hold a TS/SCl/Q? That was a question. You can
+2
+answer.You can reply you don't know again if you wish.
+3
+Mr. Huang.
+I don't recall.  I don't recall.
+4
+Chairman Mast.
+I expected so.
+5
+Please,
+6
+Mr. Huang, you seem like a very smart person. Would you say that you're a
+7
+smart person?
+8
+Mr. Huang.
+[Nonverbal answer.]
+9
+I realize that's a bit unfair.I'm asking you to brag.But do you think you're a
+10
+relatively intelligent person?
+11
+Mr. Levy.
+12
+Do you think you are a relatively intelligent person?
+13
+Mr. Huang.
+Yes.
+14
+I agree.  I think you're a brilliant person.
+15
+You just said that you're not familiar with the phrase Ts/sCl, but you hold a security clearance
+16
+right now?
+17
+Mr. Levy.
+He didn't say he holds a security clearance right now.
+18
+Have you held in the past a security clearance?
+19
+Mr. Levy.
+He answered that question.He said he had.
+20
+You have held in the past a security clearance.
+You are, in my opinion, quite a
+21
+brilliant person.
+And you are unfamiliar with the phrase TS/SCl.Is that correct?
+22
+Mr. Levy.
+These are terms that are very familiar to you and the government.
+23
+Yes.
+24
+Mr. Levy.
+They are less familiar to others.
+32
+
+
+----- page 33 -----
+
+33
+Understood.
+2
+Chairman Mast.  Do you hold a Top Secret clearance? Not to use an acronym. Maybe
+3
+that term is more familiar to you.
+4
+Mr. Huang.
+Not that I know, sir.
+5
+Chairman Mast.  Do you hold a Top Secret/Secret Compartmentalized Information
+6
+clearance?
+7
+Mr. Huang.
+Not that I know, sir.
+8
+When you were having an affair with Alice Huang, did you hold an active U.s.
+9
+Government security clearance?
+10
+Mr. Huang.
+I believe so.
+11
+Did you disclose your close and continuing relationship with Alice Huang while you
+12
+held the security clearance?
+13
+Mr. Levy.
+ I think you're assuming the relationship was close and continuing.
+14
+BY
+15
+Q
+Okay. How many times did you engage in a sexual interaction with Alice Huang?
+16
+A
+I had sex with her three to four times.
+17
+Q
+Whatwere the dates of those times?
+18
+A
+I don't recall precisely.
+19
+Q
+Even when you were not engaged in a sexual relationship with Alice Huang, did you
+20
+maintain communication with Alice Huang?
+21
+A
+From time to time.
+22
+Q
+When was your first communication with Alice Huang?
+23
+A
+End of 2023.
+24
+Q
+Do you remember where your first interaction with Alice Huang was?
+33
+
+
+----- page 34 -----
+
+34 
+ 
+34
+A 
+It was in Singapore at an event, at a Southeast Asian cloud service partners -- cloud 
+1 
+service provider event.  
+2 
+Q 
+Did anyone introduce you to Alice Huang when you ﬁrst met?  
+3 
+A 
+Yes.  My sales team.  
+4 
+Q 
+When was your last communicaƟon with Alice Huang?  
+5 
+A 
+Several months ago.  I forget.  I don't recall.   
+6 
+Q 
+In the year 2026?  
+7 
+A 
+Correct.  
+8 
+Q 
+So, from 2023 to 2026, you were in communicaƟon with Alice Huang?  
+9 
+A 
+Sporadically.  
+10 
+Q 
+At any point did you disclose that you were in regular communicaƟon or sporadic 
+11 
+communicaƟon with Alice Huang --  
+12 
+A 
+Not that I recall.  
+13 
+Q 
+-- to the U.S. Government?  
+14 
+A 
+Not that I recall. 
+15
+
+
+----- page 35 -----
+
+35
+[10:00 a.m.]
+2
+Which agency holds -- has ever held your security clearance?
+3
+Mr. Huang.
+I don't know.
+4
+Do you recall any security briefings or classes that you had to attend as part of
+5
+receiving your security clearance?
+6
+Mr. Levy.  I think he answered that question when the chairman asked him.
+7
+Chairman Mast.  He can answer again.
+8
+Mr. Huang.
+Not thatI recall.
+9
+Okay.
+10
+BY
+11
+When you were with Alice Huang, did you ever discuss any of your nonpublic
+12
+interactions with U.s. Government officials?
+13
+A
+Not that I recall.
+14
+Q
+Did you ever receive phone calls or discuss your nonpublic -- sorry.  Did you ever
+15
+discuss your nonpublic interactions with U.S. Government officials in the presence of Alice Huang?
+16
+A
+I don't believe so.
+17
+Q
+Did Alice Huang ever have unmonitored access to any of your devices?  A phone, a
+18
+laptop?
+19
+A
+I don't believe so.
+20
+Q
+For example, did you ever fall asleep in a room in which your devices were in the same
+21
+room as Alice Huang or in a room with Alice Huang?
+22
+A
+I'm sorry.  Could you please repeat your question?
+23
+Q
+For example, did you ever fall asleep in a room or step out of a room in which your
+24
+devices were present and Alice Huang had access to that room?
+35
+
+
+
+########## Teter Megaspeed discussion (pages 42-43) ##########
+----- page 42 -----
+
+42 
+ 
+42
+or around October 31st, 2023.  To the best of your knowledge, is that correct? 
+1 
+Mr. Huang.  I don't know.  
+2 
+  Are you aware of reporƟng by the Straits Times on November 12th, 2026, that 
+3 
+SwiŌdata's registered oﬃce address is a unit in Singapore's Sin Ming's Midview City that has 
+4 
+contained an interior design ﬁrm for the past 4 years and has not contained any other occupants 
+5 
+during that period?   
+6 
+Mr. Levy.  
+, if there's a arƟcle, can you show it --  
+7 
+Chairman Mast.  LiƩle louder. 
+8 
+Mr. Levy.  If there's an arƟcle, can you show it to the witness out of fairness to the witness, 
+9 
+please?  Thank you.   
+10 
+  We can provide that for you.  We'll come back to that. 
+11 
+Mr. Levy.  Thank you.  Thank you very much.  
+12 
+BY 
+  
+13 
+Q 
+I understand that Alice Huang stepped down as director of Megaspeed InternaƟonal in 
+14 
+November 2023 but stayed on as Megaspeed's chairperson and CEO.  Is that correct, to the best of 
+15 
+your knowledge?  
+16 
+A 
+I don't know.  
+17 
+Q 
+When did Megaspeed apply to become an Nvidia preferred cloud partner?  
+18 
+A 
+I don't know.  
+19 
+Q 
+When did Nvidia approve Megaspeed to be an Nvidia preferred cloud partner?   
+20 
+A 
+I don't know.  
+21 
+Q 
+If I told you it was on November 14th, 2023, does that sound roughly correct?   
+22 
+Mr. Levy.  He's answered the quesƟon.   
+23 
+Mr. Huang.  I don't know. 
+24
+
+
+----- page 43 -----
+
+43 
+ 
+43
+BY 
+  
+1 
+Q 
+Okay.  Was it before you met Ms. Huang at that event in Singapore?  
+2 
+A 
+I don't know.  
+3 
+Q 
+Okay.  On October 17th, 2023, the Commerce Department announced that it would 
+4 
+impose new export controls prevenƟng the sale of advanced Nvidia products to companies located 
+5 
+outside of China owned by Chinese companies.  Those new export controls went into eﬀect on 
+6 
+November 17th, 2023.   
+7 
+Do you think it is a coincidence that Alice Huang transferred ownership of Megaspeed to a 
+8 
+Singaporean enƟty established only shortly before on October 31st, 2023, on November 10th, 2017, 
+9 
+exactly 1 week before U.S. export controls came into eﬀect?  
+10 
+A 
+My only recollecƟon of Megaspeed was as a Singaporean company.  
+11 
+Q 
+Why do you think Alice Huang --  
+12 
+Chairman Mast.  Your recollecƟon of Megaspeed was not that it had a direct relaƟonship to 
+13 
+Alice Huang?   
+14 
+Mr. Huang.  It was my understanding that Megaspeed was a Singaporean company.   
+15 
+Chairman Mast.  But you don't recall that Megaspeed has a direct relaƟonship to Alice 
+16 
+Huang or you do?   
+17 
+Mr. Huang.  I recall that she was a high-level business development execuƟve at Megaspeed. 
+18 
+BY 
+  
+19 
+Q 
+Did you ever discuss the structure or history of Megaspeed with Ms. Huang?  
+20 
+A 
+Not that I recall.  
+21 
+Q 
+Did you ever discuss the history or structure of Megaspeed with anyone at Nvidia?  
+22 
+A 
+At some point in Ɵme, yes.  
+23 
+Q 
+Did you discuss the structure or ownership history of Megaspeed with anyone at Nvidia 
+24
+
+
+
+########## Kang Wei / Alice husband (pages 148-149) ##########
+----- page 148 -----
+
+148
+discuss? Did export controls come up?
+2
+Mr. Levy.
+Did you say "December"?
+3
+September.
+4
+Mr. Huang.
+Not that I recall.
+ The conversation was, again, about President Trump
+5
+advocating for American companies and to advocate that China buys more American products
+6
+overall.
+7
+BY
+8
+Q
+How did you end up at the same table as both Presidents?
+9
+A
+I was invited.
+10
+Q
+By whom?
+11
+A
+I don't know.
+That's -- that was the seating arrangement. You sit where you are
+12
+assigned to sit.
+13
+Q
+In 2024 or 2025, did you communicate with Liang Wenfeng or any other senior leader of
+14
+DeepSeek?
+15
+A
+Not that I recall.
+16
+Q
+When you first met Alice Huang, did you understand she was a citizen of China?
+17
+A
+I guess I didn't think about it, but I assume so.
+18
+Q
+How did Alice first indicate romantic interest in you?  Or did you first express interest?
+19
+A
+I don't recall.
+20
+Q
+Did Alice ever ask about the President's advisory council you're on?
+21
+A
+Not to my knowledge.
+22
+Q
+Did she ask about how U.S. officials view China?
+23
+A
+Not to my recollection.
+24
+Q
+On any occasion, did she ask you about the administration's policies?
+148
+
+
+----- page 149 -----
+
+149 
+ 
+149
+A 
+No.  
+1 
+Q 
+Did she ever ask you to raise anything with the U.S. Government, including President 
+2 
+Trump?  
+3 
+A 
+No.  
+4 
+Q 
+Broadly speaking, did Alice ever ask you anything that made you feel uncomfortable or 
+5 
+that in hindsight stands out as unusual?  
+6 
+A 
+No.  
+7 
+Q 
+Was Alice ever with you when you spoke in person or by phone with President Trump or 
+8 
+any other senior administraƟon oﬃcials?  Again, not just President Trump but any administraƟon 
+9 
+oﬃcials.   
+10 
+A 
+I don't believe so.  
+11 
+Q 
+Did you ever tell Alice about a meeƟng you had with a U.S. Government oﬃcial before 
+12 
+that meeƟng was public?  
+13 
+A 
+No.  
+14 
+Q 
+Did you ever tell Alice about a decision the government was considering making before 
+15 
+that decision was made public?  
+16 
+A 
+No.  
+17 
+Q 
+Have you ever met Huang Yu, Alice's sister?  
+18 
+A 
+Not that I recall.  
+19 
+Q 
+Are you familiar with Shanghai Hexi Capital?  
+20 
+A 
+No.  
+21 
+Q 
+Who introduced you to Alice Huang, again?  
+22 
+A 
+My sales force.  
+23 
+Q 
+And who speciﬁcally?  
+24
+
+
+
+########## China training on Blackwells (pages 212-213) ##########
+----- page 212 -----
+
+212
+1
+comply with export control laws, even though we require our customers to comply with export
+2
+control laws, in order for the United States to broadly be able to support control across all the way to
+3
+the end users, we felt a new type of technology had to be developed. And that's when -- this is now
+4
+a year and a half, maybe a little bit longer ago than that, we started developing Fleet Intelligence, and
+5
+we rolled it out last year and now 100,000 GPUs are being tracked.
+6
+Q
+A different topic. Have you ever discussed the sale of chips to the United Arab
+7
+Emirates or Saudi Arabia or companies in those countries with the White House?
+8
+Mr. Levy.
+Can you repeat that question? I couldn't hear the first few words.
+9
+BY
+10
+Q
+Have you ever discussed the sale of chips to the United Arab Emirates or Saudi Arabia or
+11
+companies in those countries with this White House?
+12
+A
+I did not directly discuss the sale of those country -- sale of chips to those countries with
+13
+the White House.
+14
+Q
+Who did?
+15
+A
+I believe those countries did.
+16
+Q
+Did anyone at Nvidia?
+17
+A
+Not that I know of.  Not that I recall anyhow.
+18
+Q
+Have you discussed chip sales with senior leaders of those countries?
+19
+A
+Yes, because they want to build data centers. And in order for us to sell to those
+20
+countries,thosecountrieswouldhavetodiscussitwiththeU.S.Government,andsowewoulddirect
+21
+them to the U.S. Government.
+22
+Q
+Did the topic of China come up at all in the course of those conversations or diligence
+23
+that followed those conversations?
+24
+Mr. Levy.  Are you asking him if in the conversations the Middle Eastern countries'
+212
+
+
+----- page 213 -----
+
+213
+representatives had with our government, did they talk about China?
+2
+BY
+3
+I'll break it up.  In your conversations with the Emirates and the Saudis, did China come
+Q
+4
+up?
+5
+A
+Not in all of them, but I sort of -- I recall one -- I don't remember which one, but one of
+6
+them did bring up that China was interested in selling their technology to the Middle East.
+7
+Q
+After those conversations, as you explored these chip deals, did you do any diligence
+8
+related to China and those countries?
+9
+A
+What does that mean, diligence?
+10
+Due diligence, KYC, making sure your remarkable technologies can't be misused by the
+11
+CCP.
+12
+A
+That's not the conversation that was happening.  The conversation that was being had
+13
+was China selling Huawei's technology to the Middle East.
+213 
+
+
+
+########## sell Blackwells to China (pages 238-238) ##########
+----- page 238 -----
+
+238 
+ 
+238
+market, a business -- typically, business development, ﬁnance, someƟmes myself.   
+1 
+And so it's a combinaƟon of technical experƟse, market experƟse, business experƟse, 
+2 
+ﬁnancial experƟse, and including myself.  And then ulƟmately my GC and my CFO, they have to 
+3 
+support it as well.  
+4 
+Q 
+You certainly invest in a lot of really important, really innovaƟve startups.   
+5 
+A 
+Excuse me.  I missed something.  And, of course, aŌer I approve it, depending on the 
+6 
+size of the investment, our board of directors would have to approve it.  
+7 
+Q 
+As I was saying, you invest in a lot of very important and innovaƟve startups.   
+8 
+How frequently do you personally get involved in startup investment or licensing decisions?  
+9 
+A 
+Fairly frequently.  
+10 
+Q 
+Can you deﬁne fairly frequently for us?  
+11 
+A 
+Give me the metric you're looking for.   
+12 
+Q 
+How many Ɵmes a year?  
+13 
+A 
+We evaluate maybe ﬁŌy to a hundred companies a year to consider, approximately 
+14 
+something like that.  And I would be involved aŌer the team prunes and curates the list and some 
+15 
+company is determined to be outstanding to invest in, and I would get involved at that point.   
+16 
+SomeƟmes the company could be quite substanƟal.  For example, Anthropic or OpenAI, 
+17 
+those investments are quite large.  Maybe someƟmes it's a public company, like Intel or Corning or 
+18 
+Lumentum.  And in those cases, because it involves the supply chain, I would be involved fairly early 
+19 
+on.  
+20 
+Q 
+In the interest of Ɵme, I'll move on.   
+21 
+How many people directly report to you?  
+22 
+A 
+I have 60 people reporƟng to E staﬀ.  Half of them reports to somebody else in 
+23 
+addiƟon.  But Nvidia's architecture is about -- it's created so that we have experƟse across a very 
+24
+
+
+
+########## KEYWORD: delete ##########
+[page 75] ...ck occasionally.  You menƟoned that you texted with them.  Was that over Signal or  6  WhatsApp or what sort of texƟng medium?   7  A  Messenger.   8  Q  Do you sƟll have those texts and records?   9  A  I don't know.   10  Q  But you didn't take any acƟon to delete them?   11  A  I don't keep messages rouƟnely.   12  Q  So you have a system in place that automaƟcally deletes your text messages?   13  A  Either automaƟcally or -- I don't.  But I just don't keep messages.   14  Q  But you're aware that the default seƫng i...
+[page 75] ... texƟng medium?   7  A  Messenger.   8  Q  Do you sƟll have those texts and records?   9  A  I don't know.   10  Q  But you didn't take any acƟon to delete them?   11  A  I don't keep messages rouƟnely.   12  Q  So you have a system in place that automaƟcally deletes your text messages?   13  A  Either automaƟcally or -- I don't.  But I just don't keep messages.   14  Q  But you're aware that the default seƫng is that messages are retained.  So you have  15  changed the default seƫng to delete your messages?   16  A  For...
+[page 75] ... in place that automaƟcally deletes your text messages?   13  A  Either automaƟcally or -- I don't.  But I just don't keep messages.   14  Q  But you're aware that the default seƫng is that messages are retained.  So you have  15  changed the default seƫng to delete your messages?   16  A  For some.  For some.    17  Q  So for the President?   18  A  I don't recall.  But I don't keep messages -- I don't retain -- I don't keep messages.   19  Q  So you have changed the seƫngs to delete messages?   20  A  Or someƟmes I'll ...
+[page 75] ...ve  15  changed the default seƫng to delete your messages?   16  A  For some.  For some.    17  Q  So for the President?   18  A  I don't recall.  But I don't keep messages -- I don't retain -- I don't keep messages.   19  Q  So you have changed the seƫngs to delete messages?   20  A  Or someƟmes I'll just remove them.   21  Q  Like speciﬁc messages you'll just delete?   22  A  On a rouƟne basis, I remove messages.   23  Q  Did you delete messages that you have with the President?   24  ...
+[page 75] ...r the President?   18  A  I don't recall.  But I don't keep messages -- I don't retain -- I don't keep messages.   19  Q  So you have changed the seƫngs to delete messages?   20  A  Or someƟmes I'll just remove them.   21  Q  Like speciﬁc messages you'll just delete?   22  A  On a rouƟne basis, I remove messages.   23  Q  Did you delete messages that you have with the President?   24  ...
+[page 75] ...I don't retain -- I don't keep messages.   19  Q  So you have changed the seƫngs to delete messages?   20  A  Or someƟmes I'll just remove them.   21  Q  Like speciﬁc messages you'll just delete?   22  A  On a rouƟne basis, I remove messages.   23  Q  Did you delete messages that you have with the President?   24  ...
+[page 76] ... 76    76 A  I don't recall.   1  Q  Did you delete messages that you have with the Secretary?   2  A  I don't recall.   3  Q  When you would meet in person with the President or with Secretary Lutnick, were  4  other Nvidia employees with you generally?   5  A  Generally.   6  Q  And who were those employees ...
+[page 88] ...9 would -- 20 Mr. Meeks. Let's -- the final 25 seconds. 21 Sir, I've got one final question just to come back. 22 The records that you mentioned, the texts, the emails potentially with some senior officials, 23 can you agree and commit today that you will not delete, destroy, or otherwise eliminate those 24 records, and that you will preserve them to be responsive to the committees today? 88  ...
+[page 134] ...uple of years. 3 Q Will you share copies of any electronic communications between you or other Nvidia 4 employees and Alice Huang, Kang Wei, or Megaspeed with us? 5 Mr. Levy.  We will consult with counsel for the company and get back to you. 6 BY 7 Q Have you deleted any electronic communications with Alice Huang? 8 A I routinely -- I don't keep messages routinely. 9 Q When did you enable an auto-delete function on your communication -- 10 A Excuse me. 11 Q -- device? 12 A Could you do me a favor? Could you speak up more...
+[page 134] ... or Megaspeed with us? 5 Mr. Levy.  We will consult with counsel for the company and get back to you. 6 BY 7 Q Have you deleted any electronic communications with Alice Huang? 8 A I routinely -- I don't keep messages routinely. 9 Q When did you enable an auto-delete function on your communication -- 10 A Excuse me. 11 Q -- device? 12 A Could you do me a favor? Could you speak up more loudly? 13 Q When did you enable an auto-delete function on your device? 14 Mr. Levy. .I don't know that he said that he did. 15 I believe ...
+[page 134] ... Huang? 8 A I routinely -- I don't keep messages routinely. 9 Q When did you enable an auto-delete function on your communication -- 10 A Excuse me. 11 Q -- device? 12 A Could you do me a favor? Could you speak up more loudly? 13 Q When did you enable an auto-delete function on your device? 14 Mr. Levy. .I don't know that he said that he did. 15 I believe earlier in testimony, if I'm not mistaken.  No? 16 Mr. Levy.  I think you may be mistaken.  I don't believe he testified that he had an 17 auto-delete function. 18 BY 1...
+[page 134] ...ou enable an auto-delete function on your device? 14 Mr. Levy. .I don't know that he said that he did. 15 I believe earlier in testimony, if I'm not mistaken.  No? 16 Mr. Levy.  I think you may be mistaken.  I don't believe he testified that he had an 17 auto-delete function. 18 BY 19 Q Do you have an auto-delete function? 20 A Sometimes I use it, but sometimes I remove the messages. 21 Q Is that on -- what messaging application? 22 A It's just the Google Messenger. 23 Q Do you use Signal? 24 A I do not. 134  ...
+[page 134] ...? 14 Mr. Levy. .I don't know that he said that he did. 15 I believe earlier in testimony, if I'm not mistaken.  No? 16 Mr. Levy.  I think you may be mistaken.  I don't believe he testified that he had an 17 auto-delete function. 18 BY 19 Q Do you have an auto-delete function? 20 A Sometimes I use it, but sometimes I remove the messages. 21 Q Is that on -- what messaging application? 22 A It's just the Google Messenger. 23 Q Do you use Signal? 24 A I do not. 134  ...
+
+########## KEYWORD: delet ##########
+[page 75] ...ck occasionally.  You menƟoned that you texted with them.  Was that over Signal or  6  WhatsApp or what sort of texƟng medium?   7  A  Messenger.   8  Q  Do you sƟll have those texts and records?   9  A  I don't know.   10  Q  But you didn't take any acƟon to delete them?   11  A  I don't keep messages rouƟnely.   12  Q  So you have a system in place that automaƟcally deletes your text messages?   13  A  Either automaƟcally or -- I don't.  But I just don't keep messages.   14  Q  But you're aware that the default seƫng ...
+[page 75] ... texƟng medium?   7  A  Messenger.   8  Q  Do you sƟll have those texts and records?   9  A  I don't know.   10  Q  But you didn't take any acƟon to delete them?   11  A  I don't keep messages rouƟnely.   12  Q  So you have a system in place that automaƟcally deletes your text messages?   13  A  Either automaƟcally or -- I don't.  But I just don't keep messages.   14  Q  But you're aware that the default seƫng is that messages are retained.  So you have  15  changed the default seƫng to delete your messages?   16  A  Fo...
+[page 75] ... in place that automaƟcally deletes your text messages?   13  A  Either automaƟcally or -- I don't.  But I just don't keep messages.   14  Q  But you're aware that the default seƫng is that messages are retained.  So you have  15  changed the default seƫng to delete your messages?   16  A  For some.  For some.    17  Q  So for the President?   18  A  I don't recall.  But I don't keep messages -- I don't retain -- I don't keep messages.   19  Q  So you have changed the seƫngs to delete messages?   20  A  Or someƟmes I'll...
+[page 75] ...ve  15  changed the default seƫng to delete your messages?   16  A  For some.  For some.    17  Q  So for the President?   18  A  I don't recall.  But I don't keep messages -- I don't retain -- I don't keep messages.   19  Q  So you have changed the seƫngs to delete messages?   20  A  Or someƟmes I'll just remove them.   21  Q  Like speciﬁc messages you'll just delete?   22  A  On a rouƟne basis, I remove messages.   23  Q  Did you delete messages that you have with the President?   24  ...
+[page 75] ...r the President?   18  A  I don't recall.  But I don't keep messages -- I don't retain -- I don't keep messages.   19  Q  So you have changed the seƫngs to delete messages?   20  A  Or someƟmes I'll just remove them.   21  Q  Like speciﬁc messages you'll just delete?   22  A  On a rouƟne basis, I remove messages.   23  Q  Did you delete messages that you have with the President?   24  ...
+[page 75] ...I don't retain -- I don't keep messages.   19  Q  So you have changed the seƫngs to delete messages?   20  A  Or someƟmes I'll just remove them.   21  Q  Like speciﬁc messages you'll just delete?   22  A  On a rouƟne basis, I remove messages.   23  Q  Did you delete messages that you have with the President?   24  ...
+[page 76] ... 76    76 A  I don't recall.   1  Q  Did you delete messages that you have with the Secretary?   2  A  I don't recall.   3  Q  When you would meet in person with the President or with Secretary Lutnick, were  4  other Nvidia employees with you generally?   5  A  Generally.   6  Q  And who were those employees...
+[page 88] ...9 would -- 20 Mr. Meeks. Let's -- the final 25 seconds. 21 Sir, I've got one final question just to come back. 22 The records that you mentioned, the texts, the emails potentially with some senior officials, 23 can you agree and commit today that you will not delete, destroy, or otherwise eliminate those 24 records, and that you will preserve them to be responsive to the committees today? 88  ...
+[page 134] ...uple of years. 3 Q Will you share copies of any electronic communications between you or other Nvidia 4 employees and Alice Huang, Kang Wei, or Megaspeed with us? 5 Mr. Levy.  We will consult with counsel for the company and get back to you. 6 BY 7 Q Have you deleted any electronic communications with Alice Huang? 8 A I routinely -- I don't keep messages routinely. 9 Q When did you enable an auto-delete function on your communication -- 10 A Excuse me. 11 Q -- device? 12 A Could you do me a favor? Could you speak up mor...
+[page 134] ... or Megaspeed with us? 5 Mr. Levy.  We will consult with counsel for the company and get back to you. 6 BY 7 Q Have you deleted any electronic communications with Alice Huang? 8 A I routinely -- I don't keep messages routinely. 9 Q When did you enable an auto-delete function on your communication -- 10 A Excuse me. 11 Q -- device? 12 A Could you do me a favor? Could you speak up more loudly? 13 Q When did you enable an auto-delete function on your device? 14 Mr. Levy. .I don't know that he said that he did. 15 I believe...
+[page 134] ... Huang? 8 A I routinely -- I don't keep messages routinely. 9 Q When did you enable an auto-delete function on your communication -- 10 A Excuse me. 11 Q -- device? 12 A Could you do me a favor? Could you speak up more loudly? 13 Q When did you enable an auto-delete function on your device? 14 Mr. Levy. .I don't know that he said that he did. 15 I believe earlier in testimony, if I'm not mistaken.  No? 16 Mr. Levy.  I think you may be mistaken.  I don't believe he testified that he had an 17 auto-delete function. 18 BY ...
+[page 134] ...ou enable an auto-delete function on your device? 14 Mr. Levy. .I don't know that he said that he did. 15 I believe earlier in testimony, if I'm not mistaken.  No? 16 Mr. Levy.  I think you may be mistaken.  I don't believe he testified that he had an 17 auto-delete function. 18 BY 19 Q Do you have an auto-delete function? 20 A Sometimes I use it, but sometimes I remove the messages. 21 Q Is that on -- what messaging application? 22 A It's just the Google Messenger. 23 Q Do you use Signal? 24 A I do not. 134  ...
+[page 134] ...? 14 Mr. Levy. .I don't know that he said that he did. 15 I believe earlier in testimony, if I'm not mistaken.  No? 16 Mr. Levy.  I think you may be mistaken.  I don't believe he testified that he had an 17 auto-delete function. 18 BY 19 Q Do you have an auto-delete function? 20 A Sometimes I use it, but sometimes I remove the messages. 21 Q Is that on -- what messaging application? 22 A It's just the Google Messenger. 23 Q Do you use Signal? 24 A I do not. 134  ...
+
+########## KEYWORD: memory disorder ##########
+[page 27] ...egaspeed? 4 A Not that I recall. 5 Q You don't recall if you reviewed any business records pertaining to Megaspeed in 6 preparation for the interview that is right now, which we requested several weeks ago? 7 A I don't believe so. 8 Q Mr. Huang, do you have a memory disorder? 9 Mr. Levy. That's not appropriate. 10 It's directly to what's happening right now. 11 Mr. Levy. He has reviewed documents to prepare for this interview. 12 Okay. 13 Mr. Levy. But that's privileged.And I would just ask you to ask him questions about what 14 ...
+
+########## KEYWORD: Huawei ##########
+[page 13] ...minder of the strategic importance of leadership in the infrastructure on  1  which the world depends.  We cannot make the same mistakes we made with 5G and cede AI  2  infrastructure leadership to China.  RestricƟng U.S. suppliers can give companies, such as Huawei, a  3  protected home market to build scale, develop technologies and standards that compete with ours,  4  and expand Chinese inﬂuence around the world.    5  That doesn't mean every sale should be permiƩed.  Access to advanced technology carries  6  risk, a...
+[page 15] ...d like to ﬁrst thank you for your aƩendance today.    2  Did you start the clock?    3    Yeah.  4  Chairman Mast.  Very good.  5  The ﬁrst Ɵme that we spoke on April 1, 2025, you stated that illicit diversion of Nvidia products  6  was, quote, "fake news and Huawei propaganda."  You repeated this statement at a roundtable at  7  this very table on May 1, 2025, probably siƫng right about there.  Your company has said publicly  8  and to U.S. Government oﬃcials mulƟple Ɵmes smuggling of AI chips to China is not real.    9...
+[page 16] ...n Mast.  I'm going to ask it one more way.  You did not have any issue previously  15  saying that the idea of -- or illicit diversion of Nvidia products was, quote, "fake news" -- that is a quote  16  from you -- that illicit diversion of Nvidia products was Huawei propaganda, and very publicly saying to  17  U.S. Government oﬃcials mulƟple Ɵmes smuggling of AI chips to China is not real.    18  And so I'm asking you today:  Do you sƟll believe that it is not real, that it is fake news, and  19  that it is Huawei propag...
+[page 16] ...ts was Huawei propaganda, and very publicly saying to  17  U.S. Government oﬃcials mulƟple Ɵmes smuggling of AI chips to China is not real.    18  And so I'm asking you today:  Do you sƟll believe that it is not real, that it is fake news, and  19  that it is Huawei propaganda that Nvidia chips are being smuggled to China?    20  Mr. Huang.  It is my personal belief that Nvidia has strong export controls that, when issues  21  are brought to our aƩenƟon -- that we do invesƟgate them   22  Chairman Mast.  "Yes" or "no" wo...
+[page 83] ...if you will, policy, that philosophy, has been with our company since the very beginning.   5  And so the point being that H20 made sense when United States was receiving H100.    6  H20 doesn't make at all sense, because by the Ɵme that Blackwell came along, Huawei and  7  the other chip companies in China had already caught up to H20.  And so puƫng that product back  8  into that market would have been uncompeƟƟve.  And so that's why we started to talk about H200.   9  Q  Yeah.  Thank you.    10  A  Yeah.  11  Q  I'm g...
+[page 157] ...as soon as possible and compete to win the infrastructure layer all over the world.   17  And the reason for that is very, very simple:  It is impossible to deploy an American AI model into  18  regions of the world where the infrastructure was already won by Huawei.    19  And so we have reasoned about that over the years, in that we believe, if we want to open  20  the world to American AI technology, job one is to win the AI infrastructure layer.    21  And we can do that by keeping America ﬁrst, providing the best to...
+[page 175] ...ave made my trip uncomfortable.  But,  21  nonetheless, if your record shows that, then that's the case.   22  Q  And I guess so here you're kind of selling us on the idea that it's important for America  23  to win the AI race because we need to compete with Huawei.  Do you sell it that way when you go  24  ...
+[page 176] ... about that consideration. 3 Okay.  Then I'll rephrase the question. 4 BY 5 Q So do you remember your discussion about how we can't allow the Al infrastructure to 6 become 5G and lose the infrastructure race? 7 A Yes. 8 Q And that is primarily targeted toward Huawei, correct? 9 A Yes. 10 Q And so you've kind of pitched it as we need to do this in order to outcompete Huawei. 11 Is that right? 12 A The United States should be the world's Al infrastructure if we can, and we should try to 13 win around the world so that we a...
+[page 176] ...ion about how we can't allow the Al infrastructure to 6 become 5G and lose the infrastructure race? 7 A Yes. 8 Q And that is primarily targeted toward Huawei, correct? 9 A Yes. 10 Q And so you've kind of pitched it as we need to do this in order to outcompete Huawei. 11 Is that right? 12 A The United States should be the world's Al infrastructure if we can, and we should try to 13 win around the world so that we are the Al infrastructure if we can. 14 Q And so I guess how do you sell it that way when you go to China? 15 ...
+[page 177] ... 177    177 have sort of a giant like Huawei in the background, how do they respond to that in thinking about  1  that compeƟƟon?  Because we've seen sort of the most recent report issued by our commiƩee  2  shows that China engages in a mulƟstage eﬀort at industrial planning to dominate certain industr...
+[page 213] ...those countries? 9 A What does that mean, diligence? 10 Due diligence, KYC, making sure your remarkable technologies can't be misused by the 11 CCP. 12 A That's not the conversation that was happening.  The conversation that was being had 13 was China selling Huawei's technology to the Middle East. 213   ...
+[page 221] ... to change it. Software is changeable. 13 Q Possible. 14 A It won't necessarily run, just run, but software could be adapted.  And you could take 15 software that's built on top of Nvidia, and you could adapt it and run it on top of another chip, 16 including Huawei. 17 And so, theoretically, what you're describing is, can software be adapted to run on different 18 chips and different platforms?  The answer is yes. 19 Q Okay. Thank you. 20 BY 21 Just a couple of other. First one related but slightly different question. 2...
+[page 240] ...cause that's part of your job, right? 18 Mr. Huang. Yeah. Itisa-- 19 Mr. Meeks. That's part of -- you want to make sure that you can -- it's got to be a 20 consideration. 21 Mr. Huang. It is a consideration. 22 Mr. Meeks. What about to maintain your lead over Huawei? 23 Mr. Huang. That's a very high consideration, sir. 24 Mr. Meeks. Okay. And do you consider it an existential threat to Nvidia if Huawei has the 240  ...
+[page 240] ...s got to be a 20 consideration. 21 Mr. Huang. It is a consideration. 22 Mr. Meeks. What about to maintain your lead over Huawei? 23 Mr. Huang. That's a very high consideration, sir. 24 Mr. Meeks. Okay. And do you consider it an existential threat to Nvidia if Huawei has the 240  ...
+
+########## KEYWORD: dispute ##########
+[page 9] ...discussed with your counsel, a witness' attorney may 9 not instruct the witness to refuse an answer -- to refuse to answer a question except to preserve a 10 11 derived from common law.  If necessary, we will go off record and stop the clock to address any 12 disputed assertions of privileges. 13 Finally, I will make a note for the members and staff here today that the content of what we 14 discuss here today should remain confidential until the interview concludes. We ask that you not 15 speak, post, or otherwise communi...
+[page 66] ... 66    66 led to indictments alleging that they smuggled -- I believe the number was roughly $510 million of  1  Nvidia chips into China?  Can you square those two statements?   2  A  I don't dispute that there is smuggling.  I don't dispute that.  The only point that I was  3  trying to make is that it's a complicated -- it's a complex distribuƟon channel.    4  We, complying with export control laws, us requiring our customers to comply with export  5  ...
+[page 66] ... 66    66 led to indictments alleging that they smuggled -- I believe the number was roughly $510 million of  1  Nvidia chips into China?  Can you square those two statements?   2  A  I don't dispute that there is smuggling.  I don't dispute that.  The only point that I was  3  trying to make is that it's a complicated -- it's a complex distribuƟon channel.    4  We, complying with export control laws, us requiring our customers to comply with export  5  control laws, in the ﬁnal analysis is sƟll...
+[page 66] ...port control laws, us requiring our customers to comply with export  5  control laws, in the ﬁnal analysis is sƟll incomplete.  The system itself is incomplete in ensuring no  6  smuggling and no diversion is possible.    7  Q  But today --   8  A  So I don't dispute that smuggling has been reported.  All I'm trying to say is that when  9  it gets reported to us, we do support law enforcement in trying to do the invesƟgaƟons.  We do  10  have -- we take -- we're pro -- we responsibly and reasonably take acƟons to invesƟga...
+[page 115] ... 115 happened for the -- to understand what is legal because we are Congress and we are in the 2 policymaking business. 3 A Everything that we did was legal. I believe that what we -- 4 Q I'm not here to dispute whether it was legal. 5 A I understand.  Okay. 6 Q I'm here to simply understand how now -- so I've shown you this letter.  Now, was 7 there a -- so I'm guessing you were not aware of the third letter, which is an October 2025 letter from 8 Senator Cotton to ...
+[page 177] ...ink the fate of  12  American companies in China is now determined.   13  Q  But I guess if they're -- you previously stated that there was chip diversion to China.   14  Do you remember that, kind of at the very beginning of our conversaƟon?   15  A  I don't dispute that there is smuggling.   16  Q  Excuse me, yes.  You do not dispute that there was chip diversion to China.  But if we  17  can agree that there is chip diversion to China, then we can also agree that they want our chips.  So  18  that market is --    19  A...
+[page 177] ...13  Q  But I guess if they're -- you previously stated that there was chip diversion to China.   14  Do you remember that, kind of at the very beginning of our conversaƟon?   15  A  I don't dispute that there is smuggling.   16  Q  Excuse me, yes.  You do not dispute that there was chip diversion to China.  But if we  17  can agree that there is chip diversion to China, then we can also agree that they want our chips.  So  18  that market is --    19  A  China is not one thing.  There are Chinese companies and there is Ch...
+[page 198] ...ly, I think you said since the beginning of this year when was  1  the ﬁrst Ɵme that you saw evidence of chip diversion.  That was the last Ɵme we spoke, right?   2  A  I hear of chip diversion for the last couple of years.   3  Q  Right.    4  A  And I don't dispute it.  And while we're seeing all of that, while we're  5  seeing -- speciﬁcally to Megaspeed, that's a very diﬀerent story.  It is my belief that there's no  6  evidence of chip diversion that we've concluded of Megaspeed.    7  Q  Right.  Thank you, sir.    8...
+
+########## KEYWORD: early 2026 ##########
+[page 67] ...tate of mind.  And -- but I will -- I acknowledge  5  that there are chip diversion and smuggling.   6  Q  Okay.    7  A  It is just a very complicated problem.   8  Q  The Supermicro indictment was unsealed in, I believe it was March of this year, it was  9  early 2026.  Does that sound about right?   10  A  I don't know.   11  Q  But you were involved -- you were aware of the Supermicro invesƟgaƟon, right?  You  12  just said that.    13  A  Yeah, I was generally aware.  The company is very speciﬁcally aware, but I was  14...
+[page 67] ...8  had to have been if Nvidia was providing informaƟon to the DOJ, right?   19  A  Not much earlier than that.  Not much earlier than that.  But the company is very  20  speciﬁcally aware.   21  Q  Sure.    22  A  Yeah.    23  Q  But we can say, then, roughly early 2026 you had evidence that you were aware of, of  24  ...
+
+########## KEYWORD: no-sell ##########
+[page 117] ...ted, we observed  1  no evidence that there were diversion.  And so we felt that they were properly operaƟng a cloud  2  service.  When we went to visit them, it seemed like there was a cloud service.    3  Chairman Moolenaar.  So why did Nvidia put them on a no-sell list?   4  Mr. Huang.  Eventually, we did.  And I don't recall exactly the -- sir, I just don't -- I  5  don't -- nobody asked me.  Eventually, we put them on a no-sell list.  I don't remember -- I don't  6  recall knowing what the reason was.    7  Chairman ...
+[page 117] ...like there was a cloud service.    3  Chairman Moolenaar.  So why did Nvidia put them on a no-sell list?   4  Mr. Huang.  Eventually, we did.  And I don't recall exactly the -- sir, I just don't -- I  5  don't -- nobody asked me.  Eventually, we put them on a no-sell list.  I don't remember -- I don't  6  recall knowing what the reason was.    7  Chairman Moolenaar.  So no one asked you whether Megaspeed would be put on a list that  8  Nvidia would not sell to?  They didn't bring that to your aƩenƟon?   9  Mr. Huang.  No,...
+[page 117] ...ng.  I did not -- I did not share that I had sex with Alice.    16  Chairman Moolenaar.  I'm not asking you that.  I'm saying Megaspeed was a signiﬁcant  17  company.  You are obviously very close to their primary lead, and suddenly Nvidia puts them on a  18  no-sell list and they don't inform the CEO?    19  Mr. Huang.  By the Ɵme that they put Megaspeed on a no-sell, they were quite a small  20  customer of ours.  And nobody knew about my personal relaƟonship with Alice.  And so that  21  wouldn't have played a role int...
+[page 117] ... you that.  I'm saying Megaspeed was a signiﬁcant  17  company.  You are obviously very close to their primary lead, and suddenly Nvidia puts them on a  18  no-sell list and they don't inform the CEO?    19  Mr. Huang.  By the Ɵme that they put Megaspeed on a no-sell, they were quite a small  20  customer of ours.  And nobody knew about my personal relaƟonship with Alice.  And so that  21  wouldn't have played a role into whether they informed me or otherwise.    22  Chairman Moolenaar.  Did you sƟll sell to Megaspeed eve...
+[page 117] ...all  20  customer of ours.  And nobody knew about my personal relaƟonship with Alice.  And so that  21  wouldn't have played a role into whether they informed me or otherwise.    22  Chairman Moolenaar.  Did you sƟll sell to Megaspeed even aŌer they were on a no-sell list?    23  Mr. Huang.  I don't believe so.  If they were on a no-sell list, we would stop selling to them.    24  ...
+[page 117] ...p with Alice.  And so that  21  wouldn't have played a role into whether they informed me or otherwise.    22  Chairman Moolenaar.  Did you sƟll sell to Megaspeed even aŌer they were on a no-sell list?    23  Mr. Huang.  I don't believe so.  If they were on a no-sell list, we would stop selling to them.    24  ...
+[page 172] ....S. Government's invesƟgaƟons have discovered things that we  5  don't know and I certainly don't know.  I'm only tesƟfying to what I know.   6  Chairman Moolenaar.  Weren't you curious as to why internally you would have Megaspeed  7  on a list internally, a no-sell list?    8  Mr. Huang.  My belief -- I didn't know it at the Ɵme, as I menƟoned earlier -- I believe now  9  it's because they have been put on the enƟƟes list, and their invesƟgaƟon by Commerce raised  10  concerns with my company and, as a result, they put ...
+
+########## KEYWORD: no sell ##########

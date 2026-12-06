@@ -1,0 +1,2 @@
+select_id,source,timecode_in,timecode_out,what_is_visible,status,rights,note
+V-NONE,,,,,NO_VIDEO_SAVED,,"No hearing, early-life, or technology video was downloaded or watched this round. GTC talks were not used as a substitute."

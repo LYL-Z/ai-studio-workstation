@@ -1,0 +1,9 @@
+ref_id,event,t_in,t_out,duration_s,level_note,source
+REF-A,program_loudness,0,183.220,183.220,"I=-16.8 LUFS; LRA=9.8 LU; LRA low=-23.2; LRA high=-13.4; AAC 128 kbps stereo capture, not original stems",ffmpeg ebur128 on REF-A-audio.txt
+REF-A,silence,17.304,17.887,0.583,"below -36 dBFS for at least 0.4 s",ffmpeg silencedetect
+REF-A,silence,147.674,150.391,2.717,"below -36 dBFS for at least 0.4 s",ffmpeg silencedetect
+REF-A,silence,157.697,158.624,0.927,"below -36 dBFS for at least 0.4 s",ffmpeg silencedetect
+REF-A,silence,159.303,160.000,0.697,"below -36 dBFS for at least 0.4 s",ffmpeg silencedetect
+REF-B,program_loudness,0,116.265,116.265,"I=-16.0 LUFS; LRA=18.5 LU; LRA low=-31.1; LRA high=-12.7; AAC 128 kbps stereo capture, not original stems",ffmpeg ebur128 on REF-B-audio.txt
+REF-B,silence,113.889,114.805,0.916,"below -36 dBFS for at least 0.4 s",ffmpeg silencedetect
+REF-B,silence,115.071,116.265,1.194,"below -36 dBFS for at least 0.4 s",ffmpeg silencedetect

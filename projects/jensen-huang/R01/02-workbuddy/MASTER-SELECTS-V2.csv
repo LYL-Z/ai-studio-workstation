@@ -1,0 +1,49 @@
+﻿select_id,category,asset_id,source_id,media_type,source_version,tc_in,tc_out,duration_sec,visual_description,audio_description,rights_status,release_allowed,verification_basis,notes
+MS-001,1 人物起源,A0220,S013,PDF,Written testimony PDF,,,,本人书面自述：九岁赴美、肯塔基中学、俄勒冈高中、周末 busboy/dishwasher,N/A,VERIFIED_PUBLIC_DOMAIN,YES,实际下载与文本提取,传记基线；不得改写为第一人称童年记忆
+MS-002,1 人物起源,,S025,VIDEO,CHM oral history YouTube,00:00:00,01:12:25,4345,未逐帧观看；发布者描述覆盖台湾→泰国→Oneida→俄勒冈→硅谷,含音频但未下载,RIGHTS_PENDING,NO,Publisher metadata only; not downloaded/not viewed,整段范围来自页面元数据，不是精确剪辑点
+MS-003,1 人物起源,A0030,S027,IMAGE,Commons CC BY-SA 4.0 crop,,,,抽帧查看：灰发、眼镜、黑色皮夹克、领夹麦；室内近景,N/A,VERIFIED_LICENSED,YES_WITH_ATTRIBUTION,Local file + ffprobe + sampled frame review,2026-04-30 Stanford CS 153 炉边谈话
+MS-004,1 人物起源,A0035,S027,IMAGE,Commons CC BY 4.0 crop,,,,已查看：深色西装、蓝领带，坐在讨论会现场，背景为室内墙面,N/A,VERIFIED_LICENSED,YES_WITH_ATTRIBUTION,Local file + ffprobe + sampled frame review,2026 Stanford U.S. Leadership in AI 讨论会
+MS-005,1 人物起源,,S043,PDF,HKUST honorary citation,,,,机构表彰文本：1963 台北出生、泰国、Oneida、Aloha、俄勒冈州立/斯坦福、LSI/AMD,N/A,REPORTED,NO,搜索结果可见引文，未下载,表彰体不是中立史料
+MS-006,2 创业与失败,,S024,VIDEO,Stanford GSB YouTube,00:00:00,00:56:27,3387,未逐帧观看；发布者描述含创业、融资、非共识押注、困难时期,含音频但未下载,RIGHTS_PENDING,NO,Publisher metadata only; not downloaded/not viewed,时间码为整段范围
+MS-007,2 创业与失败,,S023,WEB,NVIDIA corporate timeline,,,,官方节点：1993-04-05 创立；1999 GPU；2006 CUDA；2012 AlexNet,N/A,RIGHTS_PENDING,NO,页面实际打开,公司自述节点
+MS-008,2 创业与失败,A0153,S046,IMAGE,Commons PD GeForce 256 photo,,,,元数据为 GeForce 256 DDR 显卡实物；未逐张打开,N/A,VERIFIED_PUBLIC_DOMAIN,YES_AFTER_PERSONALITY_REVIEW,Commons API 元数据,不得冒充 1999 年原始发布会照片
+MS-009,2 创业与失败,,PRACTICAL-SHOOT-LIST,SHOT,Self-shot Denny’s-style table,,,,自制：餐盘、水杯、旧菜单；不得声称真实历史现场,现场同期声可自录,SELF_SHOT,PENDING_DIRECTOR,清单条目,见 PRACTICAL-SHOOT-LIST.md 第 1 项
+MS-010,3 工程与创造,A0007,S027,IMAGE,Commons CC BY 2.0,,,,已查看：舞台远景，黄仁勋手持绿色卡片；背后大屏文字 TESLA P4 & P40 INFERENCING ACCELERATORS，观众剪影,N/A,VERIFIED_LICENSED,YES_WITH_ATTRIBUTION,Local file + ffprobe + sampled frame review,2016 GTC Taiwan；非产品清单式堆砌
+MS-011,3 工程与创造,,S026,VIDEO,NVIDIA GTC 2026 keynote,00:06:02,00:10:23,861,未逐帧观看；发布者章节为 20 Years of CUDA → GeForce,含音频但未下载,RIGHTS_PENDING,NO,Publisher metadata only; not downloaded/not viewed,企业宣传视角
+MS-012,3 工程与创造,A0143,S047,IMAGE,Commons CC BY-SA 4.0 diagram,,,,AlexNet 结构示意图；未逐张打开,N/A,VERIFIED_LICENSED,YES_WITH_ATTRIBUTION_AND_SA,Commons API 元数据,必须标注为示意图
+MS-013,3 工程与创造,A0206,S034,AUDIO,Commons PD restaurant ambience,,,76.251,无画面,真实环境声文件，非历史事件同期声,VERIFIED_PUBLIC_DOMAIN,YES,ffprobe 实测,餐厅劳动声音底
+MS-014,3 工程与创造,,S034,AUDIO,Commons CC BY 3.0 server-room (failed),,,170.815,无画面,下载返回 HTML，ffprobe 失败,BLOCKED,NO,下载失败记录,见 ARCHIVE-GAPS.md
+MS-015,4 技术革命,A0135,S027,VIDEO,Commons CC BY 3.0 original webm,00:00:00,01:43.788,103.788,"抽帧 0:02/0:25/0:55/1:35：单人中近景，深色西装、蓝领带、眼镜；红色背板文字 Engineering Tech CEOs Roundtable with Prime Minister Shri Narendra Modi / New York | September 22, 2024；右侧米色窗帘；左下有他人头部局部",opus 48 kHz stereo；mean -19.4 dB / max -0.0 dB，确认非静音；未逐句听辨,VERIFIED_LICENSED,YES_WITH_ATTRIBUTION,Local file + ffprobe + sampled frame review,全片可作入出点范围；未连续观看逐秒剪辑点
+MS-016,4 技术革命,A0216,S029,VIDEO,"Commons original webm (PD, not downloaded)",,,12442.333,未下载、未逐帧观看；仅元数据时长,未核验,VERIFIED_PUBLIC_DOMAIN,YES_AFTER_PERSONALITY_REVIEW,Commons API 元数据,不得套用 C-SPAN 时间码
+MS-017,4 技术革命,,S023,WEB,NVIDIA timeline 2012 AlexNet,,,,官方叙述：GPU 支撑 AlexNet 突破,N/A,RIGHTS_PENDING,NO,页面实际打开,技术史节点
+MS-018,5 失去与归来,,S001,WEB,NVIDIA board statement 2026-11-08,,,,官方文本：独立调查、外部律师、无理由相信受损但继续调查,N/A,VERIFIED,PENDING_DIRECTOR,页面实际打开,当时表述不等于最终结论
+MS-019,5 失去与归来,,S002,PDF,SEC 8-K 2026-11-11,,,,Item 5.02：接受辞职；Kress 临时 CEO；Jones 主席,N/A,VERIFIED_PUBLIC_DOMAIN,YES,页面实际打开,监管文件语气
+MS-020,5 失去与归来,,S005,WEB,CNA full translation 2026-11-17,,,,全文翻译：53 年来美、严重错误、愿回归,N/A,RIGHTS_PENDING,NO,页面实际打开,不可冒充本人逐字原文上片
+MS-021,5 失去与归来,,S008,PDF,SEC EX-99.1 2026-11-23,,,,一致投票复职；收到政府高层意见；调查继续,N/A,VERIFIED_PUBLIC_DOMAIN,YES,页面实际打开,复职不是免责
+MS-022,6 国会审视,A0228,S056,VIDEO,"Commons 240p VP9 transcode (PD), original webm not downloaded",00:00:00,00:16:30,990,抽帧 0:10 与 16:00 均为片头卡；文字含听证标题与 Coverage begins momentarily,opus 48 kHz stereo；28:30 段 volumedetect mean -26.4 dB / max -4.7 dB,VERIFIED_PUBLIC_DOMAIN,YES_AFTER_PERSONALITY_REVIEW,Local file + ffprobe + sampled frame review,片头卡，非会议画面
+MS-023,6 国会审视,A0228,S056,VIDEO,"Commons 240p VP9 transcode (PD), original webm not downloaded",00:17:00,00:20:00,180,抽帧 17:00 与 20:00：主席台，名牌 MR. SCOTT CHAIRMAN，主席在发言/低头看文件,真实同期声轨存在,VERIFIED_PUBLIC_DOMAIN,YES_AFTER_PERSONALITY_REVIEW,Local file + ffprobe + sampled frame review,观察窗口，非精确剪辑点
+MS-024,6 国会审视,A0228,S056,VIDEO,"Commons 240p VP9 transcode (PD), original webm not downloaded",00:28:30,00:30:00,90,抽帧：证人席黄仁勋，名牌 MR. JENSEN HUANG，低头翻看文件，桌前水瓶,真实同期声轨存在,VERIFIED_PUBLIC_DOMAIN,YES_AFTER_PERSONALITY_REVIEW,Local file + ffprobe + sampled frame review,观察窗口，非精确剪辑点
+MS-025,6 国会审视,A0228,S056,VIDEO,"Commons 240p VP9 transcode (PD), original webm not downloaded",01:00:00,01:00:30,30,抽帧：委员席，名牌 MR. REED,真实同期声轨存在,VERIFIED_PUBLIC_DOMAIN,YES_AFTER_PERSONALITY_REVIEW,Local file + ffprobe + sampled frame review,观察窗口
+MS-026,6 国会审视,A0228,S056,VIDEO,"Commons 240p VP9 transcode (PD), original webm not downloaded",01:16:38,01:17:08,30,抽帧：委员席，名牌 MR. WARNER；与 C-SPAN 描述 Kennedy 章节不一致,真实同期声轨存在,VERIFIED_PUBLIC_DOMAIN,YES_AFTER_PERSONALITY_REVIEW,Local file + ffprobe + sampled frame review,版本差异必须保留
+MS-027,6 国会审视,A0228,S056,VIDEO,"Commons 240p VP9 transcode (PD), original webm not downloaded",01:58:30,01:59:00,30,抽帧：委员席，名牌 MR. BANKS；与 C-SPAN 描述 Britt 章节不一致,真实同期声轨存在,VERIFIED_PUBLIC_DOMAIN,YES_AFTER_PERSONALITY_REVIEW,Local file + ffprobe + sampled frame review,版本差异必须保留
+MS-028,6 国会审视,A0228,S056,VIDEO,"Commons 240p VP9 transcode (PD), original webm not downloaded",03:00:27,03:01:00,33,抽帧：证人席黄仁勋正在发言，身后有工作人员,真实同期声轨存在,VERIFIED_PUBLIC_DOMAIN,YES_AFTER_PERSONALITY_REVIEW,Local file + ffprobe + sampled frame review,观察窗口
+MS-029,6 国会审视,A0228,S056,VIDEO,"Commons 240p VP9 transcode (PD), original webm not downloaded",03:10:58,03:11:30,32,抽帧：委员席，名牌 MR. HAGERTY；并非本源版本会议结束,真实同期声轨存在,VERIFIED_PUBLIC_DOMAIN,YES_AFTER_PERSONALITY_REVIEW,Local file + ffprobe + sampled frame review,版本差异必须保留
+MS-030,6 国会审视,A0228,S056,VIDEO,"Commons 240p VP9 transcode (PD), original webm not downloaded",03:27:10,03:27:22,12,抽帧：委员会会场广角，人员起立/走动，摄影人群；接近文件末尾,真实同期声轨存在,VERIFIED_PUBLIC_DOMAIN,YES_AFTER_PERSONALITY_REVIEW,Local file + ffprobe + sampled frame review,媒体文件末尾，非精确结束声明
+MS-031,6 国会审视,A0212,S014,VIDEO,"C-SPAN YouTube upload (rights pending, not downloaded)",00:11:50,03:10:58,11458,未下载、未逐帧观看；仅依据 C-SPAN 页面章节描述,页面未说明音轨细节；未下载,RIGHTS_PENDING,NO,发布者页面元数据,总时长 14389 s 与会议结束位置 11458 s 是不同数值
+MS-032,6 国会审视,A0217,S030,IMAGE,Commons PD photo,,,,已查看：证人席黄仁勋，深色西装、蓝领带、眼镜，双手展开；名牌 MR. JENSEN HUANG；身后有其他人与文件,N/A,VERIFIED_PUBLIC_DOMAIN,YES_AFTER_PERSONALITY_REVIEW,Local file + ffprobe + sampled frame review,含他人肖像
+MS-033,6 国会审视,A0218,S031,PDF,Commons PD transcript,,,,12-01 闭门问询逐字稿，无室内影像,N/A,VERIFIED_PUBLIC_DOMAIN,YES,本地文件,不得伪造室内画面
+MS-034,6 国会审视,A0219,S032,PDF,Commons PD letter,,,,Wyden/Warren 致 NVIDIA 信函,N/A,VERIFIED_PUBLIC_DOMAIN,YES,本地文件,指控不等于结论
+MS-035,6 国会审视,A0222,S039,IMAGE,AP photo (not downloaded),,,,仅登记：抵达国会走廊；未打开、未下载,N/A,RIGHTS_PENDING,NO,搜索结果图注,许可草案已写
+MS-036,7 原创隐喻,,PRACTICAL-SHOOT-LIST,SHOT,Self-shot ordinary object,,,,餐盘/水池水流：劳动与冷却的视觉对位,现场同期声可自录,SELF_SHOT,PENDING_DIRECTOR,清单条目,不得冒充真实历史现场
+MS-037,7 原创隐喻,,PRACTICAL-SHOOT-LIST,SHOT,Self-shot ordinary object,,,,会议桌空椅：辞职阶段的象征性实拍,现场同期声可自录,SELF_SHOT,PENDING_DIRECTOR,清单条目,不得冒充真实历史现场
+MS-038,7 原创隐喻,,PRACTICAL-SHOOT-LIST,SHOT,Self-shot ordinary object,,,,合法晶圆/封装实物微距：技术的物质性,现场同期声可自录,SELF_SHOT,PENDING_DIRECTOR,清单条目,不得冒充真实历史现场
+MS-039,7 原创隐喻,,PRACTICAL-SHOOT-LIST,SHOT,Self-shot ordinary object,,,,经许可公共会议室麦克风：演讲与回答的同一物件,现场同期声可自录,SELF_SHOT,PENDING_DIRECTOR,清单条目,不得冒充真实历史现场
+MS-040,7 原创隐喻,,PRACTICAL-SHOOT-LIST,SHOT,Self-shot ordinary object,,,,学校/办公楼公共走廊：空间扩大、人物变小,现场同期声可自录,SELF_SHOT,PENDING_DIRECTOR,清单条目,不得冒充真实历史现场
+MS-041,7 原创隐喻,,PRACTICAL-SHOOT-LIST,SHOT,Self-shot ordinary object,,,,自制公开文件与屏幕反光：制度与个人选择,现场同期声可自录,SELF_SHOT,PENDING_DIRECTOR,清单条目,不得冒充真实历史现场
+MS-042,8 真实环境声音,A0206,S034,AUDIO,Commons local file,,,76.251,无画面,餐厅/厨房公共环境底，非事件同期声,VERIFIED_PUBLIC_DOMAIN,YES,Local file + ffprobe + sampled frame review,全部本地已下载并 ffprobe 实测
+MS-043,8 真实环境声音,A0205,S034,AUDIO,Commons local file,,,275.827,无画面,洗碗机尾段嗡鸣与水声,VERIFIED_PUBLIC_DOMAIN,YES,Local file + ffprobe + sampled frame review,全部本地已下载并 ffprobe 实测
+MS-044,8 真实环境声音,A0209,S034,AUDIO,Commons local file,,,25.898,无画面,拟音：单字打字机敲击,VERIFIED_LICENSED,YES_WITH_ATTRIBUTION,Local file + ffprobe + sampled frame review,全部本地已下载并 ffprobe 实测
+MS-045,8 真实环境声音,A0204,S034,AUDIO,Commons local file,,,1.056,无画面,拟音：打字机铃声,VERIFIED_PUBLIC_DOMAIN,YES,Local file + ffprobe + sampled frame review,全部本地已下载并 ffprobe 实测
+MS-046,8 真实环境声音,A0208,S034,AUDIO,Commons local file,,,159.713,无画面,公共走廊/隧道替代环境声,VERIFIED_LICENSED,YES_WITH_ATTRIBUTION,Local file + ffprobe + sampled frame review,全部本地已下载并 ffprobe 实测
+MS-047,8 真实环境声音,A0210,S034,AUDIO,Commons local file,,,197.754,无画面,CC0 音乐床候选，非参考片配乐,VERIFIED_PUBLIC_DOMAIN,YES,Local file + ffprobe + sampled frame review,全部本地已下载并 ffprobe 实测
+MS-048,8 真实环境声音,A0211,S034,AUDIO,Commons local file,,,184.648,无画面,CC BY 3.0 音乐床候选,VERIFIED_LICENSED,YES_WITH_ATTRIBUTION,Local file + ffprobe + sampled frame review,全部本地已下载并 ffprobe 实测

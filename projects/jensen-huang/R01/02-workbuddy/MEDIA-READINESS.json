@@ -1,0 +1,195 @@
+{
+  "task": "JH-R01-02-RC2",
+  "generated_at": "2026-12-06T11:30Z",
+  "source_of_truth": [
+    "asset_index.csv",
+    "source_index.csv",
+    "rights_matrix.csv",
+    "download_manifest.csv",
+    "SOUND-ASSET-INDEX.csv",
+    "local files under originals/"
+  ],
+  "inventory": {
+    "candidate_total": 229,
+    "deduplicated_total": 228,
+    "downloaded_videos": 2,
+    "downloaded_images": 6,
+    "downloaded_audio": 7,
+    "decoded_local_video_duration_sec": 12546.121,
+    "decoded_all_local_video_including_references_sec": 12845.606,
+    "confirmed_usable_index_entries": 214,
+    "confirmed_usable_local_files": 18,
+    "research_only_entries": 2,
+    "need_further_permission_or_verification": 13,
+    "unusable_release_allowed_no": 15,
+    "source_rows": 57,
+    "download_manifest_rows": 20,
+    "sound_index_rows": 19
+  },
+  "timecode_reconciliation": {
+    "c_span_youtube": {
+      "id": "KHXsEA4Pg18",
+      "media_total_sec": 14389,
+      "media_total_hms": "03:59:49",
+      "hearing_end_position_sec": 11458,
+      "hearing_end_hms": "03:10:58",
+      "gap_sec": 2931,
+      "gap_hms": "00:48:51",
+      "publisher_chapters": {
+        "oath_opening": "00:11:50",
+        "warren_1": "00:28:30",
+        "kennedy": "01:16:38",
+        "britt": "01:58:30",
+        "warren_2": "03:00:27",
+        "hearing_ends": "03:10:58"
+      },
+      "status": "发布者页面元数据已核验；视频未下载、未逐帧观看"
+    },
+    "commons_webm_240p": {
+      "local_file": "originals/2026-12-03_senate-hearing_240p-vp9.webm",
+      "media_total_sec": 12442.333,
+      "media_total_hms": "03:27:22.333",
+      "live_coverage_starts_approximately": "00:16:30-00:17:00（16:00 抽帧仍为片头卡，17:00 抽帧已为 Chairman Scott 现场画面）",
+      "observed_frames": [
+        {
+          "tc": "00:00:10",
+          "observation": "片头卡：UNITED STATES SENATE COMMITTEE HEARING CHANNELS；听证人名与标题；Coverage begins at 10:00 am"
+        },
+        {
+          "tc": "00:16:00",
+          "observation": "片头卡，文字为 Coverage begins momentarily"
+        },
+        {
+          "tc": "00:17:00",
+          "observation": "现场画面：主席台，名牌 MR. SCOTT CHAIRMAN"
+        },
+        {
+          "tc": "00:28:30",
+          "observation": "证人席：黄仁勋低头看文件，名牌 MR. JENSEN HUANG"
+        },
+        {
+          "tc": "00:30:00",
+          "observation": "证人席近景：黄仁勋、名牌 MR. JENSEN HUANG、桌前水瓶与文件"
+        },
+        {
+          "tc": "01:00:00",
+          "observation": "委员席：名牌 MR. REED"
+        },
+        {
+          "tc": "01:16:38",
+          "observation": "委员席：名牌 MR. WARNER；与 C-SPAN 所述 Kennedy 章节不一致"
+        },
+        {
+          "tc": "01:58:30",
+          "observation": "委员席：名牌 MR. BANKS；与 C-SPAN 所述 Britt 章节不一致"
+        },
+        {
+          "tc": "03:00:27",
+          "observation": "证人席：黄仁勋正在发言"
+        },
+        {
+          "tc": "03:10:58",
+          "observation": "委员席：名牌 MR. HAGERTY；并非本源版本会议结束位置"
+        },
+        {
+          "tc": "03:27:10",
+          "observation": "广角：委员会会场，人员起立/走动，摄影人群；接近媒体文件末尾"
+        }
+      ],
+      "audio": "opus 48 kHz stereo；28:30 起 30 秒 volumedetect mean -26.4 dB / max -4.7 dB，确认非静音",
+      "warning": "此版本与 C-SPAN 版时长和章节均不同；不得互相套用时间码。抽帧不等于连续观看，未给出精确剪辑入出点。"
+    },
+    "task_brief_earlier_chapters": {
+      "values": {
+        "oath_opening": "01:11:30",
+        "warren": "01:28:18",
+        "kennedy": "02:16:19",
+        "britt": "02:58:11"
+      },
+      "offset_vs_c_span_first_four_approx": "约 +00:59:40",
+      "handling": "记录为不同版本/口径；不推断原因，不写入有效剪辑时间码"
+    }
+  },
+  "media": {
+    "local_videos": [
+      {
+        "file": "2024-09-23_pm-modi-jensen-huang_ccby3.webm",
+        "bytes": 17422137,
+        "duration_sec": 103.788,
+        "sha256": "508a31cb26d3b1149ea26241a9cd8a622c7fc93719280d2b3fe911c8ed5c39e0"
+      },
+      {
+        "file": "2026-12-03_senate-hearing_240p-vp9.webm",
+        "bytes": 444819214,
+        "duration_sec": 12442.333,
+        "sha256": "da7775dff644cc9084aa2a8c1079fe808121c9e3d683f3e71d4b58c66bbbb29f"
+      }
+    ],
+    "reference_videos_research_only": [
+      {
+        "file": "REF-A",
+        "bytes": 517807236,
+        "duration_sec": 183.22,
+        "sha256": "0a81d1c8c027d97455430872e2f1a7b3c0bcb356bee0e752873951f3ad83e97d"
+      },
+      {
+        "file": "REF-B",
+        "bytes": 340112875,
+        "duration_sec": 116.265,
+        "sha256": "2071bd327cea2d1f11a02c37611f6e7b4918f6dd5971ffbff814ed6e3de45599"
+      }
+    ],
+    "primary_video_versions": {
+      "V1": "Commons 240p VP9 转码（PD，已下载，12442.333 s）",
+      "V2": "C-SPAN YouTube（需许可，未下载，14389 s）",
+      "V3": "Commons 原始 webm（PD，未下载，12442.333 s）",
+      "V4": "Commons CC BY 3.0 PM Modi 圆桌访谈短片（已下载，103.788 s）"
+    }
+  },
+  "readiness": {
+    "editorial_review_ready_local": [
+      "A0007",
+      "A0030",
+      "A0035",
+      "A0040",
+      "A0135",
+      "A0139",
+      "A0204",
+      "A0205",
+      "A0206",
+      "A0208",
+      "A0209",
+      "A0210",
+      "A0211",
+      "A0217",
+      "A0218",
+      "A0219",
+      "A0220",
+      "A0228"
+    ],
+    "blocked_from_film": [
+      "A0154",
+      "A0192",
+      "A0207",
+      "A0212",
+      "A0213",
+      "A0214",
+      "A0215",
+      "A0221",
+      "A0222",
+      "A0223",
+      "A0224",
+      "A0225",
+      "A0226",
+      "A0227",
+      "A0229"
+    ],
+    "license_requests_drafted_not_sent": "rights_evidence/LICENSE-REQUEST-DRAFTS.md",
+    "no_synthetic_history": "本轮未生成、未使用合成历史画面或声音"
+  },
+  "notes": [
+    "网址不计入视频文件；仅 originals/ 内可解码文件计入下载数。",
+    "已确认可用于本项目为权利层面判定；含可识别人物仍需肖像权审查。",
+    "未连续观看长视频，故不填写虚构的精确入点出点。"
+  ]
+}

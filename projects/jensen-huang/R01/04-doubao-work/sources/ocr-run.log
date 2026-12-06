@@ -1,0 +1,11 @@
+progress 25/253 elapsed=96s
+progress 50/253 elapsed=175s
+progress 75/253 elapsed=238s
+progress 100/253 elapsed=273s
+progress 125/253 elapsed=342s
+progress 150/253 elapsed=443s
+progress 175/253 elapsed=496s
+progress 200/253 elapsed=564s
+progress 225/253 elapsed=696s
+progress 250/253 elapsed=770s
+{"pages": 253, "native_pages": 140, "ocr_pages": 113, "ocr_empty_pages": [], "elapsed_sec": 774.2, "counts": {"i do not recall": 0, "i don't recall": 74, "not that i recall": 65, "i don't know": 106, "i do not know": 0, "i cannot recall": 0, "i can't recall": 0, "i'm not sure": 8, "i don't remember": 6, "i do not remember": 0}, "recall_family_total": 139, "know_family_total": 106}

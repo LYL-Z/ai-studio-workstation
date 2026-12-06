@@ -1,0 +1,21 @@
+[
+  {
+    "id": "alexnet-2012",
+    "url": "https://proceedings.neurips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c-Paper.pdf",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 1418820,
+    "sha256": "90137160C57217953D5F61857E64CA58E85F06E1B13B4F475C918B1B582B9771",
+    "pages": 9,
+    "status": "VERIFIED",
+    "selected_pages": 4,
+    "local_pdf": "sources\\rc2\\alexnet-2012.pdf",
+    "selected_text": "sources\\rc2\\alexnet-2012-selected.txt"
+  },
+  {
+    "id": "jensen-statement-2026-11-08",
+    "url": "https://www.bloomberg.com/doc/2026-11-08-jensen-huang-statement/DyVUPBjvT_a0F4eUmQFE9g.pdf",
+    "status": "BLOCKED",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+]

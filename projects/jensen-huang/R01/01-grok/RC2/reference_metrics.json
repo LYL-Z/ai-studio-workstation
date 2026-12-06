@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-06T10:44:18Z",
+  "visual": {
+    "generated_at": "2026-12-06T10:39:11Z",
+    "candidate_shots": 172,
+    "visually_reviewed_shots": 116,
+    "visual_coverage_ratio": 0.6744,
+    "unreviewed_shots": 56,
+    "unreviewed_ranges": [
+      "REF-A S065-S100",
+      "REF-B S045-S064"
+    ],
+    "frames_extracted": 460,
+    "contact_sheets_built": 43,
+    "contact_sheets_read": [
+      "REF-A-sheet-01",
+      "REF-A-sheet-02",
+      "REF-A-sheet-03",
+      "REF-A-sheet-04",
+      "REF-A-sheet-05",
+      "REF-A-sheet-06",
+      "REF-A-sheet-07",
+      "REF-A-sheet-08",
+      "REF-A-sheet-09",
+      "REF-A-sheet-10",
+      "REF-A-sheet-11",
+      "REF-A-sheet-12",
+      "REF-A-sheet-13",
+      "REF-A-sheet-14",
+      "REF-A-sheet-15",
+      "REF-A-sheet-16",
+      "REF-A-sheet-26",
+      "REF-B-sheet-01",
+      "REF-B-sheet-02",
+      "REF-B-sheet-03",
+      "REF-B-sheet-04",
+      "REF-B-sheet-05",
+      "REF-B-sheet-06",
+      "REF-B-sheet-07",
+      "REF-B-sheet-08",
+      "REF-B-sheet-09",
+      "REF-B-sheet-10",
+      "REF-B-sheet-11",
+      "REF-B-sheet-17"
+    ],
+    "method": "Contact-sheet stills were read. This is not a continuous playback.",
+    "status": "PARTIAL",
+    "not_fully_complete": true
+  },
+  "audio_measured": {
+    "REF-A": {
+      "integrated_lufs": -16.8,
+      "lra_lu": 9.8,
+      "silence_gate_db": -36,
+      "source": "../tool_evidence/REF-A-audio.txt"
+    },
+    "REF-B": {
+      "integrated_lufs": -16.0,
+      "lra_lu": 18.5,
+      "silence_gate_db": -36,
+      "source": "../tool_evidence/REF-B-audio.txt"
+    }
+  },
+  "hearing": "not_heard",
+  "speech_recognition": "not_run",
+  "ffprobe_rc2": {
+    "REF-A": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 3134,
+          "height": 1440,
+          "avg_frame_rate": "50/1",
+          "nb_frames": "9161"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "8589"
+        }
+      ],
+      "format": {
+        "duration": "183.220000",
+        "size": "517807236",
+        "bit_rate": "22609201"
+      }
+    },
+    "REF-B": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 3092,
+          "height": 1440,
+          "avg_frame_rate": "50/1",
+          "nb_frames": "5813"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "5451"
+        }
+      ],
+      "format": {
+        "duration": "116.265000",
+        "size": "340112875",
+        "bit_rate": "23402597"
+      }
+    }
+  },
+  "sha256_expected": {
+    "REF-A": "0a81d1c8c027d97455430872e2f1a7b3c0bcb356bee0e752873951f3ad83e97d",
+    "REF-B": "2071bd327cea2d1f11a02c37611f6e7b4918f6dd5971ffbff814ed6e3de45599"
+  },
+  "note": "SHA256 was matched in the prior round and was not recomputed here. 50 fps is the screen recording."
+}

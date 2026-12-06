@@ -1,0 +1,7 @@
+class,may_quote_in_research,may_use_in_trailer,why
+SAVED_PRESS_PAGE,yes,no,Company announcement saved for the file. Picture use still needs a decision.
+SEC_FILING,not_yet,no,Page returned 403 here. Do not bypass.
+CSPAN_OR_YOUTUBE,no,no,Not watched. Film use needs a license even for a public hearing.
+CLOSED_DOOR,transcript_only_later,no,No interior picture exists to collect. Do not stage one.
+REFERENCE_SCREEN_RECORDING,internal,no,Research only. Do not publish frames or contact sheets.
+WORKBUDDY_LOCAL,after_reread,no,Their handoff already says nothing is cleared for picture.

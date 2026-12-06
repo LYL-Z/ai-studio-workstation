@@ -1,0 +1,16 @@
+source_id,title,publisher,event_date,url,status,discovered_by,note
+G-001,NVIDIA IR 8 Nov 2026,NVIDIA,2026-11-08,https://investor.nvidia.com/news/press-release-details/2026/Statement-from-NVIDIA-Board-of-Directors/default.aspx,SAVED,grok_rc2,Opened and saved this round.
+G-002,NVIDIA IR 12 Nov 2026,NVIDIA,2026-11-12,https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx,SAVED,grok_rc2,Opened and saved this round.
+G-003,NVIDIA IR 23 Nov 2026,NVIDIA,2026-11-23,https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx,SAVED,grok_rc2,Opened and saved this round.
+G-004,SEC 8-K 11 Nov 2026,U.S. SEC,2026-11-11,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm,BLOCKED_403,grok_rc2,Search snippet only. Earlier download returned 403. Not bypassed.
+G-005,SEC 8-K 22 Nov 2026,U.S. SEC,2026-11-22,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm,BLOCKED_403,grok_rc2,Search snippet only. Not bypassed.
+G-006,Senate hearing page,U.S. Senate Banking,2026-12-03,https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls,NOT_OPENED,task_seed,Not reopened this round.
+G-007,Hearing video,C-SPAN / YouTube,2026-12-03,https://www.youtube.com/watch?v=KHXsEA4Pg18,NOT_DOWNLOADED,task_seed,Not watched. No timecodes adopted.
+G-008,C-SPAN program page,C-SPAN,2026-12-03,https://www.c-span.org/program/senate-committee/reinstated-nvidia-ceo-jensen-huang-publicly-testifies-over-spy-scandal/688593,SEARCH_HIT_ONLY,grok_rc2,URL seen in search. Page not opened. Video not downloaded.
+G-009,House transcript release,U.S. House,2026-12-04,https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview,NOT_OPENED,task_seed,WorkBuddy holds a local PDF. Not read here.
+G-010,CHM oral history,Computer History Museum,2024-08-09,https://www.youtube.com/watch?v=0c8i4T9BSqY,NOT_DOWNLOADED,task_seed,Collection 102809035. Rights remain with the museum.
+G-011,OSU 2009 commencement,Oregon State,2009,https://www.youtube.com/watch?v=lMW5v7wK7zo,NOT_DOWNLOADED,task_seed,Not opened.
+G-012,Stanford interview,Stanford,2024-03-05,https://www.youtube.com/watch?v=lXLBTBBil2U,NOT_DOWNLOADED,task_seed,Not opened.
+G-013,Caltech 2024 commencement note,Caltech,2024,https://commencement.caltech.edu/news/2024-commencement-speaker-jensen-huang,NOT_OPENED,task_seed,Not opened.
+G-014,NVIDIA corporate multimedia,NVIDIA,,https://nvidianews.nvidia.com/multimedia/corporate,NOT_OPENED,task_seed,Not a substitute for the 2026 hearing.
+G-015,Jensen talks index,jensentalks.com,,https://www.jensentalks.com/,NOT_USED,task_seed,Index only. Not an authority and not a licensor.

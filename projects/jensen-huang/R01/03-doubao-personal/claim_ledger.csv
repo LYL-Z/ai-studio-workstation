@@ -1,0 +1,35 @@
+﻿claim_id,topic,claim,status,supporting_source_ids,primary_locator,contrary_source_ids,note,created_utc,modified_utc,owner
+C001,出生,出生于1963-02-17台北。,VERIFIED,S01,PDF p.2,,直接访谈,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C002,泰国童年,约五岁移居泰国、约四年后离泰。,REPORTED,S01,PDF p.2,,本人回忆，缺独立学校记录,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C003,1973赴美,1973年因泰国动荡与兄长先赴美。,VERIFIED,S01;S12,CHM p.2；NPR,,两来源一致,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C004,Oneida县名,Oneida位于Clay County。,DISPUTED,S11;S12,NPR学校段；校方页面,S01,CHM p.2写Clark County；不静默抹掉,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C005,Denny's,首份定期领薪工作为Denny's洗碗工，后做busboy与服务员。,VERIFIED,S01;S17;S13,CHM p.4；NVIDIA 2023；CBS,,不写未经核验的具体年龄,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C006,OSU,1984年获OSU BSEE。,VERIFIED,S04;S09,官方bio；OSU 2013,,,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C007,Lori,在OSU实验室与Lori相识。,VERIFIED,S01;S09,CHM p.3；OSU 2013,,不是戏剧化搭讪情节的证据,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C008,Stanford,1992年获Stanford MSEE。,VERIFIED,S04;S07,Stanford文字稿；官方bio,,,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C009,AMD起始年,AMD任职起始年存在1983与1984两种官方记录。,DISPUTED,S04;S14,S04写1984–1985；S14写1983–1985,S01,CHM称毕业后首份工作且约一年后去LSI；正文不强行定年,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C010,LSI,1985–1993任职LSI Logic，曾任Coreware总监。,VERIFIED,S04;S14,官方bio；2019 10-K,,,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C011,共同创始,NVIDIA由Huang、Malachowsky、Priem共同创立。,VERIFIED,S06;S07;S12,timeline；Stanford；NPR,,CBS曾漏掉Priem并已公开更正,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C012,创立日期,1993-04-05为公司创立纪念日，法律注册为1993年4月。,VERIFIED,S06;S07;S14,timeline；Stanford；10-K,,Denny's讨论与法律注册分开,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C013,创业问题,团队要解决的是高计算强度图形/加速问题及软硬件跨代兼容。,VERIFIED,S01;S15,CHM pp.6–8；IEEE NV1,,Chris/Curtis/David Rosenthal均有贡献,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C014,NV1,NV1采用二次曲面、前向纹理等路线，整合图形/音频/游戏接口。,VERIFIED,S01;S15,CHM pp.9–10；IEEE NV1,,,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C015,失败原因,NV1失败核心包括开发者采用困难及与DirectX三角形生态错位。,VERIFIED,S01;S15;S16,CHM pp.9–10；IEEE,,不简化成‘微软一改标准产品就坏’,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C016,Sega,黄仁勋主动向Sega承认路线错误，请求解约并请求资金。,VERIFIED,S01,CHM pp.10–11,,金额与合同原文未核验,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C017,自救,团队转向三角形/逆纹理/Z-buffer，并以仿真协同设计缩短开发。,VERIFIED,S01,CHM pp.10–11,,Ikos仿真器为本人回忆,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C018,RIVA,1997年RIVA 128成为转向后的关键产品。,VERIFIED,S06;S16,timeline；IEEE,,,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C019,RIVA销量,前四个月超100万颗是公司年表口径。,REPORTED,S06,NVIDIA timeline 1997,,未取得独立出货审计,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C020,GPU术语,GeForce 256由NVIDIA定义为首款GPU。,VERIFIED,S06,timeline 1999,,避免抹去此前3D图形芯片历史,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C021,CUDA,CUDA于2006推出，是团队与生态成果。,VERIFIED,S06;S07;S14,timeline；Stanford；10-K,,,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C022,AlexNet,AlexNet作者为Krizhevsky、Sutskever、Hinton，使用高效GPU实现。,VERIFIED,S18,NeurIPS abstract,,贡献归属必须完整,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C023,DGX-1,2016首台DGX-1交付OpenAI。,VERIFIED,S07;S13,Stanford；CBS,,‘促成ChatGPT’只作回溯性因果观点,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C024,管理,其自述管理方式为同时工作于未来与当下、保持hands-on但退出日常运营会议。,VERIFIED,S01,CHM p.15,,这是自述管理理念，不等于独立管理绩效评估,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C025,董事调查,2026-11-08董事会启动独立调查。,VERIFIED,S22,董事会声明,,不是法院定罪,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C026,辞任,2026-11-11董事会接受辞任并立即生效。,VERIFIED,S19,8-K Item 5.02,,,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C027,复职,2026-11-22董事会恢复其职务；11-23新闻稿称一致投票。,VERIFIED,S20;S21,8-K；Exhibit 99.1,,政府输入为国家安全董事会判断，不扩张为司法豁免,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C028,调查状态,截至2026-12-04文件，独立调查与出口管制复核仍在进行。,VERIFIED,S23,NT 10-Q Part III,,无证据则不得写已结案,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C029,财报,公司称内控重大缺陷未导致历史财报错报。,VERIFIED,S23,NT 10-Q Part III,,同时称此前ICFR结论不再可依赖，需并列呈现,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C030,参议院听证,2026-12-02听证日期与内容。,BLOCKED,S24,官方URL 404,S29,截图不是证据；待听证组取得正式逐字稿,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C031,众议院听证,2026-12-03听证日期与内容。,BLOCKED,S25,官方URL 404,S29,截图不是证据；待听证组取得正式逐字稿,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C032,参考片哈希,本地/公开LFS参考片与任务书登记的尺寸和SHA256不一致。,DISPUTED,S27;S28,公开LFS pointer；本地SHA256,S00,以实测值建立新记录，不覆盖任务书原文,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C033,参考片公开性,两段LFS媒体通过公开media端点HEAD返回200及对应字节数。,VERIFIED,S27;S28,HEAD only，无正文下载,,立即限制公开访问；未删除任何文件,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C034,导演截图,九张截图中的事实性表述仅作检索线索。,UNVERIFIED,S29,用户附件,S01;S07;S19;S20;S21;S22;S23,创意结构可用；事实必须回到一手来源,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1

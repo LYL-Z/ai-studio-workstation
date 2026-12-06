@@ -1,0 +1,44 @@
+event_id,event_date,event_date_precision,announcement_date,description,source_ids,status,notes
+T001,2023,year,,"Megaspeed 设立；Alice Huang（Huang Le）参与创立；为 NVIDIA 云伙伴（NCP）网络成员",S40;S43,REPORTED,Bloomberg 经 CNBC 转述
+T002,2024-09,month,2026-11,BIS 官员访 Megaspeed 马来西亚数据中心，见 NVIDIA 设备未开箱（诉状引述报道）,S43;S46,REPORTED,诉状为原告主张
+T003,2024-late,season,2026-12-03,美国政府（Commerce/DOJ）启动对 Megaspeed 调查（拜登政府时期）；Huang 自述2024年某时知悉,S56;S43,VERIFIED,Huang 听证自述+ABC 引官方口径
+T004,2024-late,season,2026-12-03,Huang 与 Alice Huang 关系开始（Huang 自述经媒体转述）,S52,REPORTED,起止为自述
+T005,2025,year,2026-11,新加坡当局问话 Alice Huang 后释放；MHA 后就其陈述不实发严重警告并禁止再入境（未以间谍罪调查）,S43;S71,REPORTED,MHA 原始新闻稿待核
+T006,2025-05,month,2026-12-03,Huang 对记者称 'there's no evidence of any chip diversion'（Warren 听证引用）,S15,REPORTED,原始访谈待核
+T007,2025-10,month,2026-12-02,Teter 指示 NVIDIA 内部禁售 Megaspeed；子公司 Speedmatrix 同被禁,S23,VERIFIED,委员会证词摘要
+T008,2025-11,month,2026-12-03,Huang Bloomberg 访谈 'chased down every single concern' / 'no diversion'（议员引用）,S15;S55,REPORTED,原始访谈待核
+T009,2025-12-08,day,2025-12-08,Trump 宣布允许 H200 及类似芯片售华换25%政府分成,S25;S26,VERIFIED,BIS 新闻稿追溯确认
+T010,2026-01-13,day,2026-01-13,BIS 规则：H200/MI325X 等逐案审查+安全条件,S25,VERIFIED,
+T011,2026-01-14,day,2026-01-14,Proclamation 11002：232条款25%从价税落地（自台赴美进口环节征收）,S26;S68,VERIFIED,CRS 分析
+T012,2026-early,season,2026-12-02,Kessler 交 H200 国安条件草案→Teter 转 Alibaba/ByteDance 等征求意见→跨部门电话会传达中企立场；中企要求 Maginfra/New Matrix 作渠道,S23,VERIFIED,委员会证词摘要
+T013,2026-early,season,2026-12-03,Huang 与 Alice 关系或于此结束（自述'可能到2026年初'）,S52,REPORTED,
+T014,2026-05,month,2026-12-02,Trump 访华代表团行程；Huang 随行；Alice 在北京向 NVIDIA 员工求政府事务岗未获,S23;S24;S42,VERIFIED,委员会摘要+Meeks 声明
+T015,2026-10-14,day,2026-12-03,Huang Bloomberg TV 伦敦访谈（Fortune 图片日期）；'studied all the deployments' 表述出自约此时（Warren 称'两个月前'）,S15;S34,REPORTED,原始访谈待核
+T016,2026-10-29,day,2026-10-29,NYT 首报 Huang 为中方情报行动目标（二级转述）,S64;S71,REPORTED,NYT 原文待核
+T017,2026-11-03,day,2026-11-04,美国中期选举；民主党大胜、2027年1月掌控国会,S41;S54,VERIFIED,
+T018,2026-11-05,day,2026-11-05,众院中国委员会致函 Huang 要求联合闭门简报（原拟11-18）；声明称 Alice 为'publicly reported Chinese intelligence asset',S40;S41,VERIFIED,
+T019,2026-11-06,day,2026-11-06,NYT 报道美情报备忘录：Alice 被 MSS 招募收集 Huang 信息,S41;S40,REPORTED,NYT 原文待核
+T020,2026-11-07,day,2026-11-07,FT 报道美方备忘录认定 Huang 与 Alice 为恋爱关系,S42,REPORTED,FT 原文待核
+T021,2026-11-08,day,2026-11-08,NVIDIA 董事会宣布独立调查（独立董事委员会+外部律师）；称当时无理由相信国安/机密受损；Huang 支持配合,S01,VERIFIED,
+T022,2026-11-08,day,2026-11-12,Huang 承认对妻子不忠（道歉信；仅二级转述，原始件待核）,S64,REPORTED,与11-17声明为两份文件
+T023,2026-11-09,day,2026-11-09,股价周一收跌约4.3%（约$190B）；股东集体诉讼提起；Trump 称 FBI 在查但'他不会有事'（二级转述）,S64;S43,REPORTED,跌幅口径待核
+T024,2026-11-10,day,2026-11-10,NVIDIA 宣布聘 Wachtell Lipton 主导独立调查（律所公告转述）,S44,REPORTED,
+T025,2026-11-11,day,2026-11-12,董事会接受 Huang 辞去 President/CEO/董事（立即生效）；Kress 任临时 CEO 兼 CFO；Jones 任首任董事会主席；NYT 报道第二起婚外情（Powell，下属）,S02;S35;S71,VERIFIED,事件日11-11；公布日11-12；点名来自媒体
+T026,2026-11-12,day,2026-11-12,CEO 交接新闻稿发布；8-K 签署提交,S03;S02,VERIFIED,
+T027,2026-11-17,day,2026-11-17,Q3 FY27 财报：营收$115.844B(+103% YoY)；电话会 Jones 称无意复职、聘 Heidrick & Struggles；Kress 确认停售对华 H200（待完整记录核）；Huang 个人声明发布；HPSCI 宣布 Huang/Teter 同意12-01/02出席；WSJ 经 TechCrunch 报道 SEC 民事调查,S07;S06;S20;S34;S47,VERIFIED,H200 停售与 SEC 调查为 REPORTED 子项
+T028,2026-11-18,day,2026-11-18,NYT 报道 Alibaba 协助军方关联实验室（Warren 听证引用）；中国外交部回应 H200 停售,S16;S47,REPORTED,原文待核
+T029,2026-11-16/20,week,2026-11-24,当周股价-23%（2008年10月以来最差周；Syz 口径）,S36,REPORTED,机构口径
+T030,2026-11-22,day,2026-11-23,董事会一致投票复职 Huang（立即生效）；收到美政府高层意见并据此确信无国安风险；调查继续,S04;S05,VERIFIED,事件日11-22；公布日11-23
+T031,2026-11-23,day,2026-11-23,复职公告；Trump Truth Social 帖文+CNBC 'convinced them'；Vance 游说细节曝光；三主席声明质疑'brief internal investigation'；股价+31.48%收$165.05,S05;S30;S31;S32;S19;S36,VERIFIED,
+T032,2026-11-30,day,2026-11-30,NVIDIA 扩展合规公告（Fleet Intelligence 强制化/CCO/CSO/GINS/远程访问规则）；HFAC 发布12-01闭门问询媒体通知,S22;S08,VERIFIED,
+T033,2026-12-01,day,2026-12-04,众院 HFAC+中国委员会闭门宣誓问询（8:59am–约晚间；Rayburn 2172；约11–12小时；Mast/Moolenaar/Meeks/Khanna）,S10;S08;S29;S52,VERIFIED,时长报道区间11–12h
+T034,2026-12-02,day,2026-12-02,Teter 闭门问询约9.5小时；主席称其'forthright'且与 Huang 矛盾；Meeks 声明（H200 分成谈判/25%关税变通/无出货后核验）；Scott 威胁传票 Lutnick→白宫称将出席；Huang 与 Himes 私下会面约45分钟,S23;S24;S37;S38;S27;S78,VERIFIED,Teter 完整记录未公开
+T035,2026-12-03,day,2026-12-03,参院银行委员会公开听证（10:00AM；约3小时+；书面证词3页）；Warren/Warner/Kennedy/Britt/Rounds/Cramer/Kim/Ricketts 等质询；Scott 保全令（12-10确认）；Trump 听证中途发帖；NVIDIA 董事会决定 ICFR 结论不可再依赖,S12;S13;S14;S15;S16;S17;S48;S55;S18,VERIFIED,
+T036,2026-12-04,day,2026-12-04,众院公布253页删节问询记录+13条摘录+138/122计数；NT 10-Q 提交（调查范围/重大缺陷/延期）；HPSCI 宣布12-10保密听证,S09;S10;S18;S21,VERIFIED,
+T037,2026-12-05,day,2026-12-05,CBS 公布问询要点（12小时/memory disorder 插曲）；RIA 报道12-10听证自12-09改期14:00,S29;S61,VERIFIED,
+T038,2026-12-06,day,,当前可检索日：董事会独立调查、政府调查/问询、SEC 民事调查（据报道）、股东诉讼均未结；无最终结论,S05;S18;S34;S43,VERIFIED,状态陈述
+T039,2026-12-10,day,,SCHEDULED：众院情报委员会闭门保密听证（Huang；14:00；自12-09改期）,S21;S61,VERIFIED,截至12-06未发生
+T040,2026-12-10,day,,SCHEDULED/REPORTED：参院银行委员会听证（Lutnick；AP 称 Huang 亦排定）；委员会日历未列,S27;S12,REPORTED,待复核
+T041,2026-12-10,day,,SCHEDULED：NVIDIA 向 Scott 确认记录保全的截止日,S48,VERIFIED,
+T042,2027-01-08,day,,SCHEDULED：证券诉讼 lead plaintiff 申请截止,S45,VERIFIED,
+T043,2027-01,month,,SCHEDULED：民主党接管国会（120th）；Meeks 拟任 HFAC 主席；新调查预期,S54;S38;S24,VERIFIED,政治背景

@@ -1,0 +1,175 @@
+{
+  "collected_at": "2026-12-06",
+  "queries": [
+    "filetype:audio ambient cc0",
+    "filetype:audio drone",
+    "filetype:audio piano minimal"
+  ],
+  "items": [
+    {
+      "title": "File:21922 anton drone-key-d.wav",
+      "license": "CC BY 3.0",
+      "duration": 147.970375,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/21922_anton_drone-key-d.wav",
+      "artist": "Anton",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "title": "File:Ambient Kitchen Sounds.wav",
+      "license": "CC0",
+      "duration": 315.12960416666664,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Ambient_Kitchen_Sounds.wav",
+      "artist": "Wilfredo Rodríguez (Wilfredor)",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "title": "File:Ambient music test, Yamaha CK61.flac",
+      "license": "CC0",
+      "duration": 197.75408333333334,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Ambient_music_test%2C_Yamaha_CK61.flac",
+      "artist": "Wilfredo Rodríguez (Wilfredor)",
+      "size_bytes": 10185435,
+      "local_path": "originals/music-ambient-yamaha-ck61-cc0.flac",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "title": "File:Banjo drone in Yankee Doodle.mid",
+      "license": "Public domain",
+      "duration": 4.8023437499999995,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Banjo_drone_in_Yankee_Doodle.mid",
+      "artist": "The original uploader was  Hyacinth  at  English Wikipedia .",
+      "license_url": "https://commons.wikimedia.org/wiki/Template:PD-self"
+    },
+    {
+      "title": "File:Busdriver - 12 - Drone Bump.ogg",
+      "license": "CC BY 3.0",
+      "duration": 112.06530612244897,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Busdriver_-_12_-_Drone_Bump.ogg",
+      "artist": "Busdriver",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "title": "File:Cafe ambiance.ogg",
+      "license": "CC0",
+      "duration": 1200.0009977324264,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Cafe_ambiance.ogg",
+      "artist": "Marble Toast",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "title": "File:Careful palindromes (disquiet0344).ogg",
+      "license": "CC0",
+      "duration": 560,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Careful_palindromes_%28disquiet0344%29.ogg",
+      "artist": "Mesostic",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "title": "File:Chris Zabriskie - 01 - Direct to Video.ogg",
+      "license": "CC BY 4.0",
+      "duration": 345.2865306122449,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Chris_Zabriskie_-_01_-_Direct_to_Video.ogg",
+      "artist": "Chris Zabriskie",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "File:Chris Zabriskie - 02 - What Does Anybody Know About Anything.ogg",
+      "license": "CC BY 4.0",
+      "duration": 256.574693877551,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Chris_Zabriskie_-_02_-_What_Does_Anybody_Know_About_Anything.ogg",
+      "artist": "Chris Zabriskie",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "File:Chris Zabriskie - 03 - I Dont See the Branches I See the Leaves.ogg",
+      "license": "CC BY 4.0",
+      "duration": 616.0718367346939,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Chris_Zabriskie_-_03_-_I_Dont_See_the_Branches_I_See_the_Leaves.ogg",
+      "artist": "Chris Zabriskie",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "File:Chris Zabriskie - 04 - I Want to Fall in Love on Snapchat.ogg",
+      "license": "CC BY 4.0",
+      "duration": 245.05469387755102,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Chris_Zabriskie_-_04_-_I_Want_to_Fall_in_Love_on_Snapchat.ogg",
+      "artist": "Chris Zabriskie",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "File:Chris Zabriskie - 04 - The Oceans Continue to Rise.ogg",
+      "license": "CC BY 4.0",
+      "duration": 200.16,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Chris_Zabriskie_-_04_-_The_Oceans_Continue_to_Rise.ogg",
+      "artist": "Chris Zabriskie",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "File:Chris Zabriskie - 05 - But Enough About Me Bill Paxton.ogg",
+      "license": "CC BY 4.0",
+      "duration": 434.05061224489793,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Chris_Zabriskie_-_05_-_But_Enough_About_Me_Bill_Paxton.ogg",
+      "artist": "Chris Zabriskie",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "File:Chris Zabriskie - 05 - To Hide Their Secrets.ogg",
+      "license": "CC BY 4.0",
+      "duration": 194.36,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Chris_Zabriskie_-_05_-_To_Hide_Their_Secrets.ogg",
+      "artist": "Chris Zabriskie",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "File:Chris Zabriskie - 06 - God Be With You Till We Meet Again.ogg",
+      "license": "CC BY 4.0",
+      "duration": 285.07428571428574,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Chris_Zabriskie_-_06_-_God_Be_With_You_Till_We_Meet_Again.ogg",
+      "artist": "Chris Zabriskie",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "File:Chris Zabriskie - 06 - Itasca Its Glowing Red Hot.ogg",
+      "license": "CC BY 4.0",
+      "duration": 116.69333333333333,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Chris_Zabriskie_-_06_-_Itasca_Its_Glowing_Red_Hot.ogg",
+      "artist": "Chris Zabriskie",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "File:Chris Zabriskie - 07 - Its Always Too Late to Start Over.ogg",
+      "license": "CC BY 4.0",
+      "duration": 300.06857142857143,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Chris_Zabriskie_-_07_-_Its_Always_Too_Late_to_Start_Over.ogg",
+      "artist": "Chris Zabriskie",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "File:Drone (Antti Luode).mp3",
+      "license": "CC BY 3.0",
+      "duration": 184.6857,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Drone_%28Antti_Luode%29.mp3",
+      "artist": "Antti Luode",
+      "size_bytes": 3694373,
+      "local_path": "originals/music-drone-antti-luode-ccby3.mp3",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "title": "File:Drone (Gravity Sound).wav",
+      "license": "CC BY 4.0",
+      "duration": 92,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Drone_%28Gravity_Sound%29.wav",
+      "artist": "Gravity Sound",
+      "size_bytes": 24344946,
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "File:Drone in D (ISRC USUAN1200044).mp3",
+      "license": "CC BY 3.0",
+      "duration": 1282.56,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Drone_in_D_%28ISRC_USUAN1200044%29.mp3",
+      "artist": "Kevin MacLeod",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  ]
+}

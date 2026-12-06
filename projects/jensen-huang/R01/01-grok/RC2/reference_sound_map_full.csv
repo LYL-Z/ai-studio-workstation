@@ -1,0 +1,10 @@
+ref_id,t_start,t_end,kind,detail,nearest_shot,confidence,source
+REF-A,0,183.220,MEASURED_LOUDNESS,"Integrated -16.8 LUFS, LRA 9.8 LU, gate -27.2 LUFS. Capture, not a print master.",,measured,tool_evidence/REF-A-audio.txt
+REF-B,0,116.265,MEASURED_LOUDNESS,"Integrated -16.0 LUFS, LRA 18.5 LU, gate -27.1 LUFS. Capture, not a print master.",,measured,tool_evidence/REF-B-audio.txt
+REF-A,17.304,17.887,MEASURED_SILENCE,"silencedetect noise=-36dB duration>=0.583s. Below the gate. Not identified as music, voice, or room tone.",REF-A-S010,measured,tool_evidence/REF-A-audio.txt
+REF-A,147.674,150.391,MEASURED_SILENCE,"silencedetect noise=-36dB duration>=2.717s. Below the gate. Not identified as music, voice, or room tone.",REF-A-S087,measured,tool_evidence/REF-A-audio.txt
+REF-A,157.697,158.624,MEASURED_SILENCE,"silencedetect noise=-36dB duration>=0.927s. Below the gate. Not identified as music, voice, or room tone.",REF-A-S091,measured,tool_evidence/REF-A-audio.txt
+REF-A,159.303,160.000,MEASURED_SILENCE,"silencedetect noise=-36dB duration>=0.697s. Below the gate. Not identified as music, voice, or room tone.",REF-A-S093,measured,tool_evidence/REF-A-audio.txt
+REF-B,113.889,114.805,MEASURED_SILENCE,"silencedetect noise=-36dB duration>=0.916s. Below the gate. Not identified as music, voice, or room tone.",REF-B-S068,measured,tool_evidence/REF-B-audio.txt
+REF-B,115.071,116.265,MEASURED_SILENCE,"silencedetect noise=-36dB duration>=1.194s. Below the gate. Not identified as music, voice, or room tone.",REF-B-S068,measured,tool_evidence/REF-B-audio.txt
+BOTH,,,NOT_HEARD,"No speech recognition, no stem separation, no claim about score, J-cut, or L-cut. Burned-in captions are picture, not a transcript of the mix.",,limit,RC2 session
