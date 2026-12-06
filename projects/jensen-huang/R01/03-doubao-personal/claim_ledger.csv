@@ -1,4 +1,4 @@
-﻿claim_id,topic,claim,status,supporting_source_ids,primary_locator,contrary_source_ids,note,created_utc,modified_utc,owner
+claim_id,topic,claim,status,supporting_source_ids,primary_locator,contrary_source_ids,note,created_utc,modified_utc,owner
 C001,出生,出生于1963-02-17台北。,VERIFIED,S01,PDF p.2,,直接访谈,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
 C002,泰国童年,约五岁移居泰国、约四年后离泰。,REPORTED,S01,PDF p.2,,本人回忆，缺独立学校记录,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
 C003,1973赴美,1973年因泰国动荡与兄长先赴美。,VERIFIED,S01;S12,CHM p.2；NPR,,两来源一致,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
@@ -33,3 +33,8 @@ C031,众议院听证,2026-12-03听证日期与内容。,BLOCKED,S25,官方URL 40
 C032,参考片哈希,本地/公开LFS参考片与任务书登记的尺寸和SHA256不一致。,DISPUTED,S27;S28,公开LFS pointer；本地SHA256,S00,以实测值建立新记录，不覆盖任务书原文,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
 C033,参考片公开性,两段LFS媒体通过公开media端点HEAD返回200及对应字节数。,VERIFIED,S27;S28,HEAD only，无正文下载,,立即限制公开访问；未删除任何文件,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
 C034,导演截图,九张截图中的事实性表述仅作检索线索。,UNVERIFIED,S29,用户附件,S01;S07;S19;S20;S21;S22;S23,创意结构可用；事实必须回到一手来源,2026-12-06T10:29:01Z,2026-12-06T10:29:01Z,doubao-work-p1
+C035,个人声明,2026-11-08 Jensen向NVIDIA员工发出书面邮件，包含道歉、承担责任、配合独立调查和家属隐私请求。,VERIFIED,RC3-S01,官方HTML及PDF p.1,,书面邮件不是现场原声，也不是辞职公告；不据此推定调查结论,2026-12-06T12:14:23Z,2026-12-06T12:14:23Z,doubao-work-rc3
+C036,宣誓访谈,2026-12-01 Jensen参加两个众议院委员会联合宣誓访谈；委员会于12-04发布253页删节逐字稿。,VERIFIED,RC3-S02,官方发布页；Scribd/PDF p.1,S24;S25,这是实际取得的联合访谈，不是仍404的Senate或Engine of Empire任务标题；certificate页空白,2026-12-06T12:14:23Z,2026-12-06T12:14:23Z,doubao-work-rc3
+C037,芯片走私问答,被问及是否相信NVIDIA芯片被走私到中国时，Jensen回答看到相关报道且‘I'm not denying it’。,VERIFIED,RC3-S02,删节逐字稿PDF p.17 lines 1–2（图像页）,,必须连同提问和‘看到报道’限定；不得改写为承认所有指控或独立证明走私事实,2026-12-06T12:14:23Z,2026-12-06T12:14:23Z,doubao-work-rc3
+C038,Sega投资者关系,"Sega Enterprises, Ltd.是1997-08-19 NVIDIA投资者权利协议签署方，并在协议中获得特定财务信息与检查权。",VERIFIED,RC3-S03,S-1 Exhibit 4.3 §§2.1–2.2及签字栏,,只证明协议所载投资关系与权利，不证明开发合同条款或付款金额,2026-12-06T12:14:23Z,2026-12-06T12:14:23Z,doubao-work-rc3
+C039,Sega合同与金额,NV2/Dreamcast开发合同、终止协议、付款金额及付款凭证仍未取得。,UNRESOLVED,S01;RC3-S03,CHM pp.10–11；9份S-1链文件定向扫描,,未在当前SEC链发现不等于文件从不存在；不得采用3dfx的Sega合同或媒体金额替代,2026-12-06T12:14:23Z,2026-12-06T12:14:23Z,doubao-work-rc3
