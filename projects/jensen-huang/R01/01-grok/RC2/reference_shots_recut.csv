@@ -1,0 +1,203 @@
+ref_id,recut_id,parent_shot_id,piece,piece_count,t_in,t_out,tc_in,tc_out,duration_s,in_frame,out_frame,action,label,basis
+REF-A,REF-A-R001,REF-A-S001,1,1,0.000,1.160,00:00:00.000,00:00:01.160,1.160,0,58,keep,"Black, then the Universal globe. Studio card, not story.",detector shot kept
+REF-A,REF-A-R002,REF-A-S002,1,4,1.160,2.700,00:00:01.160,00:00:02.700,1.540,58,135,split,studio logo still on screen,dense-frame review
+REF-A,REF-A-R003,REF-A-S002,2,4,2.700,3.500,00:00:02.700,00:00:03.500,0.800,135,175,split,title card,dense-frame review
+REF-A,REF-A-R004,REF-A-S002,3,4,3.500,4.200,00:00:03.500,00:00:04.200,0.700,175,210,split,particles,dense-frame review
+REF-A,REF-A-R005,REF-A-S002,4,4,4.200,4.800,00:00:04.200,00:00:04.800,0.600,210,240,split,a light streak and a small figure,dense-frame review
+REF-A,REF-A-R006,REF-A-S003,1,1,4.800,7.700,00:00:04.800,00:00:07.700,2.900,240,385,keep,Black into a night tower and practical lights. The structure is small in the dark.,detector shot kept
+REF-A,REF-A-R007,REF-A-S004,1,1,7.700,9.260,00:00:07.700,00:00:09.260,1.560,385,463,keep,Hands stay on an instrument across the samples. One action.,detector shot kept
+REF-A,REF-A-R008,REF-A-S005,1,1,9.260,10.200,00:00:09.260,00:00:10.200,0.940,463,510,keep,A young man in a warm close view turns toward the camera.,detector shot kept
+REF-A,REF-A-R009,REF-A-S006,1,1,10.200,12.500,00:00:10.200,00:00:12.500,2.300,510,625,keep,"A man at an optical instrument, then the instrument fills the frame.",detector shot kept
+REF-A,REF-A-R010,REF-A-S007,1,1,12.500,14.680,00:00:12.500,00:00:14.680,2.180,625,734,keep,Dark hardware. The samples barely change.,detector shot kept
+REF-A,REF-A-R011,REF-A-S008,1,1,14.680,15.460,00:00:14.680,00:00:15.460,0.780,734,773,keep,Only particles. No move can be claimed.,detector shot kept
+REF-A,REF-A-R012,REF-A-S009,1,1,15.460,16.980,00:00:15.460,00:00:16.980,1.520,773,849,keep,"Two black samples, then a yellow-white bloom. Light arrives. No person.",detector shot kept
+REF-A,REF-A-R013,REF-A-S010,1,1,16.980,17.620,00:00:16.980,00:00:17.620,0.640,849,881,keep,Three black samples. No readable picture.,detector shot kept
+REF-A,REF-A-R014,REF-A-S011,1,1,17.620,21.320,00:00:17.620,00:00:21.320,3.700,881,1066,keep,"Black, then a gold director credit. A card, not a scene.",detector shot kept
+REF-A,REF-A-R015,REF-A-S012,1,1,21.320,23.300,00:00:21.320,00:00:23.300,1.980,1066,1165,keep,Monochrome corridor packed with press cameras. A man in a hat lifts a hand to the brim.,detector shot kept
+REF-A,REF-A-R016,REF-A-S013,1,1,23.300,25.040,00:00:23.300,00:00:25.040,1.740,1165,1252,keep,The press scrum continues. A burned-in caption appears. The hat gesture is still one action.,detector shot kept
+REF-A,REF-A-R017,REF-A-S014,1,3,25.040,25.900,00:00:25.040,00:00:25.900,0.860,1252,1295,split,backlit hat and press,dense-frame review
+REF-A,REF-A-R018,REF-A-S014,2,3,25.900,26.500,00:00:25.900,00:00:26.500,0.600,1295,1325,split,black,dense-frame review
+REF-A,REF-A-R019,REF-A-S014,3,3,26.500,29.140,00:00:26.500,00:00:29.140,2.640,1325,1457,split,color room of badged men,dense-frame review
+REF-A,REF-A-R020,REF-A-S015,1,2,29.140,32.140,00:00:29.140,00:00:32.140,3.000,1457,1607,split,wide instrument room,dense-frame review
+REF-A,REF-A-R021,REF-A-S015,2,2,32.140,33.060,00:00:32.140,00:00:33.060,0.920,1607,1653,split,close face looking up,dense-frame review
+REF-A,REF-A-R022,REF-A-S016,1,1,33.060,33.660,00:00:33.060,00:00:33.660,0.600,1653,1683,keep,Repeated orange fire on the horizon. No person. No move can be claimed.,detector shot kept
+REF-A,REF-A-R023,REF-A-S017,1,1,33.660,37.920,00:00:33.660,00:00:37.920,4.260,1683,1896,keep,"Fire, then a uniformed man by a chalkboard. Two events inside one candidate.",detector shot kept
+REF-A,REF-A-R024,REF-A-S018,1,1,37.920,39.260,00:00:37.920,00:00:39.260,1.340,1896,1963,keep,Classroom wide. A standing man points. The room holds the authority.,detector shot kept
+REF-A,REF-A-R025,REF-A-S019,1,1,39.260,40.080,00:00:39.260,00:00:40.080,0.820,1963,2004,keep,A seated man answers. The angle changes while the exchange continues.,detector shot kept
+REF-A,REF-A-R026,REF-A-S020,1,1,40.080,43.740,00:00:40.080,00:00:43.740,3.660,2004,2187,keep,"Empty desert, then a dark frame. No face.",detector shot kept
+REF-A,REF-A-R027,REF-A-S021,1,1,43.740,46.080,00:00:43.740,00:00:46.080,2.340,2187,2304,keep,"Black, then a thin tower centered in empty desert. A caption sits on the landscape.",detector shot kept
+REF-A,REF-A-R028,REF-A-S022,1,1,46.080,47.380,00:00:46.080,00:00:47.380,1.300,2304,2369,keep,Two coated figures at a bright laboratory window. The caption continues from the desert.,detector shot kept
+REF-A,REF-A-R029,REF-A-S023,1,1,47.380,48.040,00:00:47.380,00:00:48.040,0.660,2369,2402,keep,A hallway. One man points. Three samples barely change.,detector shot kept
+REF-A,REF-A-R030,REF-A-S024,1,1,48.040,49.440,00:00:48.040,00:00:49.440,1.400,2402,2472,keep,"A badged man points, then the hand is at his mouth. The gesture finishes inside the shot.",detector shot kept
+REF-A,REF-A-R031,REF-A-S025,1,2,49.440,50.700,00:00:49.440,00:00:50.700,1.260,2472,2535,split,"interior, optical instrument",dense-frame review
+REF-A,REF-A-R032,REF-A-S025,2,2,50.700,52.380,00:00:50.700,00:00:52.380,1.680,2535,2619,split,camp street,dense-frame review
+REF-A,REF-A-R033,REF-A-S026,1,2,52.380,55.350,00:00:52.380,00:00:55.350,2.970,2619,2768,split,hands and cable,dense-frame review
+REF-A,REF-A-R034,REF-A-S026,2,2,55.350,56.100,00:00:55.350,00:00:56.100,0.750,2768,2805,split,dark field of specks,dense-frame review
+REF-A,REF-A-R035,REF-A-S027,1,4,56.100,56.850,00:00:56.100,00:00:56.850,0.750,2805,2842,split,light streaks and a black frame,dense-frame review
+REF-A,REF-A-R036,REF-A-S027,2,4,56.850,58.520,00:00:56.850,00:00:58.520,1.670,2842,2926,split,officer beside a car,dense-frame review
+REF-A,REF-A-R037,REF-A-S027,3,4,58.520,58.700,00:00:58.520,00:00:58.700,0.180,2926,2935,split,one red frame,dense-frame review
+REF-A,REF-A-R038,REF-A-S027,4,4,58.700,59.420,00:00:58.700,00:00:59.420,0.720,2935,2971,split,rushing tracks,dense-frame review
+REF-A,REF-A-R039,REF-A-S028,1,1,59.420,61.460,00:00:59.420,00:01:01.460,2.040,2971,3073,keep,Three men walk away across a wide green field. One carries a case. Bodies stay small.,detector shot kept
+REF-A,REF-A-R040,REF-A-S029,1,1,61.460,62.460,00:01:01.460,00:01:02.460,1.000,3073,3123,keep,"Workers on a wooden porch with a medical cross. Labor, then a caption. Not a speech.",detector shot kept
+REF-A,REF-A-R041,REF-A-S030,1,1,62.460,63.540,00:01:02.460,00:01:03.540,1.080,3123,3177,keep,A man on a roof lifts a wooden frame against the sky. The frame is larger than the body.,detector shot kept
+REF-A,REF-A-R042,REF-A-S031,1,1,63.540,65.460,00:01:03.540,00:01:05.460,1.920,3177,3273,keep,"A woman drives, seen through the windshield. A caption about families arrives after the first sample.",detector shot kept
+REF-A,REF-A-R043,REF-A-S032,1,1,65.460,67.460,00:01:05.460,00:01:07.460,2.000,3273,3373,keep,"Wider view of the same car, driver and two men. The car is the room. The caption continues.",detector shot kept
+REF-A,REF-A-R044,REF-A-S033,1,1,67.460,70.120,00:01:07.460,00:01:10.120,2.660,3373,3506,keep,"An empty camp road, then a darker view of the houses. No face. Light changes between samples.",detector shot kept
+REF-A,REF-A-R045,REF-A-S034,1,1,70.280,71.380,00:01:10.280,00:01:11.380,1.100,3514,3569,trim,"corridor, dark opening frame removed",dense-frame review
+REF-A,REF-A-R046,REF-A-S035,1,1,71.380,75.300,00:01:11.380,00:01:15.300,3.920,3569,3765,keep,"The desert holds, then a vehicle approaches. One developing view. Not a cut to another place.",detector shot kept
+REF-A,REF-A-R047,REF-A-S036,1,1,75.300,76.460,00:01:15.300,00:01:16.460,1.160,3765,3823,keep,A uniformed man comes through a doorway and stops. The threshold is the event.,detector shot kept
+REF-A,REF-A-R048,REF-A-S037,1,1,76.460,77.300,00:01:16.460,00:01:17.300,0.840,3823,3865,keep,Three men in a glass corridor. Military and civilian clothes share one hallway.,detector shot kept
+REF-A,REF-A-R049,REF-A-S038,1,1,77.300,79.460,00:01:17.300,00:01:19.460,2.160,3865,3973,keep,"Near-black opening, then a laboratory sphere and white coats. Do not merge the black frame into the lab.",detector shot kept
+REF-A,REF-A-R050,REF-A-S039,1,1,79.460,81.760,00:01:19.460,00:01:21.760,2.300,3973,4088,keep,A tighter corridor. One man speaks. The caption persists across the reframing.,detector shot kept
+REF-A,REF-A-R051,REF-A-S040,1,1,81.760,82.760,00:01:21.760,00:01:22.760,1.000,4088,4138,keep,Two figures by a pond. A hat crosses. An exterior pause.,detector shot kept
+REF-A,REF-A-R052,REF-A-S041,1,2,82.760,84.000,00:01:22.760,00:01:24.000,1.240,4138,4200,split,older face,dense-frame review
+REF-A,REF-A-R053,REF-A-S041,2,2,84.000,85.120,00:01:24.000,00:01:25.120,1.120,4200,4256,split,hands on metal,dense-frame review
+REF-A,REF-A-R054,REF-A-S042,1,1,85.120,86.000,00:01:25.120,00:01:26.000,0.880,4256,4300,keep,A man in profile fastens the rim of a large metal body. Hands and metal share the frame.,detector shot kept
+REF-A,REF-A-R055,REF-A-S043,1,1,86.000,86.900,00:01:26.000,00:01:26.900,0.900,4300,4345,keep,A tower over a canvas tent in the desert. People are small. The structure is the subject.,detector shot kept
+REF-A,REF-A-R056,REF-A-S044,1,1,86.900,88.480,00:01:26.900,00:01:28.480,1.580,4345,4424,keep,Backs of men inside the tent. One reaches. The audience watches work from behind the watchers.,detector shot kept
+REF-A,REF-A-R057,REF-A-S045,1,1,88.480,90.040,00:01:28.480,00:01:30.040,1.560,4424,4502,keep,A uniformed man and a civilian stand apart in a bright barren place. They do not touch.,detector shot kept
+REF-A,REF-A-R058,REF-A-S046,1,1,90.040,91.080,00:01:30.040,00:01:31.080,1.040,4502,4554,keep,Several men lower a cylinder into a sphere inside a tent. Shared labor. Little change.,detector shot kept
+REF-A,REF-A-R059,REF-A-S047,1,1,91.080,93.980,00:01:31.080,00:01:33.980,2.900,4554,4699,split,man in a hat,dense-frame review
+REF-A,REF-A-R060,REF-A-S048,1,1,93.980,95.500,00:01:33.980,00:01:35.500,1.520,4699,4775,keep,An open control box and a red button. No hand in frame. The object waits.,detector shot kept
+REF-A,REF-A-R061,REF-A-S049,1,1,95.500,96.840,00:01:35.500,00:01:36.840,1.340,4775,4842,keep,"The man in the wooden room looks aside, then down. The caption changes. The performance is small.",detector shot kept
+REF-A,REF-A-R062,REF-A-S050,1,1,96.840,98.120,00:01:36.840,00:01:38.120,1.280,4842,4906,keep,"Reverse angle. A younger man holds a cigarette and answers. Coverage, not a new place.",detector shot kept
+REF-A,REF-A-R063,REF-A-S051,1,1,98.120,100.720,00:01:38.120,00:01:40.720,2.600,4906,5036,keep,Return to the older man. No caption in these samples. He looks down by the end.,detector shot kept
+REF-A,REF-A-R064,REF-A-S052,1,1,100.720,102.540,00:01:40.720,00:01:42.540,1.820,5036,5127,keep,Return to the younger man. A caption appears only on the middle sample. His eyes stay off camera.,detector shot kept
+REF-A,REF-A-R065,REF-A-S053,1,1,102.540,104.360,00:01:42.540,00:01:44.360,1.820,5127,5218,keep,"The older man again. A caption on the first samples, gone on the last. He looks aside.",detector shot kept
+REF-A,REF-A-R066,REF-A-S054,1,3,104.360,104.930,00:01:44.360,00:01:44.930,0.570,5218,5246,split,light streaks,dense-frame review
+REF-A,REF-A-R067,REF-A-S054,2,3,104.930,105.270,00:01:44.930,00:01:45.270,0.340,5246,5264,split,brief fire texture,dense-frame review
+REF-A,REF-A-R068,REF-A-S054,3,3,105.270,106.000,00:01:45.270,00:01:46.000,0.730,5264,5300,split,profile face,dense-frame review
+REF-A,REF-A-R069,REF-A-S055,1,1,106.000,107.380,00:01:46.000,00:01:47.380,1.380,5300,5369,keep,A fire cloud grows across three frames. No person.,detector shot kept
+REF-A,REF-A-R070,REF-A-S056,1,1,107.380,109.380,00:01:47.380,00:01:49.380,2.000,5369,5469,keep,"The year 2023 alone on black. A time card, not a location.",detector shot kept
+REF-A,REF-A-R071,REF-A-S057,1,1,109.380,111.340,00:01:49.380,00:01:51.340,1.960,5469,5567,keep,A man beside a military truck and a tower.,detector shot kept
+REF-A,REF-A-R072,REF-A-S058,1,1,111.340,113.460,00:01:51.340,00:01:53.460,2.120,5567,5673,keep,A doorway with arriving uniforms. A public threshold.,detector shot kept
+REF-A,REF-A-R073,REF-A-S059,1,1,113.460,114.340,00:01:53.460,00:01:54.340,0.880,5673,5717,keep,A close face against instrument lights.,detector shot kept
+REF-A,REF-A-R074,REF-A-S060,1,1,114.340,115.300,00:01:54.340,00:01:55.300,0.960,5717,5765,keep,A spherical apparatus replaces the face.,detector shot kept
+REF-A,REF-A-R075,REF-A-S061,1,1,115.300,117.300,00:01:55.300,00:01:57.300,2.000,5765,5865,keep,A man seen from behind looks up at the tower. The last sample is darker and carries a caption.,detector shot kept
+REF-A,REF-A-R076,REF-A-S062,1,1,117.300,118.600,00:01:57.300,00:01:58.600,1.300,5865,5930,keep,The paneled room is present from the first dense frame. The caption changes. One shot. The earlier black sample was wrong.,detector shot kept
+REF-A,REF-A-R077,REF-A-S063,1,1,118.600,119.380,00:01:58.600,00:01:59.380,0.780,5930,5969,keep,"One seated officer, hands clasped, a flag behind him. Three samples hold. Stillness.",detector shot kept
+REF-A,REF-A-R078,REF-A-S064,1,1,119.380,121.220,00:01:59.380,00:02:01.220,1.840,5969,6061,keep,"A woman by hanging laundry. The view finds her face. Domestic space, caption only at the start.",detector shot kept
+REF-A,REF-A-R079,REF-A-S065,1,1,121.220,122.420,00:02:01.220,00:02:02.420,1.200,6061,6121,keep,A man in a hat stands outdoors. A blurred head fills the near foreground. He is being looked at from behind someone.,detector shot kept
+REF-A,REF-A-R080,REF-A-S066,1,1,122.420,123.400,00:02:02.420,00:02:03.400,0.980,6121,6170,keep,The woman at the laundry line. A caption arrives after the first sample. Domestic space continues.,detector shot kept
+REF-A,REF-A-R081,REF-A-S067,1,1,123.400,124.120,00:02:03.400,00:02:04.120,0.720,6170,6206,keep,Dark smoke with an orange glow. Three repeated samples. No person.,detector shot kept
+REF-A,REF-A-R082,REF-A-S068,1,1,124.120,127.220,00:02:04.120,00:02:07.220,3.100,6206,6361,keep,A night road of small lights leads to a distant tower. The approach is the picture.,detector shot kept
+REF-A,REF-A-R083,REF-A-S069,1,1,127.220,128.240,00:02:07.220,00:02:08.240,1.020,6361,6412,keep,Rows of people lie face down. A caption appears after the first sample. No faces are readable.,detector shot kept
+REF-A,REF-A-R084,REF-A-S070,1,1,128.240,129.790,00:02:08.240,00:02:09.790,1.550,6412,6490,trim,"hallway, black tail removed",dense-frame review
+REF-A,REF-A-R085,REF-A-S071,1,1,129.960,131.340,00:02:09.960,00:02:11.340,1.380,6498,6567,keep,A close face comes out of black. The mouth is open on the later samples. A caption sits on the middle frame.,detector shot kept
+REF-A,REF-A-R086,REF-A-S072,1,1,131.340,132.040,00:02:11.340,00:02:12.040,0.700,6567,6602,keep,A crowd cheers under flags. Three similar samples. No single face is the subject.,detector shot kept
+REF-A,REF-A-R087,REF-A-S073,1,1,132.040,133.040,00:02:12.040,00:02:13.040,1.000,6602,6652,keep,"The same crowd, then a woman in the foreground becomes sharp and the crowd softens. Attention changes inside the shot.",detector shot kept
+REF-A,REF-A-R088,REF-A-S074,1,1,133.040,133.960,00:02:13.040,00:02:13.960,0.920,6652,6698,keep,Two hands reach across a gap and meet. The event is the hands.,detector shot kept
+REF-A,REF-A-R089,REF-A-S075,1,1,133.960,135.080,00:02:13.960,00:02:15.080,1.120,6698,6754,keep,A woman looks down. A man's back is in the foreground. A caption arrives. The room is private.,detector shot kept
+REF-A,REF-A-R090,REF-A-S076,1,1,135.080,136.840,00:02:15.080,00:02:16.840,1.760,6754,6842,keep,Silhouettes raise their hats under a flag. The caption changes on the last sample.,detector shot kept
+REF-A,REF-A-R091,REF-A-S077,1,1,136.840,138.340,00:02:16.840,00:02:18.340,1.500,6842,6917,keep,"Seen past a hat, soldiers in a jeep cheer. The celebration is now the army.",detector shot kept
+REF-A,REF-A-R092,REF-A-S078,1,1,138.340,139.120,00:02:18.340,00:02:19.120,0.780,6917,6956,keep,A man speaks outdoors with the town and soldiers behind him. Three samples hold. He is the mouth of the crowd.,detector shot kept
+REF-A,REF-A-R093,REF-A-S079,1,1,139.290,140.120,00:02:19.290,00:02:20.120,0.830,6964,7006,trim,"fire, black opening frame removed",dense-frame review
+REF-A,REF-A-R094,REF-A-S080,1,1,140.120,141.080,00:02:20.120,00:02:21.080,0.960,7006,7054,keep,Two soldiers work a wooden crate around a dark sphere. Labor after the fire.,detector shot kept
+REF-A,REF-A-R095,REF-A-S081,1,1,141.080,142.380,00:02:21.080,00:02:22.380,1.300,7054,7119,keep,"Black, then an orange cloud. No person.",detector shot kept
+REF-A,REF-A-R096,REF-A-S082,1,1,142.380,143.420,00:02:22.380,00:02:23.420,1.040,7119,7171,keep,"A military truck carries a wooden crate. A star is painted on the door. Transport, not a speech.",detector shot kept
+REF-A,REF-A-R097,REF-A-S083,1,1,143.420,144.260,00:02:23.420,00:02:24.260,0.840,7171,7213,keep,Blue light streaks. A caption appears. No person.,detector shot kept
+REF-A,REF-A-R098,REF-A-S084,1,1,144.260,145.420,00:02:24.260,00:02:25.420,1.160,7213,7271,keep,A man in a hat looks off. Trucks behind him. Another face is only a sliver at the frame edge.,detector shot kept
+REF-A,REF-A-R099,REF-A-S085,1,1,145.420,146.160,00:02:25.420,00:02:26.160,0.740,7271,7308,keep,A held portrait in a hat. A striped wall and a crowd behind. Little change.,detector shot kept
+REF-A,REF-A-R100,REF-A-S086,1,1,146.160,147.380,00:02:26.160,00:02:27.380,1.220,7308,7369,keep,An orange fire sphere. No person.,detector shot kept
+REF-A,REF-A-R101,REF-A-S087,1,2,147.380,149.800,00:02:27.380,00:02:29.800,2.420,7369,7490,split,black,dense-frame review
+REF-A,REF-A-R102,REF-A-S087,2,2,149.800,153.940,00:02:29.800,00:02:33.940,4.140,7490,7697,split,held close face,dense-frame review
+REF-A,REF-A-R103,REF-A-S088,1,1,153.940,154.680,00:02:33.940,00:02:34.680,0.740,7697,7734,keep,A woman looks toward the lens. A blurred head occupies the foreground. Three samples hold.,detector shot kept
+REF-A,REF-A-R104,REF-A-S089,1,1,155.000,156.860,00:02:35.000,00:02:36.860,1.860,7750,7843,trim,"hearing setup, black head removed",dense-frame review
+REF-A,REF-A-R105,REF-A-S090,1,1,156.860,157.640,00:02:36.860,00:02:37.640,0.780,7843,7882,keep,Monochrome row of men at a table. Nameplates and flags. The institution is a line of faces.,detector shot kept
+REF-A,REF-A-R106,REF-A-S091,1,1,157.640,158.340,00:02:37.640,00:02:38.340,0.700,7882,7917,keep,Three black samples. No picture. A measured silence falls in this candidate.,detector shot kept
+REF-A,REF-A-R107,REF-A-S092,1,1,158.340,159.080,00:02:38.340,00:02:39.080,0.740,7917,7954,keep,Monochrome hearing room. A man with glasses looks down. An audience sits behind him.,detector shot kept
+REF-A,REF-A-R108,REF-A-S093,1,1,159.080,159.880,00:02:39.080,00:02:39.880,0.800,7954,7994,keep,Three black samples. No picture. A measured silence falls here too.,detector shot kept
+REF-A,REF-A-R109,REF-A-S094,1,1,159.880,160.700,00:02:39.880,00:02:40.700,0.820,7994,8035,keep,Hands and a pen over a map on a table. Cups and glasses sit in the foreground. The mark is the action.,detector shot kept
+REF-A,REF-A-R110,REF-A-S095,1,1,161.000,161.550,00:02:41.000,00:02:41.550,0.550,8050,8078,trim,"short light burst, surrounding black removed",dense-frame review
+REF-A,REF-A-R111,REF-A-S096,1,1,161.880,162.680,00:02:41.880,00:02:42.680,0.800,8094,8134,keep,Two people hold each other against rock in cold light. The hold continues across the samples.,detector shot kept
+REF-A,REF-A-R112,REF-A-S097,1,1,162.680,171.720,00:02:42.680,00:02:51.720,9.040,8134,8586,keep,"Black, a face doubled with fire, then fire alone. Three images. Not one camera move.",detector shot kept
+REF-A,REF-A-R113,REF-A-S098,1,1,171.720,175.080,00:02:51.720,00:02:55.080,3.360,8586,8754,keep,"A title card. The year is on it, and a countdown number changes. A card, not a place.",detector shot kept
+REF-A,REF-A-R114,REF-A-S099,1,1,175.080,176.440,00:02:55.080,00:02:56.440,1.360,8754,8822,keep,Monochrome hearing close-up. A countdown number is still on the first sample. Boundary with the card is unclean.,detector shot kept
+REF-A,REF-A-R115,REF-A-S100,1,1,176.440,177.400,00:02:56.440,00:02:57.400,0.960,8822,8870,keep,A countdown device on a machine. The digits change. The title's countdown has become an object in the room.,detector shot kept
+REF-A,REF-A-R116,REF-A-S101,1,1,177.400,178.280,00:02:57.400,00:02:58.280,0.880,8870,8914,keep,Black-and-white hearing table. Two men. Institutional questioning.,detector shot kept
+REF-A,REF-A-R117,REF-A-S102,1,1,178.280,179.080,00:02:58.280,00:02:59.080,0.800,8914,8954,keep,A hand moves toward controls. The decision is a hand.,detector shot kept
+REF-A,REF-A-R118,REF-A-S103,1,1,179.080,179.880,00:02:59.080,00:02:59.880,0.800,8954,8994,keep,One repeated frame of sparks. No move.,detector shot kept
+REF-A,REF-A-R119,REF-A-S104,1,1,179.880,183.220,00:02:59.880,00:03:03.220,3.340,8994,9161,keep,"IMAX, director, and studio end card. The story has stopped.",detector shot kept
+REF-B,REF-B-R001,REF-B-S001,1,1,0.000,6.400,00:00:00.000,00:00:06.400,6.400,0,320,keep,Fire fills the frame. Player UI is not part of the film.,detector shot kept
+REF-B,REF-B-R002,REF-B-S002,1,3,6.400,8.300,00:00:06.400,00:00:08.300,1.900,320,415,split,eye,dense-frame review
+REF-B,REF-B-R003,REF-B-S002,2,3,8.300,9.800,00:00:08.300,00:00:09.800,1.500,415,490,split,particles,dense-frame review
+REF-B,REF-B-R004,REF-B-S002,3,3,9.800,12.100,00:00:09.800,00:00:12.100,2.300,490,605,split,rain,dense-frame review
+REF-B,REF-B-R005,REF-B-S003,1,1,12.100,13.560,00:00:12.100,00:00:13.560,1.460,605,678,keep,Rain on a window and a silhouette. The shot holds.,detector shot kept
+REF-B,REF-B-R006,REF-B-S004,1,1,13.560,14.940,00:00:13.560,00:00:14.940,1.380,678,747,keep,Extreme close view of an eye. A caption appears.,detector shot kept
+REF-B,REF-B-R007,REF-B-S005,1,1,14.940,19.780,00:00:14.940,00:00:19.780,4.840,747,989,keep,Clouds give way to the basin without a picture jump. No hard cut seen. No camera move asserted.,detector shot kept
+REF-B,REF-B-R008,REF-B-S006,1,1,19.780,21.860,00:00:19.780,00:00:21.860,2.080,989,1093,keep,A held close portrait in a hat. Expression barely changes at this sampling.,detector shot kept
+REF-B,REF-B-R009,REF-B-S007,1,1,21.860,23.720,00:00:21.860,00:00:23.720,1.860,1093,1186,keep,Fire fills three frames. No person.,detector shot kept
+REF-B,REF-B-R010,REF-B-S008,1,1,23.720,25.600,00:00:23.720,00:00:25.600,1.880,1186,1280,keep,"A profile beside cables, desert behind. He looks down at the apparatus.",detector shot kept
+REF-B,REF-B-R011,REF-B-S009,1,1,25.600,27.860,00:00:25.600,00:00:27.860,2.260,1280,1393,keep,Empty desert. Three similar frames. Nobody.,detector shot kept
+REF-B,REF-B-R012,REF-B-S010,1,1,27.860,29.200,00:00:27.860,00:00:29.200,1.340,1393,1460,keep,White coats around a segmented sphere. The object is the center.,detector shot kept
+REF-B,REF-B-R013,REF-B-S011,1,1,29.200,30.440,00:00:29.200,00:00:30.440,1.240,1460,1522,keep,A tighter portrait without the hat. The mouth changes slightly. A reaction after the group.,detector shot kept
+REF-B,REF-B-R014,REF-B-S012,1,2,30.440,32.350,00:00:30.440,00:00:32.350,1.910,1522,1618,split,opening sphere,dense-frame review
+REF-B,REF-B-R015,REF-B-S012,2,2,32.350,34.180,00:00:32.350,00:00:34.180,1.830,1618,1709,split,bowl of small spheres,dense-frame review
+REF-B,REF-B-R016,REF-B-S013,1,1,34.180,35.600,00:00:34.180,00:00:35.600,1.420,1709,1780,keep,A star field. Three similar frames. No person.,detector shot kept
+REF-B,REF-B-R017,REF-B-S014,1,2,35.600,36.000,00:00:35.600,00:00:36.000,0.400,1780,1800,split,pale arcs,dense-frame review
+REF-B,REF-B-R018,REF-B-S014,2,2,36.000,36.900,00:00:36.000,00:00:36.900,0.900,1800,1845,split,sparks,dense-frame review
+REF-B,REF-B-R019,REF-B-S015,1,1,36.900,38.440,00:00:36.900,00:00:38.440,1.540,1845,1922,keep,"An orange burst, then the burst more central, then near black.",detector shot kept
+REF-B,REF-B-R020,REF-B-S016,1,1,38.440,39.400,00:00:38.440,00:00:39.400,0.960,1922,1970,keep,"Black, then a metal cylinder on a wooden jig. The object replaces the blast.",detector shot kept
+REF-B,REF-B-R021,REF-B-S017,1,1,39.400,40.520,00:00:39.400,00:00:40.520,1.120,1970,2026,keep,Two men work a device in a tent.,detector shot kept
+REF-B,REF-B-R022,REF-B-S018,1,1,40.520,41.660,00:00:40.520,00:00:41.660,1.140,2026,2083,keep,Abstract gold texture. No person.,detector shot kept
+REF-B,REF-B-R023,REF-B-S019,1,1,41.660,43.020,00:00:41.660,00:00:43.020,1.360,2083,2151,keep,"An older man in a hat, hand at his mouth, people behind him.",detector shot kept
+REF-B,REF-B-R024,REF-B-S020,1,1,43.020,44.320,00:00:43.020,00:00:44.320,1.300,2151,2216,keep,Hands on a device. The hat returns in the last sample.,detector shot kept
+REF-B,REF-B-R025,REF-B-S021,1,1,44.320,45.740,00:00:44.320,00:00:45.740,1.420,2216,2287,keep,A man against a curved pale wall. The mouth is open in the last sample. Direct address.,detector shot kept
+REF-B,REF-B-R026,REF-B-S022,1,1,45.740,48.100,00:00:45.740,00:00:48.100,2.360,2287,2405,keep,Several hands rest on one round metal surface. No faces.,detector shot kept
+REF-B,REF-B-R027,REF-B-S023,1,1,48.100,48.860,00:00:48.100,00:00:48.860,0.760,2405,2443,keep,Blue light arcs. No person. An abstract interval.,detector shot kept
+REF-B,REF-B-R028,REF-B-S024,1,1,48.860,50.740,00:00:48.860,00:00:50.740,1.880,2443,2537,keep,"A monochrome hat and crowd, then black. A different picture system from the color shots.",detector shot kept
+REF-B,REF-B-R029,REF-B-S025,1,1,50.740,52.060,00:00:50.740,00:00:52.060,1.320,2537,2603,keep,"Black, then fire texture. No person.",detector shot kept
+REF-B,REF-B-R030,REF-B-S026,1,1,52.060,53.600,00:00:52.060,00:00:53.600,1.540,2603,2680,keep,A hand at the temple. The gesture holds. A caption arrives after the first sample.,detector shot kept
+REF-B,REF-B-R031,REF-B-S027,1,1,53.600,54.660,00:00:53.600,00:00:54.660,1.060,2680,2733,keep,"Blue arcs again, now under the same caption. The words have no speaker in the picture.",detector shot kept
+REF-B,REF-B-R032,REF-B-S028,1,1,54.660,55.660,00:00:54.660,00:00:55.660,1.000,2733,2783,keep,A younger man in a warm interior. He looks off. Three similar frames.,detector shot kept
+REF-B,REF-B-R033,REF-B-S029,1,1,55.660,57.120,00:00:55.660,00:00:57.120,1.460,2783,2856,keep,"Particles, then darker, then thin bright streaks. Abstract.",detector shot kept
+REF-B,REF-B-R034,REF-B-S030,1,1,57.120,57.820,00:00:57.120,00:00:57.820,0.700,2856,2891,keep,Horizontal light streaks. Three similar samples. No place.,detector shot kept
+REF-B,REF-B-R035,REF-B-S031,1,1,57.820,59.940,00:00:57.820,00:00:59.940,2.120,2891,2997,keep,"Streaks, then a star field, then a small orange burst. The last sample changes the event.",detector shot kept
+REF-B,REF-B-R036,REF-B-S032,1,3,59.940,60.050,00:00:59.940,00:01:00.050,0.110,2997,3002,split,water,dense-frame review
+REF-B,REF-B-R037,REF-B-S032,2,3,60.050,60.850,00:01:00.050,00:01:00.850,0.800,3002,3042,split,sparks,dense-frame review
+REF-B,REF-B-R038,REF-B-S032,3,3,60.850,61.320,00:01:00.850,00:01:01.320,0.470,3042,3066,split,blast wall,dense-frame review
+REF-B,REF-B-R039,REF-B-S033,1,1,61.320,62.560,00:01:01.320,00:01:02.560,1.240,3066,3128,keep,"A hatted man in a dark room. Silhouette, then the face, looking down. A caption appears.",detector shot kept
+REF-B,REF-B-R040,REF-B-S034,1,1,62.560,63.540,00:01:02.560,00:01:03.540,0.980,3128,3177,keep,Men behind a blast wall. A distant burst in the first sample only. The same caption rides over from the room.,detector shot kept
+REF-B,REF-B-R041,REF-B-S035,1,1,63.540,64.900,00:01:03.540,00:01:04.900,1.360,3177,3245,keep,A hand works a chalkboard. The board is the picture. The caption continues.,detector shot kept
+REF-B,REF-B-R042,REF-B-S036,1,1,64.900,66.220,00:01:04.900,00:01:06.220,1.320,3245,3311,keep,Fire texture. A caption only on the last sample.,detector shot kept
+REF-B,REF-B-R043,REF-B-S037,1,1,66.220,67.220,00:01:06.220,00:01:07.220,1.000,3311,3361,keep,Rear of a U.S. military truck. The stencil carries the institution.,detector shot kept
+REF-B,REF-B-R044,REF-B-S038,1,1,67.220,68.220,00:01:07.220,00:01:08.220,1.000,3361,3411,keep,Closer on the covered load and a profile.,detector shot kept
+REF-B,REF-B-R045,REF-B-S039,1,1,68.220,72.940,00:01:08.220,00:01:12.940,4.720,3411,3647,keep,A frontal close view. The eyes drop by the last frame.,detector shot kept
+REF-B,REF-B-R046,REF-B-S040,1,3,72.940,77.100,00:01:12.940,00:01:17.100,4.160,3647,3855,split,fire core,dense-frame review
+REF-B,REF-B-R047,REF-B-S040,2,3,77.100,77.450,00:01:17.100,00:01:17.450,0.350,3855,3872,split,director card,dense-frame review
+REF-B,REF-B-R048,REF-B-S040,3,3,77.450,77.580,00:01:17.450,00:01:17.580,0.130,3872,3879,split,black tail,dense-frame review
+REF-B,REF-B-R049,REF-B-S041,1,1,77.580,79.100,00:01:17.580,00:01:19.100,1.520,3879,3955,keep,"A director credit over a dim image, then the credit on black.",detector shot kept
+REF-B,REF-B-R050,REF-B-S042,1,1,79.100,81.360,00:01:19.100,00:01:21.360,2.260,3955,4068,keep,"The credit sits on empty desert and a distant tower, then the desert remains without it.",detector shot kept
+REF-B,REF-B-R051,REF-B-S043,1,1,81.360,83.400,00:01:21.360,00:01:23.400,2.040,4068,4170,keep,"Men from behind, a truck with a guard-station sign, a tower far off. Arrival.",detector shot kept
+REF-B,REF-B-R052,REF-B-S044,1,1,83.400,84.280,00:01:23.400,00:01:24.280,0.880,4170,4214,keep,"A young man in shirtsleeves faces an older man in a corridor. Other people wait. A meeting, not a stage.",detector shot kept
+REF-B,REF-B-R053,REF-B-S045,1,1,84.280,85.000,00:01:24.280,00:01:25.000,0.720,4214,4250,keep,Looking up at a metal sphere hung inside a lattice tower. The object is above the camera. No face.,detector shot kept
+REF-B,REF-B-R054,REF-B-S046,1,1,85.000,86.500,00:01:25.000,00:01:26.500,1.500,4250,4325,keep,Two men seen from behind look up at that tower. They are small under it.,detector shot kept
+REF-B,REF-B-R055,REF-B-S047,1,1,86.500,87.200,00:01:26.500,00:01:27.200,0.700,4325,4360,keep,Two men indoors under bare bulbs. Three samples barely change.,detector shot kept
+REF-B,REF-B-R056,REF-B-S048,1,1,87.200,87.800,00:01:27.200,00:01:27.800,0.600,4360,4390,keep,"A man in profile, equipment behind him. The view holds.",detector shot kept
+REF-B,REF-B-R057,REF-B-S049,1,1,87.800,88.460,00:01:27.800,00:01:28.460,0.660,4390,4423,keep,Hands on a meter and dials. No faces.,detector shot kept
+REF-B,REF-B-R058,REF-B-S050,1,2,88.460,89.050,00:01:28.460,00:01:29.050,0.590,4423,4452,split,light streaks,dense-frame review
+REF-B,REF-B-R059,REF-B-S050,2,2,89.050,89.760,00:01:29.050,00:01:29.760,0.710,4452,4488,split,hands on a cable,dense-frame review
+REF-B,REF-B-R060,REF-B-S051,1,1,89.760,90.520,00:01:29.760,00:01:30.520,0.760,4488,4526,keep,Hands reach into an open case of parts. Assembly.,detector shot kept
+REF-B,REF-B-R061,REF-B-S052,1,2,90.520,90.950,00:01:30.520,00:01:30.950,0.430,4526,4548,split,night road and tower,dense-frame review
+REF-B,REF-B-R062,REF-B-S052,2,2,90.950,92.020,00:01:30.950,00:01:32.020,1.070,4548,4601,split,close metal device,dense-frame review
+REF-B,REF-B-R063,REF-B-S053,1,1,92.020,93.020,00:01:32.020,00:01:33.020,1.000,4601,4651,keep,A close face. A caption holds. The mouth is slightly open.,detector shot kept
+REF-B,REF-B-R064,REF-B-S054,1,1,93.020,95.520,00:01:33.020,00:01:35.520,2.500,4651,4776,split,tracks,dense-frame review
+REF-B,REF-B-R065,REF-B-S055,1,1,95.520,96.240,00:01:35.520,00:01:36.240,0.720,4776,4812,keep,Three men walk away across a green field. Bodies stay small.,detector shot kept
+REF-B,REF-B-R066,REF-B-S056,1,2,96.240,96.650,00:01:36.240,00:01:36.650,0.410,4812,4832,split,night tower,dense-frame review
+REF-B,REF-B-R067,REF-B-S056,2,2,96.650,97.360,00:01:36.650,00:01:37.360,0.710,4832,4868,split,two men in a hallway,dense-frame review
+REF-B,REF-B-R068,REF-B-S057,1,1,97.360,98.340,00:01:37.360,00:01:38.340,0.980,4868,4917,keep,A man stands with folded arms beside a cabled sphere in the desert. He is smaller than the object.,detector shot kept
+REF-B,REF-B-R069,REF-B-S058,1,1,98.340,98.980,00:01:38.340,00:01:38.980,0.640,4917,4949,keep,A seated man holds a hand at his mouth. The gesture does not change. A caption holds.,detector shot kept
+REF-B,REF-B-R070,REF-B-S059,1,2,98.980,99.400,00:01:38.980,00:01:39.400,0.420,4949,4970,split,bright water,dense-frame review
+REF-B,REF-B-R071,REF-B-S059,2,2,99.400,100.940,00:01:39.400,00:01:40.940,1.540,4970,5047,split,fire,dense-frame review
+REF-B,REF-B-R072,REF-B-S060,1,1,100.940,101.800,00:01:40.940,00:01:41.800,0.860,5047,5090,keep,"A face looks up with the mouth open, then the face turns and the mouth closes. The change is inside the shot.",detector shot kept
+REF-B,REF-B-R073,REF-B-S061,1,1,101.800,102.600,00:01:41.800,00:01:42.600,0.800,5090,5130,keep,"Two men in a car at night. One faces forward, one is in profile. The view holds.",detector shot kept
+REF-B,REF-B-R074,REF-B-S062,1,1,102.600,103.720,00:01:42.600,00:01:43.720,1.120,5130,5186,keep,An orange fire sphere. No person.,detector shot kept
+REF-B,REF-B-R075,REF-B-S063,1,1,103.720,104.480,00:01:43.720,00:01:44.480,0.760,5186,5224,keep,Orange smoke. Three similar samples. No person.,detector shot kept
+REF-B,REF-B-R076,REF-B-S064,1,1,104.480,105.180,00:01:44.480,00:01:45.180,0.700,5224,5259,keep,A man pulls both hands to his head inside a car. The gesture is the event.,detector shot kept
+REF-B,REF-B-R077,REF-B-S065,1,4,105.180,105.600,00:01:45.180,00:01:45.600,0.420,5259,5280,split,a man indoors,dense-frame review
+REF-B,REF-B-R078,REF-B-S065,2,4,105.600,106.100,00:01:45.600,00:01:46.100,0.500,5280,5305,split,countdown device,dense-frame review
+REF-B,REF-B-R079,REF-B-S065,3,4,106.100,106.920,00:01:46.100,00:01:46.920,0.820,5305,5346,split,close face,dense-frame review
+REF-B,REF-B-R080,REF-B-S065,4,4,106.920,107.300,00:01:46.920,00:01:47.300,0.380,5346,5365,split,night tower,dense-frame review
+REF-B,REF-B-R081,REF-B-S066,1,1,107.300,108.140,00:01:47.300,00:01:48.140,0.840,5365,5407,keep,A wall of fire. Player UI remains.,detector shot kept
+REF-B,REF-B-R082,REF-B-S067,1,1,108.140,108.820,00:01:48.140,00:01:48.820,0.680,5407,5441,keep,A hand on a control. Only the midpoint was stored.,detector shot kept
+REF-B,REF-B-R083,REF-B-S068,1,1,108.820,116.260,00:01:48.820,00:01:56.260,7.440,5441,5813,keep,"The title appears in stages on black, with a platform watermark.",detector shot kept

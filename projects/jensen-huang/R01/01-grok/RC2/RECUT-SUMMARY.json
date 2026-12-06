@@ -1,0 +1,12 @@
+{
+  "detector_shots": 172,
+  "recut_shots": 202,
+  "by_ref": {
+    "REF-A": 119,
+    "REF-B": 83
+  },
+  "split_parents": 21,
+  "trimmed_parents": 5,
+  "method": "Detector edges kept except where BOUNDARY-RESCANS.md recorded a cut or a black-frame trim. Times are about 0.17s.",
+  "not_a_new_automatic_detect": true
+}
