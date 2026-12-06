@@ -1,0 +1,60 @@
+[
+  {
+    "url": "https://nvidianews.nvidia.com/_gallery/download_pdf/6af0e34b3d63329de545324b/",
+    "final_url": "https://nvidianews.nvidia.com/_gallery/download_pdf/6af0e34b3d63329de545324b/",
+    "status": 200,
+    "content_type": "application/pdf; charset=utf-8",
+    "bytes": 14223,
+    "sha256": "0E95AD6C4830A897B3BC6C00D81D9F342B580CA9B0CAFD01518290987E6A0C69",
+    "path": "sources\\recovery\\personal-statement\\nvidia-a-message-to-our-company.pdf"
+  },
+  {
+    "url": "https://prod-i.a.dj.com/public/resources/documents/1104073157-Jensen-Huang-Full-Transcribed-Interview-Redacted.pdf",
+    "final_url": "https://prod-i.a.dj.com/public/resources/documents/1104073157-Jensen-Huang-Full-Transcribed-Interview-Redacted.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 26953608,
+    "sha256": "2AC3B229D369875E938B4E3CED074E36AD006CFCE8083C8B6E0E7A4A83930818",
+    "path": "sources\\recovery\\house-interview\\jensen-huang-full-transcribed-interview-redacted.pdf"
+  },
+  {
+    "url": "https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted",
+    "final_url": "https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 1344149,
+    "sha256": "AD1F21FC08CCD6519CBCA36DBED3580368B5DE2103EA905413C17C5CFF8FB60B",
+    "path": "sources\\recovery\\house-interview\\scribd-document-1104073157.html"
+  },
+  {
+    "extraction": "personal",
+    "pages": 1
+  },
+  {
+    "extraction": "house",
+    "pages": 253,
+    "selected_pages": [
+      1,
+      14,
+      15,
+      16,
+      20,
+      21,
+      30,
+      32,
+      33,
+      34,
+      35,
+      39,
+      42,
+      43,
+      73,
+      148,
+      149,
+      212,
+      213,
+      238,
+      253
+    ]
+  }
+]

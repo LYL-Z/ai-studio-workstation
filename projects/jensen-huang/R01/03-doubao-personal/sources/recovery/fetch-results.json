@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://nvidianews.nvidia.com/news/a-message-to-our-company",
+    "path": "sources\\recovery\\personal-statement\\nvidia-a-message-to-our-company.html",
+    "status": 200,
+    "final_url": "https://nvidianews.nvidia.com/news/a-message-to-our-company",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 60396,
+    "sha256": "DD8CEFB1CA2B334DA2B80C3FAECC399C59EB288921E5A44691E81A5D551646E1"
+  },
+  {
+    "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+    "path": "sources\\recovery\\house-interview\\press-release.html",
+    "status": 200,
+    "final_url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 51709,
+    "sha256": "ABF2035EBC81CB0A7807439EEEE96B213A8C2987938B3A4282EFD916ACD8993B"
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287098000618/0001012870-98-000618.txt",
+    "path": "sources\\recovery\\sega-sec\\1998-s1.txt",
+    "status": 200,
+    "final_url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287098000618/0001012870-98-000618.txt",
+    "content_type": "text/plain",
+    "bytes": 856608,
+    "sha256": "767CBF9FA9C80A1B57CC4D3D5820F2BF4F8C0251FA870E182619B610E15BE09F"
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287099000100/0001012870-99-000100.txt",
+    "path": "sources\\recovery\\sega-sec\\1999-s1a-0113.txt",
+    "status": 200,
+    "final_url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287099000100/0001012870-99-000100.txt",
+    "content_type": "text/plain",
+    "bytes": 425132,
+    "sha256": "7A75228C67B210A15B65CBAF6E55AC9DBDC39EC5908FF66C9FFB497429DD1EF2"
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000089843099000180/0000898430-99-000180.txt",
+    "path": "sources\\recovery\\sega-sec\\1999-s1a-0120.txt",
+    "status": 200,
+    "final_url": "https://www.sec.gov/Archives/edgar/data/1045810/000089843099000180/0000898430-99-000180.txt",
+    "content_type": "text/plain",
+    "bytes": 424134,
+    "sha256": "AA15E650BA9DB16CD6EDB19D92E140B7F345C53FB94063A35936468E52842754"
+  }
+]

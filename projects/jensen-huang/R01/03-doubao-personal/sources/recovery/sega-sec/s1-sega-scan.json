@@ -1,0 +1,111 @@
+[
+  {
+    "filing": "1998-03-06_S-1",
+    "accession": "0001012870-98-000618",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287098000618/0001012870-98-000618.txt",
+    "status": 200,
+    "bytes": 856608,
+    "sha256": "767CBF9FA9C80A1B57CC4D3D5820F2BF4F8C0251FA870E182619B610E15BE09F",
+    "sega_occurrences": 4,
+    "has_development_agreement_phrase": true,
+    "contexts": [
+      "2.   COVENANTS OF THE COMPANY.\n\n     2.1  FINANCIAL INFORMATION.  The Company will furnish the following reports\n(i) to Sega Enterprises, Ltd., (ii) to Itochu Corporation and Itochu Technology,\nInc., collectively, (iii) to Worldview Technology Partners I, L.P. and its\naffiliates (collectively, \"Worldview\"), so long as Worldview owns at least four\nhundred thousand (400,000) shares of Preferred Stock or Common Stock issued upon\nconversion of the Preferred Stock, or any combination thereof, (iv) to any other",
+      "2.1(a) and (b), copies of its annual reports on Form 10-K and it quarterly\nreports on Form 10-Q, respectively.\n\n     2.2  INSPECTION.  The Company shall permit (i) Sega Enterprises, Ltd. and\n(ii) any other Holder, so long as such Holder (and its affiliates) owns at least\none million (1,000,000) shares of Preferred Stock or Common Stock issued upon\nconversion of the Preferred Stock, or any combination thereof (as presently\nconstituted and subject to subsequent adjustment for stock splits, stock",
+      "Title:\n      ----------------------------------- \n\nSEGA ENTERPRISES, LTD.\n\n\n\nBy:",
+      "Santa Clara, CA  95054\nAttn:  Mr. Shinzo Nakano\n\nSega Enterprises, Ltd.\n2-12, Haneda, 1 Chome\nOhta-ku, Tokyo 144\nJapan\nAttn:  Mr. Tsuneo Naito"
+    ]
+  },
+  {
+    "filing": "1998-04-24_S-1A",
+    "accession": "0001012870-98-001089",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287098001089/0001012870-98-001089.txt",
+    "status": 200,
+    "bytes": 564104,
+    "sha256": "82E6587768B104E9490F19FBA4469813686A77C4CF858EAE8D6A98F2297B0D35",
+    "sega_occurrences": 0,
+    "has_development_agreement_phrase": true,
+    "contexts": []
+  },
+  {
+    "filing": "1998-06-08_S-1A",
+    "accession": "0001012870-98-001519",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287098001519/0001012870-98-001519.txt",
+    "status": 200,
+    "bytes": 440312,
+    "sha256": "C8E54DB07949ECF7C966800BBDB2B7CBB7A70650A4EB4C8140E695733EE278DF",
+    "sega_occurrences": 0,
+    "has_development_agreement_phrase": true,
+    "contexts": []
+  },
+  {
+    "filing": "1998-07-27_S-1A",
+    "accession": "0000929624-98-001285",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000092962498001285/0000929624-98-001285.txt",
+    "status": 200,
+    "bytes": 626995,
+    "sha256": "3A380C4DF5C25F8C6B89F8163C6EBE7965C4A55BCE9551F7E3A070C91BA76D25",
+    "sega_occurrences": 0,
+    "has_development_agreement_phrase": true,
+    "contexts": []
+  },
+  {
+    "filing": "1998-11-20_S-1A",
+    "accession": "0001012870-98-003021",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287098003021/0001012870-98-003021.txt",
+    "status": 200,
+    "bytes": 590627,
+    "sha256": "E86DE2E17FAA8352E08965D834A9662243BB603B967016395A0094026926CB12",
+    "sega_occurrences": 4,
+    "has_development_agreement_phrase": true,
+    "contexts": [
+      "2.   COVENANTS OF THE COMPANY.\n\n     2.1  FINANCIAL INFORMATION.  The Company will furnish the following reports\n(i) to Sega Enterprises, Ltd., (ii) to Itochu Corporation and Itochu Technology,\nInc., collectively, (iii) to Worldview Technology Partners I, L.P. and its\naffiliates (collectively, \"Worldview\"), so long as Worldview owns at least four\nhundred thousand (400,000) shares of Preferred Stock or Common Stock issued upon\nconversion of the Preferred Stock, or any combination thereof, (iv) to any other",
+      "2.1(a) and (b), copies of its annual reports on Form 10-K and it quarterly\nreports on Form 10-Q, respectively.\n\n     2.2  INSPECTION.  The Company shall permit (i) Sega Enterprises, Ltd. and\n(ii) any other Holder, so long as such Holder (and its affiliates) owns at least\none million (1,000,000) shares of Preferred Stock or Common Stock issued upon\nconversion of the Preferred Stock, or any combination thereof (as presently\nconstituted and subject to subsequent adjustment for stock splits, stock",
+      "Title:\n      ----------------------------------- \n\nSEGA ENTERPRISES, LTD.\n\n\n\nBy:",
+      "Santa Clara, CA  95054\nAttn:  Mr. Shinzo Nakano\n\nSega Enterprises, Ltd.\n2-12, Haneda, 1 Chome\nOhta-ku, Tokyo 144\nJapan\nAttn:  Mr. Tsuneo Naito"
+    ]
+  },
+  {
+    "filing": "1998-12-23_S-1A",
+    "accession": "0001012870-98-003234",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287098003234/0001012870-98-003234.txt",
+    "status": 200,
+    "bytes": 682998,
+    "sha256": "EEF0986BF512BEB528E1484F625544B70CD3BA2CF043F75CA67F3844724D15E4",
+    "sega_occurrences": 0,
+    "has_development_agreement_phrase": true,
+    "contexts": []
+  },
+  {
+    "filing": "1999-01-13_S-1A",
+    "accession": "0001012870-99-000100",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287099000100/0001012870-99-000100.txt",
+    "status": 200,
+    "bytes": 425132,
+    "sha256": "7A75228C67B210A15B65CBAF6E55AC9DBDC39EC5908FF66C9FFB497429DD1EF2",
+    "sega_occurrences": 0,
+    "has_development_agreement_phrase": true,
+    "contexts": []
+  },
+  {
+    "filing": "1999-01-20_S-1A",
+    "accession": "0000898430-99-000180",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000089843099000180/0000898430-99-000180.txt",
+    "status": 200,
+    "bytes": 424134,
+    "sha256": "AA15E650BA9DB16CD6EDB19D92E140B7F345C53FB94063A35936468E52842754",
+    "sega_occurrences": 0,
+    "has_development_agreement_phrase": true,
+    "contexts": []
+  },
+  {
+    "filing": "1999-01-22_S-1MEF",
+    "accession": "0001012870-99-000186",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287099000186/0001012870-99-000186.txt",
+    "status": 200,
+    "bytes": 20174,
+    "sha256": "818BD9593BD643A5085944A5A46B92B58B48030D20F9CE0C00C50FF18C888116",
+    "sega_occurrences": 0,
+    "has_development_agreement_phrase": false,
+    "contexts": []
+  }
+]

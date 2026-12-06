@@ -1,0 +1,38 @@
+[
+  {
+    "sheet_id": "0wdaXw",
+    "range": "A15:M15",
+    "cells": [[
+      {"value":"A14"},{"value":"SC-09"},{"value":"CONTRACT_AND_PAYMENT_RECORDS"},{"value":"Sega development/termination and funding records"},{"value":"NVIDIA / Sega archives"},{"value":"NV1/NV2 crisis era"},{"value":"https://www.sec.gov/Archives/edgar/data/1045810/000101287098000618/0001012870-98-000618.txt"},{"value":"CHM pp.10-11; sources/recovery/sega-sec/; s1-sega-scan.json"},{"value":"PARTIAL_PRIMARY_RECOVERY"},{"value":"CONFIDENTIAL_UNTIL_RELEASED"},{"value":"Contract terms, payment amount and participant names"},{"value":"Continue Sega corporate/legal archive request for development, termination and payment originals"},{"value":"All 9 NVIDIA S-1 filings scanned; only investor-rights agreement in 1998-03-06 and 1998-11-20; no development contract or payment amount; amount remains unresolved"}
+    ]]
+  },
+  {
+    "sheet_id": "0wdaXw",
+    "range": "A22:M22",
+    "cells": [[
+      {"value":"A21"},{"value":"SC-16"},{"value":"PERSONAL_STATEMENT_HTML_AND_PDF"},{"value":"A Message to Our Company"},{"value":"Jensen Huang / NVIDIA Newsroom"},{"value":"2026-11-08"},{"value":"https://nvidianews.nvidia.com/news/a-message-to-our-company"},{"value":"sources/recovery/personal-statement/nvidia-a-message-to-our-company.html and .pdf; PDF SHA256 0E95AD6C4830A897B3BC6C00D81D9F342B580CA9B0CAFD01518290987E6A0C69"},{"value":"LOCAL_VERIFIED"},{"value":"COPYRIGHTED_PERMISSION_REQUIRED"},{"value":"Written employee email; exact quotations and archival copy"},{"value":"Preserve official HTML/PDF and canonical anomaly; do not label as spoken audio"},{"value":"Official HTML and 1-page PDF recovered; Bloomberg 404 lead superseded; HTML canonical incorrectly points to board-statement page"}
+    ]]
+  },
+  {
+    "sheet_id": "0wdaXw",
+    "range": "M26",
+    "cells": [[{"value":"Task URL remains 404; no official Senate transcript found; A28 is a different House transcribed interview and must not be substituted."}]]
+  },
+  {
+    "sheet_id": "0wdaXw",
+    "range": "M27",
+    "cells": [[{"value":"Task URL remains 404; A28 documents a separate Dec.1 joint transcribed interview, not this inaccessible hearing title."}]]
+  },
+  {
+    "sheet_id": "0wdaXw",
+    "range": "A29:M30",
+    "cells": [
+      [
+        {"value":"A28"},{"value":"SC-16;SC-17;SC-18"},{"value":"PDF_TRANSCRIPT"},{"value":"Jensen Huang Full Transcribed Interview (Redacted)"},{"value":"House Foreign Affairs / Select Committee on the CCP"},{"value":"interview 2026-12-01; released 2026-12-04"},{"value":"https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"},{"value":"Scribd 1104073157; sources/recovery/house-interview/jensen-huang-full-transcribed-interview-redacted.pdf; 253 pages; SHA256 2AC3B229D369875E938B4E3CED074E36AD006CFCE8083C8B6E0E7A4A83930818"},{"value":"LOCAL_VERIFIED"},{"value":"PUBLIC_RECORD_REUSE_REVIEW"},{"value":"Under-oath Q&A, page-accurate citation and procedural context"},{"value":"Preserve PDF; verify image-only pages visually; do not rely on press-release highlights"},{"value":"Official House page links Scribd; PDF text layer is incomplete; certificate page is blank; not the blocked Senate or Engine of Empire hearing titles"}
+      ],
+      [
+        {"value":"A29"},{"value":"SC-09"},{"value":"SEC_S1_AND_EXHIBIT"},{"value":"Second Amended and Restated Investors' Rights Agreement"},{"value":"NVIDIA / Sega and other investors"},{"value":"agreement 1997-08-19; filed 1998-03-06"},{"value":"https://www.sec.gov/Archives/edgar/data/1045810/000101287098000618/0001012870-98-000618.txt"},{"value":"sources/recovery/sega-sec/1998-s1.txt; 1998-11-20_S-1A.txt; s1-sega-scan.json"},{"value":"LOCAL_VERIFIED"},{"value":"PUBLIC_FILING_REUSE_REVIEW"},{"value":"Prove Sega investor relationship and information/inspection rights only"},{"value":"Do not infer development-contract terms or payment amount; seek Sega archive"},{"value":"9 filings scanned; 8 Sega occurrences across two filings, all in the same investor-rights agreement; 3dfx contract belongs to another company"}
+      ]
+    ]
+  }
+]

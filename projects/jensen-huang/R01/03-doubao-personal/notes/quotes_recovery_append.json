@@ -1,0 +1,18 @@
+{
+  "sheets": [
+    {
+      "name": "quotes",
+      "mode": "append",
+      "header": false,
+      "columns": ["quote_id","said_date","subject_period","speaker","expression_type","theme","original_excerpt","translation_zh","context","source_id","source_url","locator","verification_status","verification_method","echo_group","usage_note"],
+      "data": [
+        ["Q045","2026-11-08","personal accountability","Jensen Huang","WRITTEN_EMPLOYEE_EMAIL","责任","I owe my family and all of you an apology.","我欠我的家人，也欠你们所有人一个道歉。","NVIDIA官方员工信开头；书面邮件，不是现场原声。","RC3-S01","https://nvidianews.nvidia.com/news/a-message-to-our-company","Official HTML paragraph 1; official PDF p.1","VERIFIED","official HTML and one-page PDF match","public-scrutiny","只说明公开道歉，不扩写私人细节。"],
+        ["Q046","2026-11-08","personal accountability","Jensen Huang","WRITTEN_EMPLOYEE_EMAIL","责任","I take full responsibility for what I did and the hurt I caused, and I accept the criticism that comes with it.","我对自己所为及造成的伤害承担全部责任，也接受随之而来的批评。","员工信中关于个人责任与接受公开批评的书面表述。","RC3-S01","https://nvidianews.nvidia.com/news/a-message-to-our-company","Official HTML paragraph 3; official PDF p.1","VERIFIED","official HTML and one-page PDF match","responsibility-help","与早期责任原话并读；不能据此推断未公开心理。"],
+        ["Q047","2026-11-08","independent investigation","Jensen Huang","WRITTEN_EMPLOYEE_EMAIL","公开审视","I support the investigation and will cooperate fully.","我支持这项调查，并将全力配合。","针对新闻报道提出的国家安全关切，员工信称董事会已启动独立调查。","RC3-S01","https://nvidianews.nvidia.com/news/a-message-to-our-company","Official HTML investigation paragraph; official PDF p.1","VERIFIED","official HTML and one-page PDF match","public-scrutiny","仅证明公开承诺，不证明调查结论或指控真伪。"],
+        ["Q048","2026-11-08","family privacy boundary","Jensen Huang","WRITTEN_EMPLOYEE_EMAIL","身份","My family bears no responsibility for my choices. I do. Please give them privacy.","我的家人不为我的选择承担责任，责任在我。请给予他们隐私。","员工信结尾对责任归属与家属隐私边界的明确表述。","RC3-S01","https://nvidianews.nvidia.com/news/a-message-to-our-company","Official HTML final paragraph; official PDF p.1","VERIFIED","official HTML and one-page PDF match","public-scrutiny","保留家属隐私边界；不作为剧情窥私许可。"],
+        ["Q049","2026-12-01","sworn transcribed interview","Jensen Huang","SPOKEN_UNDER_OATH_TRANSCRIPT","公开审视","I believe that I -- I see reports of it. I see reports of it. And I'm not denying it.","我想我——我看到过相关报道。我看到过相关报道。我并不否认。","回答主席Mast关于是否相信NVIDIA芯片被走私到中国、并要求yes/no时；必须连同问题阅读。","RC3-S02","https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted","Redacted transcript PDF p.17, lines 1-2; image-only page visually checked","VERIFIED","PDF page image verbatim check","public-scrutiny","不等于承认所有走私指控；不得省略‘看到报道’限定。"],
+        ["Q050","2026-12-01","sworn transcribed interview","Jensen Huang","SPOKEN_UNDER_OATH_TRANSCRIPT","责任","I guess so. Yes, sir.","我想是的。是的，先生。","主席Mast问‘And so the buck stops with you?’之后；不可脱离问题。","RC3-S02","https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted","Redacted transcript PDF p.19, lines 21-24; image-only page visually checked","VERIFIED","PDF page image verbatim check","responsibility-help","必须与问题同屏或同段呈现，不能作为一般口号。"]
+      ]
+    }
+  ]
+}
