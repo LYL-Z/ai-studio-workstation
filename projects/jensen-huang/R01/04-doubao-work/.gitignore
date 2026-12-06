@@ -1,0 +1,14 @@
+# 大体积媒体与派生帧不入库（见 MEDIA-LOCAL-ONLY.md）
+sources/*.webm
+sources/hearing-warner-clip2.mp4
+sources/hearing-warner-clip3.mp4
+sources/hearing-warner-clip4.mp4
+sources/*.wav
+sources/*.f32
+sources/av02-thumbs/
+sources/av02-sheets/
+sources/av02-keys/
+sources/clip2-frames/
+sources/clip3-frames/
+sources/verify-pages/
+*.f32

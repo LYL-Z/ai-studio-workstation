@@ -1,0 +1,10 @@
+{
+ "av02_window_start_s": 4200,
+ "clip1_located_at_av02_s": 4284.64,
+ "offset_in_window_s": 84.64,
+ "corr_peak": 1.0585503578186035,
+ "corr_second_best": 0.07234179973602295,
+ "peak_to_second_ratio": 14.63262383640795,
+ "envelope_frames_clip1": 40426,
+ "note": "Peak-to-second ratio > 3 with a single sharp peak = same recording; flat = no match."
+}

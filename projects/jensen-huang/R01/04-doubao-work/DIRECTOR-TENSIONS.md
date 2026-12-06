@@ -1,6 +1,8 @@
-# DIRECTOR-TENSIONS（JH-R01-04-RC2）
+# DIRECTOR-TENSIONS（JH-R01-04-RC2／RC3）
 
-13 个现实矛盾单元。每单元含：各方真实立场／证据／反证／尚未解决／可用真实语言／视觉素材／剪辑风险。
+**单元计数口径**：T01–T13 为一轮核心单元（在任务书 10–15 区间内，即"可上片单元池"）；T14–T17 为 RC3 经新目视页（p.36/117/172/241/242/252）追加的**扩展单元**，不叠加计数——导演若采用扩展单元，须等量替换核心单元，成片仍不超过 15 组。
+
+13 个核心现实矛盾单元。每单元含：各方真实立场／证据／反证／尚未解决／可用真实语言／视觉素材／剪辑风险。
 不预设政治迫害成立，不预设当事人有罪，不替其开脱。证据编号指向 VERIFIED-EXCHANGES.csv 与 PAGE-VISUAL-VERIFICATION.csv。
 
 ## T01 走私：从"fake news"到"我不否认"
@@ -120,8 +122,44 @@
 - 视觉：两场画面/记录页分屏，字幕标明日期与场合。
 - 风险：混剪成"同一场对话"；这是结构性回声，不是连续对白。
 
+## T14 内部停售清单 vs 商务部清单：谁在先
+- 立场：Moolenaar 认为公司内部早已停售、商务部清单却"直到最近"才列入，中间存在未解释的时间差；黄认为停售是在实体清单与调查之后，属"合理之举"。
+- 证据：p.172 l.13–14 "But they weren't on the Commerce list until just recently, but they were on your internal list a long time ago."；p.172 l.9–12 "I believe now it's because they have been put on the entities list… my company put them on a stop ship."
+- 反证：p.172 l.5–7 "Maybe the U.S. Government's investigations have discovered things that we don't know"；p.198 l.5–7 称无已结论证据。
+- 未决：内部清单的实际动因与决策人，记录中始终未给出；同页 l.15 Levy "And he said he didn't know why."
+- 语言："I don't recall knowing what the reason was."（p.117 l.6–7）
+- 视觉：两条时间轴并置（公司内部动作／政府清单），均标"日期口径待核"。
+- 风险：把时间差直接剪成"隐瞒"；记录只支持"时序未解释"，不支持动机。
+
+## T15 舞厅募款：谁打的电话
+- 立场：Meeks 追问白宫是否首次向 NVIDIA 私下募款、由谁提出；黄承认"他们请求我们支持舞厅"，但坚称不知具体是谁，且"不是总统本人"。
+- 证据：p.242 l.7–11（"I don't know, sir."／"Say it again?"／"I don't know."／"But I do know that they asked for our support for the ballroom."）；l.14–15 "I don't know who did, but it wasn't him."；l.21–22 "somebody who does that for a living, raising money."
+- 反证：p.252 l.11–12 最后问题仍以"总统拿复职邀功"为前提追问施压可能，黄答 "No, sir."——即无证据支撑"以复职换捐款"。
+- 未决：请求人身份、是否首次、是否与其他 CEO 同遇，三项均无答案。
+- 语言："Say it again?"／"I don't know, sir."
+- 视觉：记录页逐行推近；空椅子／未接通的电话音效（须标示意）。
+- 风险：把"某人募款"剪成"总统索捐"；把"不知情"剪成"默认"。
+
+## T16 "最高层保证"与董事会独立审议
+- 立场：黄称董事会独立、一致地完成审议，其复职的关键事实是"来自政府最高层的保证"——其回归不构成国家安全风险、且其未从事违法行为；Meeks 则指出董事会审议"很大部分与我的个人事务有关"（黄自述），并希望下次直接询问董事。
+- 证据：p.252 l.1–2、l.5–8。
+- 反证：l.8 "However, much of their deliberation was related to my affairs."——当事人自认审议范围超出纯业务。
+- 未决："最高层"具体指谁、保证以何形式作出、是否书面，记录全部留白。
+- 语言："…the assurance from the highest levels of government that my return does not pose a national security risk…"
+- 视觉：无名的走廊、关着的门、只有麦克风的无画面段落。
+- 风险：把"保证"演成"交易"；或反过来把"独立审议"演成"程序正当"的定论。
+
+## T17 个人设备：两类信息的区分
+- 立场：委员会试图证明其私人设备上存有与政府往来相关的非公开信息；黄承认设备存有公司非公开业务信息，但否认存有政府往来与出口管制调查信息。
+- 证据：p.36 l.14（PC+smartphone）、l.15–16（"Yes."）、l.17–19（"I don't believe so."）、l.20–21（"During that time? Not that I recall."）。
+- 反证：p.75 l.8（Messenger）、p.76 l.15（"phone just me"）、p.134 l.20–24（"Sometimes I use it…"／不用 Signal）显示设备使用习惯另有细节。
+- 未决："非公开业务信息"与"政府往来信息"的界线由谁划定，记录未定义。
+- 语言："During that time? Not that I recall."
+- 视觉：设备特写（不得使用真实设备照）、记录页。
+- 风险：把"承认存有业务信息"剪成"承认存有敏感政府信息"；或删去时间限定。
+
 ## 使用规则
 
 1. 每单元上片须同时携带：出处字幕（日期/场合/页或时间码）、限定词原文、至少一条反证。
-2. 结尾悬问清单：T03 三窗口、T06 律师冲突、T04 访问例外、T10 保证权重、T038 调查未结。
+2. 结尾悬问清单：T03 三窗口、T06 律师冲突、T04 访问例外、T10 保证权重、T14 清单时序、T15 募款请求人、T16"最高层"是谁、T038 调查未结。
 3. 奥本海默仅作结构性对照（程序/公众信任/科学家—国家关系），不等同安全许可程序、职务变动或历史结果；1954≠1959≠1963≠2022。
