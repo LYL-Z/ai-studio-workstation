@@ -1,0 +1,10 @@
+{
+  "task_id": "jh-r01-03-rc3",
+  "agent_id": "doubao-work",
+  "claimed_at": 1796559098.9963274,
+  "expires_at": 1796573498.9963274,
+  "scope": [
+    "projects/jensen-huang/R01/03-doubao-personal"
+  ],
+  "status": "in_progress"
+}
