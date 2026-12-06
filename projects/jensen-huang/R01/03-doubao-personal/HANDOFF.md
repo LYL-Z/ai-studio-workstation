@@ -1,7 +1,7 @@
 # HANDOFF — R01 / 03-doubao-personal
 
 更新时间：2026-12-06  
-当前阶段：**P1–P5 已完成；RC3 原件恢复完成，GitHub 主提交待执行。**
+当前阶段：**P1–P5、RC3 原件恢复、成果同步与 GitHub 归档均已完成。**
 
 ## 1. 当前交付物
 
@@ -18,7 +18,7 @@
 | `BIOGRAPHICAL-TENSIONS.md` | P5人物复杂性与矛盾研究 | 完成 |
 | `ARCHIVAL-LEADS.csv` | **29条**线索；更新A14/A21/A25/A26，新增A28/A29 | Canvas已更新 |
 | `RECOVERED-PRIMARY-SOURCES.md` | 员工信、253页宣誓访谈、9份S-1链扫描的证据链与限制 | 新增 |
-| `GITHUB-SUBMISSION.md` | GitHub范围、排除项、扫描和远端核验记录 | 主提交后更新 |
+| `GITHUB-SUBMISSION.md` | GitHub范围、排除项、扫描、commit和远端核验记录 | 已完成 |
 | `MANIFEST.sha256` | RC3本地证据集哈希；两个打开CSV使用同内容快照 | 重建并验证 |
 
 ## 2. RC3 恢复结果
@@ -93,6 +93,9 @@ RC3新增：
 - 提交RC3研究文本、CSV、脚本和结果JSON；排除参考片、抽帧、截图、凭证、虚拟环境、缓存、备份和其他Agent文件。
 - 第三方二进制原件保留本地，以官方URL和SHA-256登记；不使用文本字段伪造二进制上传。
 - 具体文件范围、扫描和commit记录见`GITHUB-SUBMISSION.md`。
+- 主提交链：`9d33c187`（脚本）→ `c68096eb`（证据JSON）→ `1d89779f`（研究文档）→ `a7fa0935`（表格）→ `d92dc98d`（档案线索与MANIFEST）。
+- 已回读确认50条quotes、29条archival leads及恢复报告全文；本地敏感信息扫描PASS。GitHub Advanced Security未启用，没有虚构远端扫描通过。
+- 收尾提交包含最终提交记录、扫描结果、MANIFEST及`status=done`的认领释放。
 
 ## 6. 打开CSV与GitHub快照
 

@@ -31,9 +31,27 @@
 - 个人声明 PDF：1 页，14,223 bytes，SHA-256 `0E95AD6C4830A897B3BC6C00D81D9F342B580CA9B0CAFD01518290987E6A0C69`。
 - 宣誓访谈 PDF：253 页，26,953,608 bytes，SHA-256 `2AC3B229D369875E938B4E3CED074E36AD006CFCE8083C8B6E0E7A4A83930818`。
 - Sega：9 份 NVIDIA S-1 链文件扫描完成；只恢复投资者权利协议，开发合同和付款凭证仍缺失。
-- 提交前本地敏感信息扫描：`notes/submission-secret-scan.json`。
-- 远端提交、回读和最终 commit SHA：待主提交完成后写入本文件并二次提交。
+- 提交前本地敏感信息扫描：`notes/submission-secret-scan.json`，21 个文件、0 findings、PASS。
+- GitHub Advanced Security 在该仓库未启用；Remote secret scanning 因此没有形成有效扫描结果，不能写成 GitHub 侧扫描通过。
+
+## 远端提交与回读
+
+| 内容 | Commit |
+|---|---|
+| 任务认领 | `841cf305b3a220c08d63fe28135eee09a1131b4a` |
+| RC3 复现脚本 | `9d33c1875b0be4cd59a677c7525630640cda56cd` |
+| 写入载荷与证据结果 JSON | `c68096eb933a1293ac0dd111a9ebb369c886f9c2` |
+| 研究文档与交接文件 | `1d89779fec0867df4a2baa052570e7f456e47604` |
+| 来源、主张和引语表 | `a7fa0935c73e2653c512a948b400f6a887576cf1` |
+| 档案线索与 MANIFEST | `d92dc98d267012746f3f89909cccc5f44e605ae7` |
+
+主提交后已回读确认：
+
+- `quotes.csv`：Q001–Q050 连续，50 条；远端 blob SHA `e2a4febbb94331952bae01501ce7f09d59dbbadf`。
+- `ARCHIVAL-LEADS.csv`：A01–A29 连续，29 条；远端 blob SHA `acb31623c93eaf8534de5c9ef9877a984ee75bd4`。
+- `RECOVERED-PRIMARY-SOURCES.md`：恢复链、页码、哈希和限制完整；远端 blob SHA `9b4ca53e387093df04cef92de1ae344d4f5c18bf`。
+- 收尾提交同时写入本文件、最终 HANDOFF、扫描结果、重建的 MANIFEST 和 `status=done` 的认领文件；该提交自身 SHA 以最终 `master` 回读为准，不在文件内自引用。
 
 ## 状态
 
-`PENDING_MAIN_PUSH`
+`COMPLETE`
