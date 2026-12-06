@@ -1,135 +1,129 @@
 # HANDOFF — R01 / 03-doubao-personal
 
 更新时间：2026-12-06  
-当前阶段：**P1–P5 全部完成；RC2 已结项。**
+当前阶段：**P1–P5 已完成；RC3 原件恢复完成，GitHub 主提交待执行。**
 
-## 1. 交付物
-
-| 文件 | 内容 | 状态 |
-|---|---|---|
-| `JENSEN-FACTBOOK.md` | 人生事实链、原话定位、冲突、2026 治理文件、导演截图审查、版权风险 | 完成 |
-| `life_timeline.csv` | 31 个节点，含两条 BLOCKED 听证线索 | 完成 |
-| `source_index.csv` | 30 个来源/输入，含本地路径、URL、用途与限制 | 完成 |
-| `claim_ledger.csv` | 34 条主张，含支持、反证、定位、owner、created/modified UTC | 完成 |
-| `MANIFEST.sha256` | 本目录研究文件哈希；排除虚拟环境与包缓存 | 生成后校验 |
-| `TASK-R01-03.md` | 用户任务书原样保存 | 输入，不是事实证据 |
-| `sources/chm-oral-history/` | CHM PDF、目录 HTML、YouTube 页面、caption 响应与文字提取 | 一手档案/派生物分开 |
-| `notes/` | 可复现的表格生成、CHM 资产解析、caption 检查脚本 | 研究工具 |
-
-## RC2：P2–P5 新增交付
+## 1. 当前交付物
 
 | 文件 | 内容 | 状态 |
 |---|---|---|
-| `TECHNOLOGY-HISTORY.md` | 共同创业、NV1/RIVA、GPU、CUDA、AlexNet、DGX、AI基础设施；强调选择、团队、失败和不确定性 | 完成 |
-| `quotes.csv` | 44条候选原话；含说话日期、主题年代、原文、译文、语境、URL、定位、类型和互文组 | 完成 |
-| `UNVERIFIED-QUOTES.md` | 未证实网络名言、缺失的2026辞职原话、BLOCKED听证问答及禁用规则 | 完成 |
-| `sources/rc2/alexnet-2012.pdf` | NeurIPS原文，1,418,820 bytes；SHA-256 `90137160C57217953D5F61857E64CA58E85F06E1B13B4F475C918B1B582B9771` | 已保存 |
-| `sources/rc2/alexnet-2012-selected.txt` | 仅提取含GPU/训练细节的4页，不重读整篇 | 已保存 |
-| `notes/build_rc2_quotes.py` | 生成quotes.csv，并对24条CHM引文做本地PDF逐段匹配 | 校验通过 |
-| `notes/fetch_rc2_documents.py` | 定向取得AlexNet与2026声明，记录HTTP状态和哈希 | 可复现 |
-| `SCENE-EVIDENCE-CARDS.md` | 18张候选场景；逐张列事实、选择、证据、可见/可听内容、原始媒体和虚构禁区 | 完成 |
-| `BIOGRAPHICAL-TENSIONS.md` | 12组人物张力、6组关系、物件意象和开放问题；不是成功学或正式剧本 | 完成 |
-| `ARCHIVAL-LEADS.csv` | 27条原始媒体/档案线索；含场景映射、访问状态、权利状态、下一步和核验说明 | 完成 |
-| `notes/build_rc2_archival_leads.py` | 生成并校验27条档案线索 | 校验通过 |
+| `JENSEN-FACTBOOK.md` | P1 人生事实链、冲突与2026治理文件 | 保持原成果 |
+| `life_timeline.csv` | 31个节点；原两条任务书听证线索仍为BLOCKED | 保持原成果 |
+| `source_index.csv` | **33项**来源：原30项 + RC3-S01–S03 | 已更新 |
+| `claim_ledger.csv` | **39条**主张：原34条 + C035–C039 | 已更新 |
+| `TECHNOLOGY-HISTORY.md` | P2技术史；强调团队、选择、失败和不确定性 | 完成 |
+| `quotes.csv` | **50条**候选原话；新增Q045–Q050 | Canvas已更新 |
+| `UNVERIFIED-QUOTES.md` | 个人声明改为已恢复；区分实际联合访谈与仍404任务标题 | 已更新 |
+| `SCENE-EVIDENCE-CARDS.md` | **19张**场景卡；新增SC-19联合宣誓访谈 | 已更新 |
+| `BIOGRAPHICAL-TENSIONS.md` | P5人物复杂性与矛盾研究 | 完成 |
+| `ARCHIVAL-LEADS.csv` | **29条**线索；更新A14/A21/A25/A26，新增A28/A29 | Canvas已更新 |
+| `RECOVERED-PRIMARY-SOURCES.md` | 员工信、253页宣誓访谈、9份S-1链扫描的证据链与限制 | 新增 |
+| `GITHUB-SUBMISSION.md` | GitHub范围、排除项、扫描和远端核验记录 | 主提交后更新 |
+| `MANIFEST.sha256` | RC3本地证据集哈希；两个打开CSV使用同内容快照 | 重建并验证 |
 
-P4/P5 已生成，未改动当前打开的 `quotes.csv`。原P1的AMD年份、Oneida地点等冲突未改动；参考片哈希冲突按RC2要求留给Grok统一复核，本轮未重复检查。
+## 2. RC3 恢复结果
 
-### RC2 可测消耗（P2–P5 总计）
+### 2.1 个人声明：已恢复
 
-- 新增外部检索/文档请求 **9次**：5次web_fetch、2次general_search、2次定向HTTP文档请求；P4/P5 全部复用已核证据，新增外部请求 **0次**。
-- 两次general_search均无结果；DGX旧slug跳到归档，未继续扫站。
-- 新下载原始PDF **1份**（AlexNet，约1.42MB）；只读取4个相关页面。
-- 既有访谈全文重读 **0次**；CHM仅做本地精确文本匹配。
-- GPU生成 **0次**；付费API/付费内容 **0次**；Git push/删除 **0次**。
-- 当前环境没有账户点数或token计费读取接口，**不能报告伪造的点数**；以上为本轮可审计的实际消耗。
+- NVIDIA官方HTML：<https://nvidianews.nvidia.com/news/a-message-to-our-company>
+- 官方PDF：<https://nvidianews.nvidia.com/_gallery/download_pdf/6af0e34b3d63329de545324b/>
+- 本地：`sources/recovery/personal-statement/nvidia-a-message-to-our-company.pdf`
+- 1页，14,223 bytes；SHA-256 `0E95AD6C4830A897B3BC6C00D81D9F342B580CA9B0CAFD01518290987E6A0C69`。
+- 类型是发给员工的书面邮件，不是现场原声或辞职公告。
+- 旧Bloomberg链接404不再是唯一入口；HTML canonical错指董事会声明页的异常已登记。
+- Q045–Q048已核验：道歉、承担责任、配合调查、家属隐私边界。
 
-2026个人声明Bloomberg PDF直接请求404，已标BLOCKED；SEC辞任公告没有Jensen个人引语，不能补写。
+### 2.2 宣誓访谈：已恢复实际联合访谈
 
-## 2. 实际运行环境
+- 众议院2026-12-04官方发布页：<https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview>
+- 官网链接Scribd `1104073157`：<https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted>
+- 同ID PDF：<https://prod-i.a.dj.com/public/resources/documents/1104073157-Jensen-Huang-Full-Transcribed-Interview-Redacted.pdf>
+- 本地：`sources/recovery/house-interview/jensen-huang-full-transcribed-interview-redacted.pdf`
+- 253页，26,953,608 bytes；SHA-256 `2AC3B229D369875E938B4E3CED074E36AD006CFCE8083C8B6E0E7A4A83930818`。
+- 访谈日期为2026-12-01；首页载明两个委员会、地点、8:59 a.m.及出席者。
+- PDF部分页面只有图像；p.17/p.19已视觉核字。`.full.txt`仅是派生文本层，不替代PDF。
+- 第253页证书栏空白；不得声称取得签署完成的认证证书。
+- 新闻稿部分高亮页码与当前PDF不一致；所有引语按PDF实际页码。
+- Q049：p.17 “I see reports of it… And I’m not denying it.” 必须连同提问与限定使用。
+- Q050：p.19 “I guess so. Yes, sir.” 必须与“the buck stops with you”提问同段使用。
 
-- 当前执行端是**豆包工作 MainAgent**，不是任务书指定的“豆包个人端”；本次由用户直接把同一任务交给当前会话执行。
-- 不虚构底层模型名或版本；未声称实际运行 Kimi K3。
-- 未启动子 Agent；未使用 GPU；未调用付费生成服务。
-- 所有研究产出只写入 `D:\AI-Studio\projects\jensen-huang\R01\03-doubao-personal\`。
-- 检查时磁盘：C 盘约 14.1 GB 可用，D 盘约 252.4 GB 可用；没有向 C 盘搬运参考片。
-- 为读取官方 PDF，在本目录 `.venv` 安装锁定的 `PyMuPDF==1.28.0`，uv 缓存也在本目录；未改系统 Python 或其他 Agent 环境。
-- 未推送、未删除、未修改 GitHub 仓库；仅做公开 API、LFS 指针 GET 与媒体 HEAD 检查。
+### 2.3 仍未解决的任务书听证入口
 
-## 3. 核心证据状态
+- Senate任务URL仍404，没有取得对应正式逐字稿。
+- House “Engine of Empire”任务URL仍404，没有取得该标题正式逐字稿。
+- 上述两个BLOCKED条目不由12月1日联合访谈替代，不虚构议员问答。
+- CRS IF13460仍受robots限制，未绕过。
 
-### 已闭环
+### 2.4 Sega：部分原始证据恢复
 
-- CHM `102809034` 为 16 页官方口述史 PDF，`102809035` 为视频对象；PDF 已保存并提取全文。
-- Stanford GSB 2024 有完整文字稿；OSU 2013、OSU 2022、Oneida、NPR 2012、CBS 2024 更正版均已读取。
-- 1993 共同创业、NV1 路线错误、Sega 转折、RIVA 128、CUDA、AlexNet 作者归属、DGX-1 交付均建立了来源链。
-- 2026-11-08 调查、11-11 辞任、11-22 复职、12-04 NT 10-Q 均回到董事会/SEC 原文。
+- 已扫描NVIDIA全部9份S-1/S-1A/S-1MEF。
+- 只有1998-03-06原始S-1与1998-11-20修订各出现4次Sega，全部属于1997-08-19 Second Amended and Restated Investors’ Rights Agreement。
+- 原件支持Sega的投资者关系、财务信息权、检查权、签字栏和地址。
+- 没有取得NV2/Dreamcast开发合同、终止协议、付款凭证或金额；3dfx—Sega合同属于另一家公司，已排除。
+- 金额冲突继续保留；“当前SEC链未发现”不等于文件从不存在。后续应向NVIDIA/Sega档案请求具体开发、终止、付款和董事会批准记录。
 
-### 仍有冲突
+## 3. 保留的冲突与边界
 
-- AMD 起始年：当前 NVIDIA 页面为 1984，2019 10-K 为 1983。
-- Oneida 县名：CHM PDF 为 Clark County，NPR/校方支持 Clay County。
-- Sega 付款金额与合同日期：没有原件，不写具体金额。
-- 参考片任务书哈希：与本地和公开 LFS 指针均不一致；RC2 已移交 Grok 统一复核，本 Agent 不再重复检查。
+- AMD起始年：1983/1984两说继续保留。
+- Oneida地点：Clark County/Clay County冲突继续保留。
+- Sega金额：不写死500万/700万美元；投资者协议不能冒充开发合同。
+- 参考片哈希：继续交给Grok统一复核，本任务不重复检查。
+- 董事会、Jensen本人、委员会和提问者的表述各自归类；任何一方表述都不自动成为独立司法结论。
+- 公开可下载不等于商业成片可自由使用；原件权利状态见`ARCHIVAL-LEADS.csv`。
 
-### BLOCKED
+## 4. 可复现脚本与消耗
 
-- Senate 听证 URL：自动抓取失败，直接请求 404。
-- House 听证 URL：自动抓取失败，直接请求 404。
-- CRS IF13460：robots.txt 禁止自动访问，未绕过。
-- 上述条目已在 `life_timeline.csv` 和 `claim_ledger.csv` 标 BLOCKED；**不得进入自动分镜或虚构问答。**
+RC3新增：
 
-## 4. 公开版权风险 — 需用户立即处理
+- `notes/recover_primary_sources.py`：官方HTML与首批SEC文件。
+- `notes/download_recovered_pdfs.py`：两份PDF下载、页数验证、全文文本层与定向页提取。
+- `notes/analyze_house_transcript.py`：访谈关键词页码索引。
+- `notes/scan_all_nvidia_s1.py`：9份S-1链文件定向扫描。
+- `notes/append_rc3_evidence.py`：新增3来源与5主张，先在`backups/`保留回滚快照。
+- `notes/build_rc3_snapshot.py`：不覆盖打开CSV，生成同内容GitHub快照并重建/验证MANIFEST。
 
-`LYL-Z/ai-studio-workstation` 为 public。`imports/奥本海默/` 中两条 Git LFS 指针公开可见，且对应 `media.githubusercontent.com` 媒体 HEAD 均返回 HTTP 200 和完整字节数，说明媒体端点可公开访问。
+本轮取得新PDF 2份；Sega扫描复用本地文件并对缺失修订做定向下载。没有重读CHM或AlexNet全文，没有GPU生成、付费API或付费内容。当前环境没有账户点数/token计费读取接口，不报告虚构点数。
 
-本地抽帧仅用于内部审核，画面支持其为《奥本海默》电影片段。建议立即：
+## 5. GitHub 提交规则
 
-1. 将仓库转为私有，或移除公开仓库中的参考片指针与公开 LFS 对象；
-2. 检查 Git/LFS 历史及其他公开分支，确认没有继续暴露；
-3. 版权与肖像审核通过前，不把电影片段交付公网，不当作 Jensen 历史影像，不作为未来生成训练的默认输入。
+目标：`LYL-Z/ai-studio-workstation`，`master`，目录`projects/jensen-huang/R01/03-doubao-personal/`。
 
-本次未擅自执行上述仓库变更。
+- 远端已有WorkBuddy的P1–P5快照和Grok后续参考片提交；本任务只更新RC3范围，不修改参考片或其他Agent文件。
+- 任务认领：`.claims/jh-r01-03-rc3.json`，agent_id `doubao-work`。
+- 提交RC3研究文本、CSV、脚本和结果JSON；排除参考片、抽帧、截图、凭证、虚拟环境、缓存、备份和其他Agent文件。
+- 第三方二进制原件保留本地，以官方URL和SHA-256登记；不使用文本字段伪造二进制上传。
+- 具体文件范围、扫描和commit记录见`GITHUB-SUBMISSION.md`。
 
-## 5. 复现与校验
+## 6. 打开CSV与GitHub快照
 
-在本目录执行：
+`quotes.csv`和`ARCHIVAL-LEADS.csv`通过各自Canvas token更新。打开期间遵守协作规则：不直接用Python覆盖真实文件，不通过lark-cli导出底层产物。
+
+GitHub使用本轮成功的写入载荷生成同内容快照：
+
+- quotes：原44条 + `notes/quotes_recovery_append.json` 的6条 = 50条；
+- archival leads：原27条 + `notes/archival_recovery_writes.json` 的定向更新与2条新增 = 29条。
+
+用户保存Canvas后，本地原路径才与最新快照一致。`build_rc3_snapshot.py`只对这两个文件使用staging覆盖哈希，其他MANIFEST条目均按本地实际文件计算。
+
+## 7. 验证命令
 
 ```powershell
-# 重建三张表（会刷新 created_utc/modified_utc；正式修改请先备份）
-py -3.12 notes\build_p1_tables.py
+# 追加RC3来源与主张（已执行；重复运行不会重复追加）
+py -3.12 notes\append_rc3_evidence.py
 
-# 提取 CHM PDF 文本（使用本目录隔离环境）
-.\.venv\Scripts\python.exe `
-  "C:\Users\Lenovo\AppData\Local\DoubaoWork\User Data\Profile 2\.doubaowork\agent_mode\workspace\.skills\pdf\scripts\extract_pdf_text.py" `
-  sources\chm-oral-history\102809034-05-01.src.pdf `
-  sources\chm-oral-history\102809034-transcript.txt
+# 重建两个打开CSV的GitHub快照并验证MANIFEST
+py -3.12 notes\build_rc3_snapshot.py
 
-# 校验清单（PowerShell）
-$bad = @()
-Get-Content MANIFEST.sha256 | ForEach-Object {
-  if ($_ -match '^([0-9A-Fa-f]{64})  (.+)$') {
-    $expected = $Matches[1].ToUpper()
-    $path = $Matches[2] -replace '/', '\'
-    if (-not (Test-Path -LiteralPath $path)) { $bad += "MISSING $path" }
-    elseif ((Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash -ne $expected) { $bad += "HASH $path" }
-  }
-}
-if ($bad.Count) { $bad; exit 1 } else { 'MANIFEST OK' }
+# 单独复核MANIFEST
+py -3.12 notes\build_rc3_snapshot.py --verify
 ```
 
-表格校验结果：30 sources / 31 timeline / 34 claims；三张表主键唯一，CSV 可由 Python `csv.DictReader` 正常解析。
+最终验收目标：50 quotes / 29 archival leads / 33 sources / 39 claims；个人PDF 1页、访谈PDF 253页；9份S-1扫描记录完整；MANIFEST SNAPSHOT OK；GitHub远端回读一致。
 
-## 6. 后续 owner 注意事项
+## 8. 后续 owner
 
-- 修改 `claim_ledger.csv` 时必须更新 `modified_utc` 与 `owner`，新增反证不得删除旧来源。
-- `sources/chm-oral-history/102809034-05-01.src.pdf` 是原始保存文件；`102809034-transcript.txt` 是派生文本，二者不可混称。
-- `sources/reference-check/` 的两张抽帧只用于内部版权审核，不属于可公开素材。
-- 九张导演截图只能提供结构和检索线索；任何事实句必须回到 source_id。
-- P2/P3/P4/P5 可并行，但都不得把 BLOCKED 行改写成 VERIFIED，除非补入可定位的正式来源。
-
-## 7. 建议接续顺序
-
-1. 先处理公开参考片暴露，再继续任何公开发布。
-2. 03 技术链与 02 听证组共享各自 source_id，避免重复下载。
-3. 听证正式逐字稿到位前，P4 只制作 1963–2024 档案线，不生成 2026 问答镜头。
-4. P5 从 `life_timeline.csv` 读取事件，不从导演截图反向生成“事实”。
+1. 用户保存两个打开的Canvas CSV，使本地文件与GitHub快照同步。
+2. 若继续追Senate或“Engine of Empire”，必须找到对应官方记录，不得拿SC-19替代。
+3. Sega下一步是公司/法律档案请求，不再无边界重复扫SEC。
+4. 公开参考片风险仍按原HANDOFF建议处理；本任务没有执行仓库可见性、删除或LFS变更。
+5. 任何新引语必须回到官方PDF实际页面；图像页视觉核验，不能用空文本层推断整页删节。

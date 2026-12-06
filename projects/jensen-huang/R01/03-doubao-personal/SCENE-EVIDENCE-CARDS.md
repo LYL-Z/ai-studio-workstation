@@ -1,7 +1,7 @@
-# SCENE-EVIDENCE-CARDS — JH-R01-03-RC2 / P4
+# SCENE-EVIDENCE-CARDS — JH-R01-03-RC2 + RC3 / P4
 
 日期：2026-12-06  
-数量：**18 张候选场景证据卡**。这些是研究素材，不是已经写好的分镜。
+数量：**19 张候选场景证据卡**。这些是研究素材，不是已经写好的分镜。
 
 类型：
 - `ARCHIVAL_AV`：存在可申请的原始音视频。
@@ -87,10 +87,10 @@
 
 - **真实发生了什么**：Jensen 回忆 NV1/NV2 危机期间，公司需要结束既有路线，同时请求 Sega 在合同解除后继续提供资金支持；他认为没有 Sega 的帮助，NVIDIA 不会存在。
 - **人物选择**：先选正确技术方向，再面对合同和现金后果；以 CEO 身份坦诚求助。
-- **历史证据**：[CHM S01, pp.10–11](https://www.computerhistory.org/collections/catalog/102809034)。
-- **观众可见/可听**：合同、路线图、现金流表的象征性重演；可使用 CHM 中 “Let's get on the right path” 等真实短句。
-- **原始媒体**：CHM 视频；Sega 合同、付款凭证和双方通信尚未取得。
-- **类型/禁区**：`RECONSTRUCTION`。不得写死 500 万/700 万美元，不得虚构合同条款；Sega CEO 姓名在 CHM 转写为 “Irmajiri”，保留待核，不自行替换。
+- **历史证据**：[CHM S01, pp.10–11](https://www.computerhistory.org/collections/catalog/102809034)；[NVIDIA 1998 S-1 / Exhibit 4.3](https://www.sec.gov/Archives/edgar/data/1045810/000101287098000618/0001012870-98-000618.txt) 只补充证明 Sega 的投资者关系、财务信息权与检查权。
+- **观众可见/可听**：投资者权利协议真实页面、路线图和现金流表的明确重演；可使用 CHM 中 “Let's get on the right path” 等真实短句。
+- **原始媒体**：CHM 视频；已恢复 1997-08-19 投资者权利协议。全部 9 份 S-1 链文件扫描后，Sega 开发/终止合同、付款凭证和双方通信仍未取得。
+- **类型/禁区**：`RECONSTRUCTION + DOCUMENT_ONLY`。不得把投资者协议冒充开发合同，不得写死 500 万/700 万美元或虚构合同条款；Sega CEO 姓名在 CHM 转写为 “Irmajiri”，保留待核，不自行替换。
 
 ## SC-10｜Ikos 仿真器与 RIVA 128 的工程反转
 
@@ -148,12 +148,12 @@
 
 ## SC-16｜2026-11-08 至 11-12：调查与 CEO 交接文件
 
-- **真实发生了什么**：董事会 11 月 8 日宣布独立调查；11 月 11 日接受 Jensen 辞任；11 月 12 日 CEO transition 新闻稿公布临时安排与相关人事表述。
-- **人物选择**：可核的是董事会接受辞任、临时 CEO 接任及公开表述；Jensen 当时个人辞职声明仍未取得。
-- **历史证据**：[董事会声明](https://investor.nvidia.com/news/press-release-details/2026/Statement-from-NVIDIA-Board-of-Directors/default.aspx)、[辞任 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)、[CEO transition exhibit](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm)。
-- **观众可见/可听**：带日期的公告、8-K、Exhibit 99.1、文件签署/发布时间的图形化呈现。
-- **原始媒体**：SEC 与投资者关系页面；Bloomberg 个人声明链接 404。
-- **类型/禁区**：`DOCUMENT_ONLY`。不得重演董事会争论、虚构辞职信、把 Kress/Jones 的话放到 Jensen 口中，或宣称调查已经结案。
+- **真实发生了什么**：董事会 11 月 8 日宣布独立调查；Jensen 同日向员工发出书面邮件，表达道歉、承担责任、配合调查及家属隐私请求；11 月 11 日董事会接受辞任；11 月 12 日 CEO transition 新闻稿公布临时安排。
+- **人物选择**：可核的是书面道歉与配合调查承诺、董事会接受辞任及临时 CEO 接任；不能从公开文本推断秘密心理。
+- **历史证据**：[NVIDIA 官方员工信](https://nvidianews.nvidia.com/news/a-message-to-our-company)、[董事会声明](https://investor.nvidia.com/news/press-release-details/2026/Statement-from-NVIDIA-Board-of-Directors/default.aspx)、[辞任 8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)、[CEO transition exhibit](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm)。
+- **观众可见/可听**：员工信官方 PDF、带日期的公告、8-K、Exhibit 99.1；只能标示“书面邮件”，不能伪造现场朗读音频。
+- **原始媒体**：NVIDIA 官方 HTML 与 1 页 PDF 已保存；旧 Bloomberg 链接 404 已被官方来源取代。HTML canonical 错指董事会声明页，作为档案异常保留。
+- **类型/禁区**：`DOCUMENT_ONLY`。不得重演董事会争论、把员工信称作辞职公告、把 Kress/Jones 的话放到 Jensen 口中，或宣称调查已经结案。
 
 ## SC-17｜2026-11-23：复职书面声明
 
@@ -170,8 +170,17 @@
 - **人物选择**：公开文件可支持的是公司披露与继续复核，不可推断 Jensen 的秘密动机或个人违法。
 - **历史证据**：[NT 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)。
 - **观众可见/可听**：NT 10-Q 关键段落、内部控制与出口管制复核的关系图、披露时间线。
-- **原始媒体**：SEC 原始文件；后续正式 10-Q、审计委员会报告和听证逐字稿仍需追踪。
+- **原始媒体**：SEC 原始文件；后续正式 10-Q与审计委员会报告仍需追踪。12月1日联合宣誓访谈逐字稿已恢复，见 SC-19。
 - **类型/禁区**：`DOCUMENT_ONLY`。不得虚构交易记录、董事会争吵、监管机关结论或“财报已经造假/完全没有问题”的两极判断。
+
+## SC-19｜2026-12-01：联合宣誓访谈的文件化呈现
+
+- **真实发生了什么**：Jensen 在众议院外交事务委员会与 Select Committee on the CCP 联合访谈中宣誓作答；委员会于 12 月 4 日发布 253 页删节逐字稿。
+- **人物选择**：可核的是回答问题、表示看到相关报道且不否认，以及在“最终责任由你承担”的提问后作答；不能替人物补写沉默、心理或私人对白。
+- **历史证据**：[众议院官方发布页](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview) → [Scribd 正式托管件](https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted)；本地 PDF 253 页，SHA-256 `2AC3B229D369875E938B4E3CED074E36AD006CFCE8083C8B6E0E7A4A83930818`。
+- **观众可见/可听**：逐字稿首页、房间与时间信息、PDF p.17 和 p.19 的问答页面；只能标示“宣誓访谈逐字稿”，没有原始音视频就不能配成现场原声。
+- **原始媒体**：委员会链接的 Scribd 文档及同 ID PDF。部分页面只有图像，第17、19页已视觉核字；第253页证书栏空白。新闻稿高亮页码与当前 PDF 存在差异。
+- **类型/禁区**：`DOCUMENT_ONLY`。不得把该访谈冒充仍404的 Senate 或 “Engine of Empire” 任务标题；不得把“I'm not denying it”升级成承认全部指控，不得伪造议员问答或签署完成的认证证书。
 
 ---
 
