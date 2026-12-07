@@ -1,0 +1,44 @@
+[
+  {
+    "id": "opening-window",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_window_start": 4292.0,
+    "duration": 38.0,
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\audio-selections\\expanded-verification\\opening-window.wav"
+  },
+  {
+    "id": "early-window",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_window_start": 1718.0,
+    "duration": 36.0,
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\audio-selections\\expanded-verification\\early-window.wav"
+  },
+  {
+    "id": "policy-window",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_window_start": 1833.0,
+    "duration": 26.0,
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\audio-selections\\expanded-verification\\policy-window.wav"
+  },
+  {
+    "id": "reflection-window",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_window_start": 2076.0,
+    "duration": 30.0,
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\audio-selections\\expanded-verification\\reflection-window.wav"
+  },
+  {
+    "id": "final-truth-window",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_window_start": 11928.0,
+    "duration": 52.0,
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\audio-selections\\expanded-verification\\final-truth-window.wav"
+  },
+  {
+    "id": "final-rules-window",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_window_start": 12096.0,
+    "duration": 40.0,
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\audio-selections\\expanded-verification\\final-rules-window.wav"
+  }
+]

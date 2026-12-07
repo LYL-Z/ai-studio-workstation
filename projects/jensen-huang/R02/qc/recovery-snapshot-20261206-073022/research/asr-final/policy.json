@@ -1,0 +1,138 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\policy.wav",
+  "model": "D:\\AI-Studio\\models\\faster-whisper\\base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 9.95,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.06,
+      "text": " The U.S. government sets policy and NVIDIA's responsibility is to comply fully.",
+      "avg_logprob": -0.36405809994401606,
+      "no_speech_prob": 0.015268254093825817,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.36,
+          "word": " The",
+          "probability": 0.7311491966247559
+        },
+        {
+          "start": 0.36,
+          "end": 0.54,
+          "word": " U",
+          "probability": 0.5968158841133118
+        },
+        {
+          "start": 0.54,
+          "end": 0.7,
+          "word": ".S.",
+          "probability": 0.997532457113266
+        },
+        {
+          "start": 0.7,
+          "end": 1.04,
+          "word": " government",
+          "probability": 0.8939412832260132
+        },
+        {
+          "start": 1.04,
+          "end": 1.54,
+          "word": " sets",
+          "probability": 0.9687141180038452
+        },
+        {
+          "start": 1.54,
+          "end": 2.08,
+          "word": " policy",
+          "probability": 0.9956557750701904
+        },
+        {
+          "start": 2.08,
+          "end": 3.48,
+          "word": " and",
+          "probability": 0.19406139850616455
+        },
+        {
+          "start": 3.48,
+          "end": 3.94,
+          "word": " NVIDIA's",
+          "probability": 0.7100811898708344
+        },
+        {
+          "start": 3.94,
+          "end": 4.5,
+          "word": " responsibility",
+          "probability": 0.9934144020080566
+        },
+        {
+          "start": 4.5,
+          "end": 5.1,
+          "word": " is",
+          "probability": 0.9955701231956482
+        },
+        {
+          "start": 5.1,
+          "end": 5.22,
+          "word": " to",
+          "probability": 0.9984958171844482
+        },
+        {
+          "start": 5.22,
+          "end": 5.48,
+          "word": " comply",
+          "probability": 0.9979002475738525
+        },
+        {
+          "start": 5.48,
+          "end": 6.06,
+          "word": " fully.",
+          "probability": 0.9979687333106995
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.36,
+      "end": 9.66,
+      "text": " America's national security comes first.",
+      "avg_logprob": -0.36405809994401606,
+      "no_speech_prob": 0.015268254093825817,
+      "words": [
+        {
+          "start": 7.36,
+          "end": 8.08,
+          "word": " America's",
+          "probability": 0.9870809018611908
+        },
+        {
+          "start": 8.08,
+          "end": 8.26,
+          "word": " national",
+          "probability": 0.8999953269958496
+        },
+        {
+          "start": 8.26,
+          "end": 8.76,
+          "word": " security",
+          "probability": 0.9993078708648682
+        },
+        {
+          "start": 8.76,
+          "end": 9.42,
+          "word": " comes",
+          "probability": 0.9938422441482544
+        },
+        {
+          "start": 9.42,
+          "end": 9.66,
+          "word": " first.",
+          "probability": 0.9977960586547852
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 0.5638875961303711
+}

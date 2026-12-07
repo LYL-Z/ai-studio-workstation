@@ -1,0 +1,146 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-parents.wav",
+  "model": "D:\\AI-Studio\\models\\faster-whisper\\base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 5.8,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 5.54,
+      "text": " My parents sent me to the United States when I was nine years old because they believed in the American dream",
+      "avg_logprob": -0.16488252021372318,
+      "no_speech_prob": 0.0160039234906435,
+      "words": [
+        {
+          "start": 0.24,
+          "end": 0.72,
+          "word": " My",
+          "probability": 0.8487509489059448
+        },
+        {
+          "start": 0.72,
+          "end": 1.04,
+          "word": " parents",
+          "probability": 0.9938363432884216
+        },
+        {
+          "start": 1.04,
+          "end": 1.28,
+          "word": " sent",
+          "probability": 0.9972676038742065
+        },
+        {
+          "start": 1.28,
+          "end": 1.48,
+          "word": " me",
+          "probability": 0.9940371513366699
+        },
+        {
+          "start": 1.48,
+          "end": 1.62,
+          "word": " to",
+          "probability": 0.9745165109634399
+        },
+        {
+          "start": 1.62,
+          "end": 1.74,
+          "word": " the",
+          "probability": 0.6065894365310669
+        },
+        {
+          "start": 1.74,
+          "end": 1.82,
+          "word": " United",
+          "probability": 0.9492719769477844
+        },
+        {
+          "start": 1.82,
+          "end": 2.16,
+          "word": " States",
+          "probability": 0.9991087317466736
+        },
+        {
+          "start": 2.16,
+          "end": 2.34,
+          "word": " when",
+          "probability": 0.9824460744857788
+        },
+        {
+          "start": 2.34,
+          "end": 2.42,
+          "word": " I",
+          "probability": 0.9928315877914429
+        },
+        {
+          "start": 2.42,
+          "end": 2.54,
+          "word": " was",
+          "probability": 0.9994737505912781
+        },
+        {
+          "start": 2.54,
+          "end": 2.68,
+          "word": " nine",
+          "probability": 0.8268742561340332
+        },
+        {
+          "start": 2.68,
+          "end": 2.92,
+          "word": " years",
+          "probability": 0.9844681620597839
+        },
+        {
+          "start": 2.92,
+          "end": 3.22,
+          "word": " old",
+          "probability": 0.9954215884208679
+        },
+        {
+          "start": 3.22,
+          "end": 3.98,
+          "word": " because",
+          "probability": 0.6983402371406555
+        },
+        {
+          "start": 3.98,
+          "end": 4.26,
+          "word": " they",
+          "probability": 0.9983059167861938
+        },
+        {
+          "start": 4.26,
+          "end": 4.6,
+          "word": " believed",
+          "probability": 0.9972060322761536
+        },
+        {
+          "start": 4.6,
+          "end": 4.84,
+          "word": " in",
+          "probability": 0.9976656436920166
+        },
+        {
+          "start": 4.84,
+          "end": 4.94,
+          "word": " the",
+          "probability": 0.9971319437026978
+        },
+        {
+          "start": 4.94,
+          "end": 5.08,
+          "word": " American",
+          "probability": 0.9915939569473267
+        },
+        {
+          "start": 5.08,
+          "end": 5.54,
+          "word": " dream",
+          "probability": 0.7569041848182678
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 0.5357515811920166
+}

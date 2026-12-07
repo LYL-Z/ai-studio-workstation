@@ -1,0 +1,1052 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\audio-selections\\expanded-verification\\final-truth-window.wav",
+  "model": "D:\\AI-Studio\\models\\faster-whisper\\base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 52.0,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.42,
+      "text": " has no reason to believe that Jensen's return to NVIDIA",
+      "avg_logprob": -0.15129261869087554,
+      "no_speech_prob": 0.10654591023921967,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.36,
+          "word": " has",
+          "probability": 0.3398049473762512
+        },
+        {
+          "start": 0.36,
+          "end": 0.84,
+          "word": " no",
+          "probability": 0.9831631779670715
+        },
+        {
+          "start": 0.84,
+          "end": 1.18,
+          "word": " reason",
+          "probability": 0.9984323382377625
+        },
+        {
+          "start": 1.18,
+          "end": 1.36,
+          "word": " to",
+          "probability": 0.9979021549224854
+        },
+        {
+          "start": 1.36,
+          "end": 1.62,
+          "word": " believe",
+          "probability": 0.9943102598190308
+        },
+        {
+          "start": 1.62,
+          "end": 1.84,
+          "word": " that",
+          "probability": 0.9846009612083435
+        },
+        {
+          "start": 1.84,
+          "end": 2.4,
+          "word": " Jensen's",
+          "probability": 0.9743458926677704
+        },
+        {
+          "start": 2.4,
+          "end": 2.68,
+          "word": " return",
+          "probability": 0.992286205291748
+        },
+        {
+          "start": 2.68,
+          "end": 3.18,
+          "word": " to",
+          "probability": 0.9957142472267151
+        },
+        {
+          "start": 3.18,
+          "end": 3.42,
+          "word": " NVIDIA",
+          "probability": 0.558548092842102
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.98,
+      "end": 5.76,
+      "text": " poses any risk to national security,",
+      "avg_logprob": -0.15129261869087554,
+      "no_speech_prob": 0.10654591023921967,
+      "words": [
+        {
+          "start": 3.98,
+          "end": 4.26,
+          "word": " poses",
+          "probability": 0.9164206981658936
+        },
+        {
+          "start": 4.26,
+          "end": 4.6,
+          "word": " any",
+          "probability": 0.9959261417388916
+        },
+        {
+          "start": 4.6,
+          "end": 4.94,
+          "word": " risk",
+          "probability": 0.3306523859500885
+        },
+        {
+          "start": 4.94,
+          "end": 5.12,
+          "word": " to",
+          "probability": 0.9839838743209839
+        },
+        {
+          "start": 5.12,
+          "end": 5.3,
+          "word": " national",
+          "probability": 0.9502569437026978
+        },
+        {
+          "start": 5.3,
+          "end": 5.76,
+          "word": " security,",
+          "probability": 0.9995036125183105
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.36,
+      "end": 8.46,
+      "text": " the Attorney General of the United States has confirmed",
+      "avg_logprob": -0.15129261869087554,
+      "no_speech_prob": 0.10654591023921967,
+      "words": [
+        {
+          "start": 6.36,
+          "end": 6.46,
+          "word": " the",
+          "probability": 0.9787741303443909
+        },
+        {
+          "start": 6.46,
+          "end": 6.58,
+          "word": " Attorney",
+          "probability": 0.8609350919723511
+        },
+        {
+          "start": 6.58,
+          "end": 7.08,
+          "word": " General",
+          "probability": 0.9884336590766907
+        },
+        {
+          "start": 7.08,
+          "end": 7.24,
+          "word": " of",
+          "probability": 0.9884903430938721
+        },
+        {
+          "start": 7.24,
+          "end": 7.32,
+          "word": " the",
+          "probability": 0.9886294603347778
+        },
+        {
+          "start": 7.32,
+          "end": 7.56,
+          "word": " United",
+          "probability": 0.997192919254303
+        },
+        {
+          "start": 7.56,
+          "end": 7.9,
+          "word": " States",
+          "probability": 0.9991055130958557
+        },
+        {
+          "start": 7.9,
+          "end": 8.08,
+          "word": " has",
+          "probability": 0.9878629446029663
+        },
+        {
+          "start": 8.08,
+          "end": 8.46,
+          "word": " confirmed",
+          "probability": 0.993396520614624
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 9.1,
+      "end": 11.9,
+      "text": " that the U.S. government does not possess evidence",
+      "avg_logprob": -0.15129261869087554,
+      "no_speech_prob": 0.10654591023921967,
+      "words": [
+        {
+          "start": 9.1,
+          "end": 9.38,
+          "word": " that",
+          "probability": 0.9764333367347717
+        },
+        {
+          "start": 9.38,
+          "end": 9.52,
+          "word": " the",
+          "probability": 0.9950672388076782
+        },
+        {
+          "start": 9.52,
+          "end": 9.68,
+          "word": " U",
+          "probability": 0.648953914642334
+        },
+        {
+          "start": 9.68,
+          "end": 9.8,
+          "word": ".S.",
+          "probability": 0.992029219865799
+        },
+        {
+          "start": 9.8,
+          "end": 10.1,
+          "word": " government",
+          "probability": 0.9025785326957703
+        },
+        {
+          "start": 10.1,
+          "end": 10.62,
+          "word": " does",
+          "probability": 0.9956529140472412
+        },
+        {
+          "start": 10.62,
+          "end": 10.9,
+          "word": " not",
+          "probability": 0.9995997548103333
+        },
+        {
+          "start": 10.9,
+          "end": 11.4,
+          "word": " possess",
+          "probability": 0.9983084201812744
+        },
+        {
+          "start": 11.4,
+          "end": 11.9,
+          "word": " evidence",
+          "probability": 0.9967777132987976
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 11.9,
+      "end": 15.94,
+      "text": " that he has engaged in any unlawful conduct.",
+      "avg_logprob": -0.15129261869087554,
+      "no_speech_prob": 0.10654591023921967,
+      "words": [
+        {
+          "start": 11.9,
+          "end": 12.36,
+          "word": " that",
+          "probability": 0.9939085245132446
+        },
+        {
+          "start": 12.36,
+          "end": 12.5,
+          "word": " he",
+          "probability": 0.9993299245834351
+        },
+        {
+          "start": 12.5,
+          "end": 12.62,
+          "word": " has",
+          "probability": 0.9374340772628784
+        },
+        {
+          "start": 12.62,
+          "end": 13.0,
+          "word": " engaged",
+          "probability": 0.9986390471458435
+        },
+        {
+          "start": 13.0,
+          "end": 13.74,
+          "word": " in",
+          "probability": 0.997289776802063
+        },
+        {
+          "start": 13.74,
+          "end": 14.28,
+          "word": " any",
+          "probability": 0.9976820945739746
+        },
+        {
+          "start": 14.28,
+          "end": 14.9,
+          "word": " unlawful",
+          "probability": 0.9982403516769409
+        },
+        {
+          "start": 14.9,
+          "end": 15.94,
+          "word": " conduct.",
+          "probability": 0.9894647598266602
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 16.24,
+      "end": 19.14,
+      "text": " So it appears that the President of the United States",
+      "avg_logprob": -0.15129261869087554,
+      "no_speech_prob": 0.10654591023921967,
+      "words": [
+        {
+          "start": 16.24,
+          "end": 16.26,
+          "word": " So",
+          "probability": 0.9776415228843689
+        },
+        {
+          "start": 16.26,
+          "end": 16.44,
+          "word": " it",
+          "probability": 0.8382948040962219
+        },
+        {
+          "start": 16.44,
+          "end": 16.74,
+          "word": " appears",
+          "probability": 0.9987659454345703
+        },
+        {
+          "start": 16.74,
+          "end": 17.78,
+          "word": " that",
+          "probability": 0.9943692088127136
+        },
+        {
+          "start": 17.78,
+          "end": 17.92,
+          "word": " the",
+          "probability": 0.9168539047241211
+        },
+        {
+          "start": 17.92,
+          "end": 18.28,
+          "word": " President",
+          "probability": 0.794462263584137
+        },
+        {
+          "start": 18.28,
+          "end": 18.46,
+          "word": " of",
+          "probability": 0.9968739748001099
+        },
+        {
+          "start": 18.46,
+          "end": 18.52,
+          "word": " the",
+          "probability": 0.9909127950668335
+        },
+        {
+          "start": 18.52,
+          "end": 18.74,
+          "word": " United",
+          "probability": 0.9950006604194641
+        },
+        {
+          "start": 18.74,
+          "end": 19.14,
+          "word": " States",
+          "probability": 0.9989280104637146
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 19.14,
+      "end": 21.88,
+      "text": " and his Attorney General have gotten to the bottom",
+      "avg_logprob": -0.15129261869087554,
+      "no_speech_prob": 0.10654591023921967,
+      "words": [
+        {
+          "start": 19.14,
+          "end": 19.36,
+          "word": " and",
+          "probability": 0.9649065136909485
+        },
+        {
+          "start": 19.36,
+          "end": 19.5,
+          "word": " his",
+          "probability": 0.9975923895835876
+        },
+        {
+          "start": 19.5,
+          "end": 19.74,
+          "word": " Attorney",
+          "probability": 0.9471375942230225
+        },
+        {
+          "start": 19.74,
+          "end": 20.26,
+          "word": " General",
+          "probability": 0.9833841323852539
+        },
+        {
+          "start": 20.26,
+          "end": 20.94,
+          "word": " have",
+          "probability": 0.9920449256896973
+        },
+        {
+          "start": 20.94,
+          "end": 21.2,
+          "word": " gotten",
+          "probability": 0.9962806105613708
+        },
+        {
+          "start": 21.2,
+          "end": 21.5,
+          "word": " to",
+          "probability": 0.9976232647895813
+        },
+        {
+          "start": 21.5,
+          "end": 21.6,
+          "word": " the",
+          "probability": 0.9982243180274963
+        },
+        {
+          "start": 21.6,
+          "end": 21.88,
+          "word": " bottom",
+          "probability": 0.9993910789489746
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 21.88,
+      "end": 24.22,
+      "text": " of this matter that you can't seem to get",
+      "avg_logprob": -0.15129261869087554,
+      "no_speech_prob": 0.10654591023921967,
+      "words": [
+        {
+          "start": 21.88,
+          "end": 22.16,
+          "word": " of",
+          "probability": 0.998339056968689
+        },
+        {
+          "start": 22.16,
+          "end": 22.32,
+          "word": " this",
+          "probability": 0.9945443868637085
+        },
+        {
+          "start": 22.32,
+          "end": 22.6,
+          "word": " matter",
+          "probability": 0.9974291920661926
+        },
+        {
+          "start": 22.6,
+          "end": 22.94,
+          "word": " that",
+          "probability": 0.8806992769241333
+        },
+        {
+          "start": 22.94,
+          "end": 23.32,
+          "word": " you",
+          "probability": 0.9984452128410339
+        },
+        {
+          "start": 23.32,
+          "end": 23.74,
+          "word": " can't",
+          "probability": 0.9938888847827911
+        },
+        {
+          "start": 23.74,
+          "end": 23.92,
+          "word": " seem",
+          "probability": 0.9976689219474792
+        },
+        {
+          "start": 23.92,
+          "end": 24.1,
+          "word": " to",
+          "probability": 0.997717022895813
+        },
+        {
+          "start": 24.1,
+          "end": 24.22,
+          "word": " get",
+          "probability": 0.9961544871330261
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 24.22,
+      "end": 26.0,
+      "text": " to the bottom of in your own company.",
+      "avg_logprob": -0.15129261869087554,
+      "no_speech_prob": 0.10654591023921967,
+      "words": [
+        {
+          "start": 24.22,
+          "end": 24.42,
+          "word": " to",
+          "probability": 0.9972195625305176
+        },
+        {
+          "start": 24.42,
+          "end": 24.52,
+          "word": " the",
+          "probability": 0.9974606037139893
+        },
+        {
+          "start": 24.52,
+          "end": 24.78,
+          "word": " bottom",
+          "probability": 0.9996552467346191
+        },
+        {
+          "start": 24.78,
+          "end": 24.98,
+          "word": " of",
+          "probability": 0.9900770783424377
+        },
+        {
+          "start": 24.98,
+          "end": 25.28,
+          "word": " in",
+          "probability": 0.961516797542572
+        },
+        {
+          "start": 25.28,
+          "end": 25.4,
+          "word": " your",
+          "probability": 0.9957879185676575
+        },
+        {
+          "start": 25.4,
+          "end": 25.6,
+          "word": " own",
+          "probability": 0.9957919120788574
+        },
+        {
+          "start": 25.6,
+          "end": 26.0,
+          "word": " company.",
+          "probability": 0.9989503026008606
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 26.46,
+      "end": 28.24,
+      "text": " So who's telling the truth?",
+      "avg_logprob": -0.15129261869087554,
+      "no_speech_prob": 0.10654591023921967,
+      "words": [
+        {
+          "start": 26.46,
+          "end": 26.78,
+          "word": " So",
+          "probability": 0.9907962083816528
+        },
+        {
+          "start": 26.78,
+          "end": 27.16,
+          "word": " who's",
+          "probability": 0.9163200855255127
+        },
+        {
+          "start": 27.16,
+          "end": 27.64,
+          "word": " telling",
+          "probability": 0.9986060261726379
+        },
+        {
+          "start": 27.64,
+          "end": 27.96,
+          "word": " the",
+          "probability": 0.9984515905380249
+        },
+        {
+          "start": 27.96,
+          "end": 28.24,
+          "word": " truth?",
+          "probability": 0.9997140765190125
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 28.76,
+      "end": 29.96,
+      "text": " You are Donald Trump.",
+      "avg_logprob": -0.1741767543885443,
+      "no_speech_prob": 0.10973194986581802,
+      "words": [
+        {
+          "start": 28.76,
+          "end": 29.24,
+          "word": " You",
+          "probability": 0.21782337129116058
+        },
+        {
+          "start": 29.24,
+          "end": 29.4,
+          "word": " are",
+          "probability": 0.7380545139312744
+        },
+        {
+          "start": 29.4,
+          "end": 29.6,
+          "word": " Donald",
+          "probability": 0.9699004888534546
+        },
+        {
+          "start": 29.6,
+          "end": 29.96,
+          "word": " Trump.",
+          "probability": 0.9966848492622375
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 32.42,
+      "end": 33.82,
+      "text": " It is a statement made by them.",
+      "avg_logprob": -0.1741767543885443,
+      "no_speech_prob": 0.10973194986581802,
+      "words": [
+        {
+          "start": 32.42,
+          "end": 32.72,
+          "word": " It",
+          "probability": 0.7078765630722046
+        },
+        {
+          "start": 32.72,
+          "end": 32.8,
+          "word": " is",
+          "probability": 0.9422880411148071
+        },
+        {
+          "start": 32.8,
+          "end": 32.8,
+          "word": " a",
+          "probability": 0.39042818546295166
+        },
+        {
+          "start": 32.8,
+          "end": 33.12,
+          "word": " statement",
+          "probability": 0.9980942606925964
+        },
+        {
+          "start": 33.12,
+          "end": 33.36,
+          "word": " made",
+          "probability": 0.9948806762695312
+        },
+        {
+          "start": 33.36,
+          "end": 33.58,
+          "word": " by",
+          "probability": 0.9994747042655945
+        },
+        {
+          "start": 33.58,
+          "end": 33.82,
+          "word": " them.",
+          "probability": 0.9988319277763367
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 34.56,
+      "end": 35.88,
+      "text": " It is their assessment.",
+      "avg_logprob": -0.1741767543885443,
+      "no_speech_prob": 0.10973194986581802,
+      "words": [
+        {
+          "start": 34.56,
+          "end": 35.04,
+          "word": " It",
+          "probability": 0.9889709949493408
+        },
+        {
+          "start": 35.04,
+          "end": 35.2,
+          "word": " is",
+          "probability": 0.9983810186386108
+        },
+        {
+          "start": 35.2,
+          "end": 35.4,
+          "word": " their",
+          "probability": 0.9974449872970581
+        },
+        {
+          "start": 35.4,
+          "end": 35.88,
+          "word": " assessment.",
+          "probability": 0.9968309998512268
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 38.03,
+      "end": 39.91,
+      "text": " You think they've gotten to the bottom of it,",
+      "avg_logprob": -0.1741767543885443,
+      "no_speech_prob": 0.10973194986581802,
+      "words": [
+        {
+          "start": 38.03,
+          "end": 38.51,
+          "word": " You",
+          "probability": 0.9706851840019226
+        },
+        {
+          "start": 38.51,
+          "end": 38.65,
+          "word": " think",
+          "probability": 0.9970669150352478
+        },
+        {
+          "start": 38.65,
+          "end": 38.87,
+          "word": " they've",
+          "probability": 0.9806451201438904
+        },
+        {
+          "start": 38.87,
+          "end": 39.05,
+          "word": " gotten",
+          "probability": 0.9540712833404541
+        },
+        {
+          "start": 39.05,
+          "end": 39.27,
+          "word": " to",
+          "probability": 0.9984682202339172
+        },
+        {
+          "start": 39.27,
+          "end": 39.35,
+          "word": " the",
+          "probability": 0.9985108971595764
+        },
+        {
+          "start": 39.35,
+          "end": 39.59,
+          "word": " bottom",
+          "probability": 0.9996113181114197
+        },
+        {
+          "start": 39.59,
+          "end": 39.81,
+          "word": " of",
+          "probability": 0.9901126027107239
+        },
+        {
+          "start": 39.81,
+          "end": 39.91,
+          "word": " it,",
+          "probability": 0.9937066435813904
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 40.09,
+      "end": 42.33,
+      "text": " and you haven't been able to in your own company.",
+      "avg_logprob": -0.1741767543885443,
+      "no_speech_prob": 0.10973194986581802,
+      "words": [
+        {
+          "start": 40.09,
+          "end": 40.47,
+          "word": " and",
+          "probability": 0.9960772395133972
+        },
+        {
+          "start": 40.47,
+          "end": 40.67,
+          "word": " you",
+          "probability": 0.999140739440918
+        },
+        {
+          "start": 40.67,
+          "end": 41.01,
+          "word": " haven't",
+          "probability": 0.9978737831115723
+        },
+        {
+          "start": 41.01,
+          "end": 41.15,
+          "word": " been",
+          "probability": 0.9990754127502441
+        },
+        {
+          "start": 41.15,
+          "end": 41.29,
+          "word": " able",
+          "probability": 0.9990235567092896
+        },
+        {
+          "start": 41.29,
+          "end": 41.55,
+          "word": " to",
+          "probability": 0.9988356232643127
+        },
+        {
+          "start": 41.55,
+          "end": 41.69,
+          "word": " in",
+          "probability": 0.9647216796875
+        },
+        {
+          "start": 41.69,
+          "end": 41.83,
+          "word": " your",
+          "probability": 0.9977284073829651
+        },
+        {
+          "start": 41.83,
+          "end": 41.99,
+          "word": " own",
+          "probability": 0.9955435395240784
+        },
+        {
+          "start": 41.99,
+          "end": 42.33,
+          "word": " company.",
+          "probability": 0.9997251629829407
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 42.67,
+      "end": 43.89,
+      "text": " That's your testimony today?",
+      "avg_logprob": -0.1741767543885443,
+      "no_speech_prob": 0.10973194986581802,
+      "words": [
+        {
+          "start": 42.67,
+          "end": 42.99,
+          "word": " That's",
+          "probability": 0.987115889787674
+        },
+        {
+          "start": 42.99,
+          "end": 43.07,
+          "word": " your",
+          "probability": 0.9985686540603638
+        },
+        {
+          "start": 43.07,
+          "end": 43.47,
+          "word": " testimony",
+          "probability": 0.9985617995262146
+        },
+        {
+          "start": 43.47,
+          "end": 43.89,
+          "word": " today?",
+          "probability": 0.9764944911003113
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 44.43,
+      "end": 48.45,
+      "text": " My understanding is that they gave our board access",
+      "avg_logprob": -0.1741767543885443,
+      "no_speech_prob": 0.10973194986581802,
+      "words": [
+        {
+          "start": 44.43,
+          "end": 44.61,
+          "word": " My",
+          "probability": 0.2757388949394226
+        },
+        {
+          "start": 44.61,
+          "end": 45.59,
+          "word": " understanding",
+          "probability": 0.9956508278846741
+        },
+        {
+          "start": 45.59,
+          "end": 46.05,
+          "word": " is",
+          "probability": 0.9935901165008545
+        },
+        {
+          "start": 46.05,
+          "end": 46.21,
+          "word": " that",
+          "probability": 0.9816604852676392
+        },
+        {
+          "start": 46.21,
+          "end": 46.77,
+          "word": " they",
+          "probability": 0.9813005924224854
+        },
+        {
+          "start": 46.77,
+          "end": 47.03,
+          "word": " gave",
+          "probability": 0.995788037776947
+        },
+        {
+          "start": 47.03,
+          "end": 47.67,
+          "word": " our",
+          "probability": 0.9963996410369873
+        },
+        {
+          "start": 47.67,
+          "end": 47.93,
+          "word": " board",
+          "probability": 0.8749234676361084
+        },
+        {
+          "start": 47.93,
+          "end": 48.45,
+          "word": " access",
+          "probability": 0.9937149882316589
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 48.45,
+      "end": 50.31,
+      "text": " to the highest levels of government.",
+      "avg_logprob": -0.1741767543885443,
+      "no_speech_prob": 0.10973194986581802,
+      "words": [
+        {
+          "start": 48.45,
+          "end": 49.19,
+          "word": " to",
+          "probability": 0.9951198101043701
+        },
+        {
+          "start": 49.19,
+          "end": 49.29,
+          "word": " the",
+          "probability": 0.9991658926010132
+        },
+        {
+          "start": 49.29,
+          "end": 49.47,
+          "word": " highest",
+          "probability": 0.999235987663269
+        },
+        {
+          "start": 49.47,
+          "end": 49.75,
+          "word": " levels",
+          "probability": 0.9940751791000366
+        },
+        {
+          "start": 49.75,
+          "end": 49.93,
+          "word": " of",
+          "probability": 0.9993112087249756
+        },
+        {
+          "start": 49.93,
+          "end": 50.31,
+          "word": " government.",
+          "probability": 0.9961954355239868
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 50.75,
+      "end": 51.97,
+      "text": " I don't know who they speak.",
+      "avg_logprob": -0.1741767543885443,
+      "no_speech_prob": 0.10973194986581802,
+      "words": [
+        {
+          "start": 50.75,
+          "end": 50.97,
+          "word": " I",
+          "probability": 0.9975010752677917
+        },
+        {
+          "start": 50.97,
+          "end": 51.19,
+          "word": " don't",
+          "probability": 0.9994937777519226
+        },
+        {
+          "start": 51.19,
+          "end": 51.35,
+          "word": " know",
+          "probability": 0.9974914789199829
+        },
+        {
+          "start": 51.35,
+          "end": 51.61,
+          "word": " who",
+          "probability": 0.994314968585968
+        },
+        {
+          "start": 51.61,
+          "end": 51.81,
+          "word": " they",
+          "probability": 0.9833971858024597
+        },
+        {
+          "start": 51.81,
+          "end": 51.97,
+          "word": " speak.",
+          "probability": 0.1030924916267395
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 2.0918900966644287
+}

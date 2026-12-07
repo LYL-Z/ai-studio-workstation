@@ -1,0 +1,338 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\reflection.wav",
+  "model": "D:\\AI-Studio\\models\\faster-whisper\\base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 16.7,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.02,
+      "end": 4.22,
+      "text": " For over 30 years, I focused NVIDIA on moving technology forward and growing the company.",
+      "avg_logprob": -0.24044121962327222,
+      "no_speech_prob": 0.01759493537247181,
+      "words": [
+        {
+          "start": 0.02,
+          "end": 0.42,
+          "word": " For",
+          "probability": 0.8288970589637756
+        },
+        {
+          "start": 0.42,
+          "end": 0.62,
+          "word": " over",
+          "probability": 0.9952087998390198
+        },
+        {
+          "start": 0.62,
+          "end": 0.88,
+          "word": " 30",
+          "probability": 0.9435532093048096
+        },
+        {
+          "start": 0.88,
+          "end": 1.14,
+          "word": " years,",
+          "probability": 0.9983212351799011
+        },
+        {
+          "start": 1.14,
+          "end": 1.36,
+          "word": " I",
+          "probability": 0.9987555742263794
+        },
+        {
+          "start": 1.36,
+          "end": 1.58,
+          "word": " focused",
+          "probability": 0.6749632954597473
+        },
+        {
+          "start": 1.58,
+          "end": 1.88,
+          "word": " NVIDIA",
+          "probability": 0.5177350640296936
+        },
+        {
+          "start": 1.88,
+          "end": 2.2,
+          "word": " on",
+          "probability": 0.9909239411354065
+        },
+        {
+          "start": 2.2,
+          "end": 2.46,
+          "word": " moving",
+          "probability": 0.989283561706543
+        },
+        {
+          "start": 2.46,
+          "end": 2.76,
+          "word": " technology",
+          "probability": 0.9925200939178467
+        },
+        {
+          "start": 2.76,
+          "end": 3.28,
+          "word": " forward",
+          "probability": 0.9824817776679993
+        },
+        {
+          "start": 3.28,
+          "end": 3.44,
+          "word": " and",
+          "probability": 0.6523365378379822
+        },
+        {
+          "start": 3.44,
+          "end": 3.64,
+          "word": " growing",
+          "probability": 0.9454543590545654
+        },
+        {
+          "start": 3.64,
+          "end": 3.9,
+          "word": " the",
+          "probability": 0.632644772529602
+        },
+        {
+          "start": 3.9,
+          "end": 4.22,
+          "word": " company.",
+          "probability": 0.9962413311004639
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.68,
+      "end": 8.84,
+      "text": " I've been devoted to engineering and building a world-leading technology business and did",
+      "avg_logprob": -0.24044121962327222,
+      "no_speech_prob": 0.01759493537247181,
+      "words": [
+        {
+          "start": 4.68,
+          "end": 4.92,
+          "word": " I've",
+          "probability": 0.9179647266864777
+        },
+        {
+          "start": 4.92,
+          "end": 5.06,
+          "word": " been",
+          "probability": 0.9990156888961792
+        },
+        {
+          "start": 5.06,
+          "end": 5.34,
+          "word": " devoted",
+          "probability": 0.9992163181304932
+        },
+        {
+          "start": 5.34,
+          "end": 5.58,
+          "word": " to",
+          "probability": 0.9995044469833374
+        },
+        {
+          "start": 5.58,
+          "end": 5.86,
+          "word": " engineering",
+          "probability": 0.9953905344009399
+        },
+        {
+          "start": 5.86,
+          "end": 6.18,
+          "word": " and",
+          "probability": 0.978065550327301
+        },
+        {
+          "start": 6.18,
+          "end": 6.44,
+          "word": " building",
+          "probability": 0.9989745616912842
+        },
+        {
+          "start": 6.44,
+          "end": 6.56,
+          "word": " a",
+          "probability": 0.9915763735771179
+        },
+        {
+          "start": 6.56,
+          "end": 6.8,
+          "word": " world",
+          "probability": 0.9989373087882996
+        },
+        {
+          "start": 6.8,
+          "end": 7.22,
+          "word": "-leading",
+          "probability": 0.7396382987499237
+        },
+        {
+          "start": 7.22,
+          "end": 7.64,
+          "word": " technology",
+          "probability": 0.9968380928039551
+        },
+        {
+          "start": 7.64,
+          "end": 8.04,
+          "word": " business",
+          "probability": 0.9956637024879456
+        },
+        {
+          "start": 8.04,
+          "end": 8.66,
+          "word": " and",
+          "probability": 0.7501208782196045
+        },
+        {
+          "start": 8.66,
+          "end": 8.84,
+          "word": " did",
+          "probability": 0.9962100982666016
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8.84,
+      "end": 13.6,
+      "text": " not see clearly enough until recently NVIDIA's place in geopolitics.",
+      "avg_logprob": -0.24044121962327222,
+      "no_speech_prob": 0.01759493537247181,
+      "words": [
+        {
+          "start": 8.84,
+          "end": 9.04,
+          "word": " not",
+          "probability": 0.9989385008811951
+        },
+        {
+          "start": 9.04,
+          "end": 9.3,
+          "word": " see",
+          "probability": 0.9601035118103027
+        },
+        {
+          "start": 9.3,
+          "end": 9.62,
+          "word": " clearly",
+          "probability": 0.9894848465919495
+        },
+        {
+          "start": 9.62,
+          "end": 10.0,
+          "word": " enough",
+          "probability": 0.9995287656784058
+        },
+        {
+          "start": 10.0,
+          "end": 10.72,
+          "word": " until",
+          "probability": 0.8369359374046326
+        },
+        {
+          "start": 10.72,
+          "end": 11.4,
+          "word": " recently",
+          "probability": 0.9976449608802795
+        },
+        {
+          "start": 11.4,
+          "end": 12.62,
+          "word": " NVIDIA's",
+          "probability": 0.6337390691041946
+        },
+        {
+          "start": 12.62,
+          "end": 12.8,
+          "word": " place",
+          "probability": 0.9281334280967712
+        },
+        {
+          "start": 12.8,
+          "end": 13.02,
+          "word": " in",
+          "probability": 0.9875807762145996
+        },
+        {
+          "start": 13.02,
+          "end": 13.6,
+          "word": " geopolitics.",
+          "probability": 0.9773907363414764
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 14.18,
+      "end": 16.56,
+      "text": " The company and I see it more clearly now.",
+      "avg_logprob": -0.24044121962327222,
+      "no_speech_prob": 0.01759493537247181,
+      "words": [
+        {
+          "start": 14.18,
+          "end": 14.38,
+          "word": " The",
+          "probability": 0.9953996539115906
+        },
+        {
+          "start": 14.38,
+          "end": 14.6,
+          "word": " company",
+          "probability": 0.996944010257721
+        },
+        {
+          "start": 14.6,
+          "end": 14.86,
+          "word": " and",
+          "probability": 0.9539934992790222
+        },
+        {
+          "start": 14.86,
+          "end": 14.94,
+          "word": " I",
+          "probability": 0.9917973279953003
+        },
+        {
+          "start": 14.94,
+          "end": 15.2,
+          "word": " see",
+          "probability": 0.9992725253105164
+        },
+        {
+          "start": 15.2,
+          "end": 15.4,
+          "word": " it",
+          "probability": 0.9863948822021484
+        },
+        {
+          "start": 15.4,
+          "end": 15.78,
+          "word": " more",
+          "probability": 0.9933289289474487
+        },
+        {
+          "start": 15.78,
+          "end": 16.16,
+          "word": " clearly",
+          "probability": 0.9985847473144531
+        },
+        {
+          "start": 16.16,
+          "end": 16.56,
+          "word": " now.",
+          "probability": 0.9942337870597839
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 0.748607873916626
+}

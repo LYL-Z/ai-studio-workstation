@@ -1,0 +1,353 @@
+{
+  "sample_rate": 48000,
+  "duration_s": 170.0,
+  "dx_events": [
+    {
+      "id": "DX01",
+      "asset": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\opening.wav",
+      "start": 5.92,
+      "duration": 12.08,
+      "source_in": 4305.55,
+      "speaker": "Warner / Huang",
+      "kind": "DX",
+      "measured_rms_db_before": -27.71,
+      "gain": 1.2409,
+      "rms_db_after": -27.58
+    },
+    {
+      "id": "DX02",
+      "asset": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-parents.wav",
+      "start": 18.0,
+      "duration": 5.8,
+      "source_in": 1722.45,
+      "speaker": "Huang",
+      "kind": "DX",
+      "measured_rms_db_before": -25.03,
+      "gain": 1.5974,
+      "rms_db_after": -22.21
+    },
+    {
+      "id": "DX03",
+      "asset": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-kentucky.wav",
+      "start": 24.05,
+      "duration": 3.97,
+      "source_in": 1728.95,
+      "speaker": "Huang",
+      "kind": "DX",
+      "measured_rms_db_before": -22.71,
+      "gain": 1.2892,
+      "rms_db_after": -22.73
+    },
+    {
+      "id": "DX04",
+      "asset": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-dennys.wav",
+      "start": 29.5,
+      "duration": 4.5,
+      "source_in": 1734.95,
+      "speaker": "Huang",
+      "kind": "DX",
+      "measured_rms_db_before": -23.93,
+      "gain": 1.4834,
+      "rms_db_after": -21.75
+    },
+    {
+      "id": "DX05",
+      "asset": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-math.wav",
+      "start": 35.0,
+      "duration": 2.94,
+      "source_in": 1740.3,
+      "speaker": "Huang",
+      "kind": "DX",
+      "measured_rms_db_before": -23.1,
+      "gain": 1.3494,
+      "rms_db_after": -21.75
+    },
+    {
+      "id": "DX06",
+      "asset": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-cofounding.wav",
+      "start": 38.2,
+      "duration": 6.9,
+      "source_in": 1744.15,
+      "speaker": "Huang",
+      "kind": "DX",
+      "measured_rms_db_before": -21.16,
+      "gain": 1.0789,
+      "rms_db_after": -21.86
+    },
+    {
+      "id": "DX07",
+      "asset": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\policy.wav",
+      "start": 90.0,
+      "duration": 9.95,
+      "source_in": 1839.35,
+      "speaker": "Huang",
+      "kind": "DX",
+      "measured_rms_db_before": -22.11,
+      "gain": 0.922,
+      "rms_db_after": -24.83
+    },
+    {
+      "id": "DX08",
+      "asset": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\reflection.wav",
+      "start": 113.3,
+      "duration": 16.7,
+      "source_in": 2081.45,
+      "speaker": "Huang",
+      "kind": "DX",
+      "measured_rms_db_before": -24.72,
+      "gain": 1.5902,
+      "rms_db_after": -21.97
+    },
+    {
+      "id": "DX09",
+      "asset": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\final-truth.wav",
+      "start": 130.0,
+      "duration": 19.98,
+      "source_in": 11944.15,
+      "speaker": "Warren / Huang",
+      "kind": "DX",
+      "measured_rms_db_before": -27.11,
+      "gain": 1.6605,
+      "rms_db_after": -24.67
+    },
+    {
+      "id": "DX10",
+      "asset": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\final-rules.wav",
+      "start": 150.0,
+      "duration": 13.13,
+      "source_in": 12110.07,
+      "speaker": "Warren",
+      "kind": "DX",
+      "measured_rms_db_before": -26.84,
+      "gain": 1.972,
+      "rms_db_after": -22.2
+    }
+  ],
+  "fx_events": [
+    {
+      "id": "FX01-room-pressure",
+      "file": "fx-station-tunnel.wav",
+      "start": 0.0,
+      "duration": 18.4,
+      "offset": 4.0,
+      "gain": 0.055,
+      "fi": 1.2,
+      "fo": 1.5,
+      "purpose": "institutional room / opening bridge",
+      "rms_db_after_gain": -67.5
+    },
+    {
+      "id": "FX02-restaurant",
+      "file": "fx-restaurant.wav",
+      "start": 17.4,
+      "duration": 25.0,
+      "offset": 0.0,
+      "gain": 0.16,
+      "fi": 1.0,
+      "fo": 1.6,
+      "purpose": "labor, plates and human scale",
+      "rms_db_after_gain": -39.31
+    },
+    {
+      "id": "FX03-water-machine",
+      "file": "fx-dishwasher.wav",
+      "start": 19.8,
+      "duration": 25.2,
+      "offset": 12.0,
+      "gain": 0.045,
+      "fi": 1.4,
+      "fo": 2.0,
+      "purpose": "water to machine sound bridge",
+      "rms_db_after_gain": -53.61
+    },
+    {
+      "id": "FX04-machine-bed",
+      "file": "fx-dishwasher.wav",
+      "start": 42.0,
+      "duration": 58.2,
+      "offset": 65.0,
+      "gain": 0.065,
+      "fi": 2.0,
+      "fo": 1.8,
+      "purpose": "machine air and infrastructure",
+      "rms_db_after_gain": -53.0
+    },
+    {
+      "id": "FX05-written-origin",
+      "file": "fx-typewriter.wav",
+      "start": 31.7,
+      "duration": 10.6,
+      "offset": 0.0,
+      "gain": 0.035,
+      "fi": 0.7,
+      "fo": 1.0,
+      "purpose": "written testimony texture",
+      "rms_db_after_gain": -59.99
+    },
+    {
+      "id": "FX06-governance-paper",
+      "file": "fx-typewriter.wav",
+      "start": 99.7,
+      "duration": 16.7,
+      "offset": 8.0,
+      "gain": 0.048,
+      "fi": 0.7,
+      "fo": 1.0,
+      "purpose": "SEC and public statements",
+      "rms_db_after_gain": -59.02
+    },
+    {
+      "id": "FX07-final-room",
+      "file": "fx-station-tunnel.wav",
+      "start": 113.0,
+      "duration": 50.48,
+      "offset": 28.0,
+      "gain": 0.038,
+      "fi": 1.5,
+      "fo": 1.0,
+      "purpose": "hearing room continuity and final withdrawal",
+      "rms_db_after_gain": -66.73
+    }
+  ],
+  "music_source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\MX\\mx-yamaha-ambient.wav",
+  "music_license": "CC0 (R01 source record)",
+  "human_aesthetic_listening": "Not completed; technical mix only",
+  "notes": [
+    "No synthesized voices.",
+    "No Oppenheimer music.",
+    "Full silence after 163.48 seconds."
+  ],
+  "music_automation": [
+    {
+      "time_s": 0.0,
+      "linear_gain": 0.1
+    },
+    {
+      "time_s": 4.2,
+      "linear_gain": 0.1
+    },
+    {
+      "time_s": 5.0,
+      "linear_gain": 0.13
+    },
+    {
+      "time_s": 17.5,
+      "linear_gain": 0.13
+    },
+    {
+      "time_s": 18.2,
+      "linear_gain": 0.15
+    },
+    {
+      "time_s": 41.5,
+      "linear_gain": 0.15
+    },
+    {
+      "time_s": 42.2,
+      "linear_gain": 0.23
+    },
+    {
+      "time_s": 66.4,
+      "linear_gain": 0.25
+    },
+    {
+      "time_s": 67.0,
+      "linear_gain": 0.06
+    },
+    {
+      "time_s": 68.7,
+      "linear_gain": 0.06
+    },
+    {
+      "time_s": 69.2,
+      "linear_gain": 0.22
+    },
+    {
+      "time_s": 89.7,
+      "linear_gain": 0.24
+    },
+    {
+      "time_s": 90.2,
+      "linear_gain": 0.16
+    },
+    {
+      "time_s": 99.6,
+      "linear_gain": 0.16
+    },
+    {
+      "time_s": 100.2,
+      "linear_gain": 0.19
+    },
+    {
+      "time_s": 113.2,
+      "linear_gain": 0.19
+    },
+    {
+      "time_s": 113.8,
+      "linear_gain": 0.12
+    },
+    {
+      "time_s": 129.7,
+      "linear_gain": 0.12
+    },
+    {
+      "time_s": 130.2,
+      "linear_gain": 0.065
+    },
+    {
+      "time_s": 150.0,
+      "linear_gain": 0.065
+    },
+    {
+      "time_s": 150.5,
+      "linear_gain": 0.085
+    },
+    {
+      "time_s": 161.8,
+      "linear_gain": 0.085
+    },
+    {
+      "time_s": 162.0,
+      "linear_gain": 0.055
+    },
+    {
+      "time_s": 163.48,
+      "linear_gain": 0.0
+    },
+    {
+      "time_s": 170.0,
+      "linear_gain": 0.0
+    }
+  ],
+  "premaster_sample_peak": 0.761018138408661,
+  "premaster_trim_gain": 1.0,
+  "DX_rms_db": -25.7,
+  "FX_rms_db": -47.02,
+  "MX_rms_db": -31.47,
+  "JENSEN-HUANG-R02-PREMASTER-V1_rms_db": -24.65,
+  "loudnorm_first_pass": {
+    "input_i": "-21.35",
+    "input_tp": "-2.35",
+    "input_lra": "8.50",
+    "input_thresh": "-31.91",
+    "output_i": "-15.61",
+    "output_tp": "-1.00",
+    "output_lra": "7.90",
+    "output_thresh": "-25.94",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.39"
+  },
+  "loudnorm_final_pass": {
+    "input_i": "-16.18",
+    "input_tp": "-0.99",
+    "input_lra": "8.30",
+    "input_thresh": "-26.68",
+    "output_i": "-15.61",
+    "output_tp": "-1.00",
+    "output_lra": "8.30",
+    "output_thresh": "-25.94",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.39"
+  },
+  "master": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\audio\\JENSEN-HUANG-R02-MIX-V1.wav"
+}

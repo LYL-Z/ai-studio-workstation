@@ -1,0 +1,1848 @@
+{
+  "source": "D:\\Jensenhuang\\奥本海默\\SVID_20261206_155312_1.mp4",
+  "model": "D:\\AI-Studio\\models\\faster-whisper\\base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 183.1893125,
+  "segments": [
+    {
+      "id": 1,
+      "start": 5.87,
+      "end": 7.67,
+      "text": " This is a national emergency.",
+      "avg_logprob": -0.2364891597202846,
+      "no_speech_prob": 0.13366372883319855,
+      "words": [
+        {
+          "start": 5.87,
+          "end": 6.29,
+          "word": " This",
+          "probability": 0.7691540718078613
+        },
+        {
+          "start": 6.29,
+          "end": 6.39,
+          "word": " is",
+          "probability": 0.990143895149231
+        },
+        {
+          "start": 6.39,
+          "end": 6.55,
+          "word": " a",
+          "probability": 0.7581866383552551
+        },
+        {
+          "start": 6.55,
+          "end": 6.75,
+          "word": " national",
+          "probability": 0.8933106660842896
+        },
+        {
+          "start": 6.75,
+          "end": 7.67,
+          "word": " emergency.",
+          "probability": 0.9939642548561096
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 9.17,
+      "end": 10.13,
+      "text": " Didn't need a charge?",
+      "avg_logprob": -0.2364891597202846,
+      "no_speech_prob": 0.13366372883319855,
+      "words": [
+        {
+          "start": 9.17,
+          "end": 9.73,
+          "word": " Didn't",
+          "probability": 0.8988853394985199
+        },
+        {
+          "start": 9.73,
+          "end": 9.83,
+          "word": " need",
+          "probability": 0.9167908430099487
+        },
+        {
+          "start": 9.83,
+          "end": 9.91,
+          "word": " a",
+          "probability": 0.846260666847229
+        },
+        {
+          "start": 9.91,
+          "end": 10.13,
+          "word": " charge?",
+          "probability": 0.9081814885139465
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.95,
+      "end": 24.92,
+      "text": " We're in a race against the Nazis.",
+      "avg_logprob": -0.2364891597202846,
+      "no_speech_prob": 0.13366372883319855,
+      "words": [
+        {
+          "start": 10.95,
+          "end": 11.19,
+          "word": " We're",
+          "probability": 0.6159219145774841
+        },
+        {
+          "start": 23.9,
+          "end": 24.02,
+          "word": " in",
+          "probability": 0.8253582715988159
+        },
+        {
+          "start": 24.02,
+          "end": 24.1,
+          "word": " a",
+          "probability": 0.9140450954437256
+        },
+        {
+          "start": 24.1,
+          "end": 24.26,
+          "word": " race",
+          "probability": 0.993293046951294
+        },
+        {
+          "start": 24.26,
+          "end": 24.6,
+          "word": " against",
+          "probability": 0.9984217882156372
+        },
+        {
+          "start": 24.6,
+          "end": 24.72,
+          "word": " the",
+          "probability": 0.8990249037742615
+        },
+        {
+          "start": 24.72,
+          "end": 24.92,
+          "word": " Nazis.",
+          "probability": 0.9865092635154724
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 31.34,
+      "end": 32.84,
+      "text": " If the Nazis have a bond.",
+      "avg_logprob": -0.2364891597202846,
+      "no_speech_prob": 0.13366372883319855,
+      "words": [
+        {
+          "start": 31.34,
+          "end": 31.44,
+          "word": " If",
+          "probability": 0.981589138507843
+        },
+        {
+          "start": 31.44,
+          "end": 31.6,
+          "word": " the",
+          "probability": 0.9936860203742981
+        },
+        {
+          "start": 31.6,
+          "end": 31.94,
+          "word": " Nazis",
+          "probability": 0.995846688747406
+        },
+        {
+          "start": 31.94,
+          "end": 32.46,
+          "word": " have",
+          "probability": 0.9748116135597229
+        },
+        {
+          "start": 32.46,
+          "end": 32.58,
+          "word": " a",
+          "probability": 0.9966827034950256
+        },
+        {
+          "start": 32.58,
+          "end": 32.84,
+          "word": " bond.",
+          "probability": 0.5462936758995056
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 36.54,
+      "end": 38.68,
+      "text": " Of a 12-month-head start, 18.",
+      "avg_logprob": -0.2364891597202846,
+      "no_speech_prob": 0.13366372883319855,
+      "words": [
+        {
+          "start": 36.54,
+          "end": 36.82,
+          "word": " Of",
+          "probability": 0.21571753919124603
+        },
+        {
+          "start": 36.82,
+          "end": 36.88,
+          "word": " a",
+          "probability": 0.9929240942001343
+        },
+        {
+          "start": 36.88,
+          "end": 37.1,
+          "word": " 12",
+          "probability": 0.874208390712738
+        },
+        {
+          "start": 37.1,
+          "end": 37.42,
+          "word": "-month",
+          "probability": 0.8540010452270508
+        },
+        {
+          "start": 37.42,
+          "end": 37.68,
+          "word": "-head",
+          "probability": 0.6805489361286163
+        },
+        {
+          "start": 37.68,
+          "end": 37.94,
+          "word": " start,",
+          "probability": 0.9885632991790771
+        },
+        {
+          "start": 38.46,
+          "end": 38.68,
+          "word": " 18.",
+          "probability": 0.8913631439208984
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 39.0,
+      "end": 40.22,
+      "text": " How could you possibly know that?",
+      "avg_logprob": -0.2364891597202846,
+      "no_speech_prob": 0.13366372883319855,
+      "words": [
+        {
+          "start": 39.0,
+          "end": 39.1,
+          "word": " How",
+          "probability": 0.9887030124664307
+        },
+        {
+          "start": 39.1,
+          "end": 39.26,
+          "word": " could",
+          "probability": 0.9698372483253479
+        },
+        {
+          "start": 39.26,
+          "end": 39.34,
+          "word": " you",
+          "probability": 0.9791537523269653
+        },
+        {
+          "start": 39.34,
+          "end": 39.62,
+          "word": " possibly",
+          "probability": 0.9787636995315552
+        },
+        {
+          "start": 39.62,
+          "end": 40.0,
+          "word": " know",
+          "probability": 0.9988560676574707
+        },
+        {
+          "start": 40.0,
+          "end": 40.22,
+          "word": " that?",
+          "probability": 0.9987508058547974
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 41.72,
+      "end": 42.78,
+      "text": " We've got one hope.",
+      "avg_logprob": -0.2364891597202846,
+      "no_speech_prob": 0.13366372883319855,
+      "words": [
+        {
+          "start": 41.72,
+          "end": 42.28,
+          "word": " We've",
+          "probability": 0.9845718741416931
+        },
+        {
+          "start": 42.28,
+          "end": 42.38,
+          "word": " got",
+          "probability": 0.9993459582328796
+        },
+        {
+          "start": 42.38,
+          "end": 42.58,
+          "word": " one",
+          "probability": 0.996393620967865
+        },
+        {
+          "start": 42.58,
+          "end": 42.78,
+          "word": " hope.",
+          "probability": 0.9919543862342834
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 44.28,
+      "end": 48.34,
+      "text": " All America's industrial-minded scientific innovation connected here.",
+      "avg_logprob": -0.2364891597202846,
+      "no_speech_prob": 0.13366372883319855,
+      "words": [
+        {
+          "start": 44.28,
+          "end": 44.62,
+          "word": " All",
+          "probability": 0.9784889221191406
+        },
+        {
+          "start": 44.62,
+          "end": 45.26,
+          "word": " America's",
+          "probability": 0.8308996856212616
+        },
+        {
+          "start": 45.26,
+          "end": 45.76,
+          "word": " industrial",
+          "probability": 0.9892153143882751
+        },
+        {
+          "start": 45.76,
+          "end": 46.08,
+          "word": "-minded",
+          "probability": 0.5041740909218788
+        },
+        {
+          "start": 46.08,
+          "end": 46.7,
+          "word": " scientific",
+          "probability": 0.9255854487419128
+        },
+        {
+          "start": 46.7,
+          "end": 47.24,
+          "word": " innovation",
+          "probability": 0.9793055653572083
+        },
+        {
+          "start": 47.24,
+          "end": 47.62,
+          "word": " connected",
+          "probability": 0.6628488302230835
+        },
+        {
+          "start": 47.62,
+          "end": 48.34,
+          "word": " here.",
+          "probability": 0.9845889210700989
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 49.94,
+      "end": 50.4,
+      "text": " Secret laboratory.",
+      "avg_logprob": -0.2364891597202846,
+      "no_speech_prob": 0.13366372883319855,
+      "words": [
+        {
+          "start": 49.94,
+          "end": 49.94,
+          "word": " Secret",
+          "probability": 0.42682957649230957
+        },
+        {
+          "start": 49.94,
+          "end": 50.4,
+          "word": " laboratory.",
+          "probability": 0.6926290988922119
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 52.64,
+      "end": 54.18,
+      "text": " Keep everyone there until it's done.",
+      "avg_logprob": -0.2364891597202846,
+      "no_speech_prob": 0.13366372883319855,
+      "words": [
+        {
+          "start": 52.64,
+          "end": 52.68,
+          "word": " Keep",
+          "probability": 0.9959667921066284
+        },
+        {
+          "start": 52.68,
+          "end": 53.14,
+          "word": " everyone",
+          "probability": 0.9953492283821106
+        },
+        {
+          "start": 53.14,
+          "end": 53.48,
+          "word": " there",
+          "probability": 0.9989652633666992
+        },
+        {
+          "start": 53.48,
+          "end": 53.78,
+          "word": " until",
+          "probability": 0.9762612581253052
+        },
+        {
+          "start": 53.78,
+          "end": 54.0,
+          "word": " it's",
+          "probability": 0.9930144548416138
+        },
+        {
+          "start": 54.0,
+          "end": 54.18,
+          "word": " done.",
+          "probability": 0.7163918614387512
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 54.88,
+      "end": 58.33,
+      "text": " Let's go recruit some scientists.",
+      "avg_logprob": -0.2364891597202846,
+      "no_speech_prob": 0.13366372883319855,
+      "words": [
+        {
+          "start": 54.88,
+          "end": 55.0,
+          "word": " Let's",
+          "probability": 0.9595119059085846
+        },
+        {
+          "start": 57.49,
+          "end": 57.59,
+          "word": " go",
+          "probability": 0.9964471459388733
+        },
+        {
+          "start": 57.59,
+          "end": 57.77,
+          "word": " recruit",
+          "probability": 0.994042694568634
+        },
+        {
+          "start": 57.77,
+          "end": 58.03,
+          "word": " some",
+          "probability": 0.9968794584274292
+        },
+        {
+          "start": 58.03,
+          "end": 58.33,
+          "word": " scientists.",
+          "probability": 0.9551669955253601
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 61.78,
+      "end": 63.4,
+      "text": " Build a town, build it fast.",
+      "avg_logprob": -0.14330200598401538,
+      "no_speech_prob": 0.4153735339641571,
+      "words": [
+        {
+          "start": 61.78,
+          "end": 62.22,
+          "word": " Build",
+          "probability": 0.16123782098293304
+        },
+        {
+          "start": 62.22,
+          "end": 62.34,
+          "word": " a",
+          "probability": 0.9460834860801697
+        },
+        {
+          "start": 62.34,
+          "end": 62.56,
+          "word": " town,",
+          "probability": 0.9886301755905151
+        },
+        {
+          "start": 62.86,
+          "end": 63.02,
+          "word": " build",
+          "probability": 0.9809173345565796
+        },
+        {
+          "start": 63.02,
+          "end": 63.16,
+          "word": " it",
+          "probability": 0.9796140789985657
+        },
+        {
+          "start": 63.16,
+          "end": 63.4,
+          "word": " fast.",
+          "probability": 0.9981385469436646
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 64.42,
+      "end": 66.02,
+      "text": " We don't let scientists bring their families.",
+      "avg_logprob": -0.14330200598401538,
+      "no_speech_prob": 0.4153735339641571,
+      "words": [
+        {
+          "start": 64.42,
+          "end": 64.66,
+          "word": " We",
+          "probability": 0.6595349311828613
+        },
+        {
+          "start": 64.66,
+          "end": 64.76,
+          "word": " don't",
+          "probability": 0.8501257300376892
+        },
+        {
+          "start": 64.76,
+          "end": 64.9,
+          "word": " let",
+          "probability": 0.9106087684631348
+        },
+        {
+          "start": 64.9,
+          "end": 65.28,
+          "word": " scientists",
+          "probability": 0.9784910678863525
+        },
+        {
+          "start": 65.28,
+          "end": 65.48,
+          "word": " bring",
+          "probability": 0.9780517220497131
+        },
+        {
+          "start": 65.48,
+          "end": 65.68,
+          "word": " their",
+          "probability": 0.995407223701477
+        },
+        {
+          "start": 65.68,
+          "end": 66.02,
+          "word": " families.",
+          "probability": 0.9973341226577759
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 66.1,
+      "end": 67.06,
+      "text": " We'll never get the best.",
+      "avg_logprob": -0.14330200598401538,
+      "no_speech_prob": 0.4153735339641571,
+      "words": [
+        {
+          "start": 66.1,
+          "end": 66.38,
+          "word": " We'll",
+          "probability": 0.9915802478790283
+        },
+        {
+          "start": 66.38,
+          "end": 66.54,
+          "word": " never",
+          "probability": 0.9985641837120056
+        },
+        {
+          "start": 66.54,
+          "end": 66.76,
+          "word": " get",
+          "probability": 0.9956900477409363
+        },
+        {
+          "start": 66.76,
+          "end": 66.86,
+          "word": " the",
+          "probability": 0.9971151351928711
+        },
+        {
+          "start": 66.86,
+          "end": 67.06,
+          "word": " best.",
+          "probability": 0.9993807077407837
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 69.0,
+      "end": 70.88,
+      "text": " Why would we go to the middle of nowhere",
+      "avg_logprob": -0.14330200598401538,
+      "no_speech_prob": 0.4153735339641571,
+      "words": [
+        {
+          "start": 69.0,
+          "end": 69.44,
+          "word": " Why",
+          "probability": 0.9045924544334412
+        },
+        {
+          "start": 69.44,
+          "end": 69.7,
+          "word": " would",
+          "probability": 0.9969044327735901
+        },
+        {
+          "start": 69.7,
+          "end": 69.86,
+          "word": " we",
+          "probability": 0.9980592131614685
+        },
+        {
+          "start": 69.86,
+          "end": 70.0,
+          "word": " go",
+          "probability": 0.9980164766311646
+        },
+        {
+          "start": 70.0,
+          "end": 70.1,
+          "word": " to",
+          "probability": 0.9898062348365784
+        },
+        {
+          "start": 70.1,
+          "end": 70.2,
+          "word": " the",
+          "probability": 0.9992368221282959
+        },
+        {
+          "start": 70.2,
+          "end": 70.38,
+          "word": " middle",
+          "probability": 0.993505597114563
+        },
+        {
+          "start": 70.38,
+          "end": 70.54,
+          "word": " of",
+          "probability": 0.9982501864433289
+        },
+        {
+          "start": 70.54,
+          "end": 70.88,
+          "word": " nowhere",
+          "probability": 0.989754855632782
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 71.98,
+      "end": 73.52,
+      "text": " for who knows how long?",
+      "avg_logprob": -0.14330200598401538,
+      "no_speech_prob": 0.4153735339641571,
+      "words": [
+        {
+          "start": 71.98,
+          "end": 72.42,
+          "word": " for",
+          "probability": 0.6634801626205444
+        },
+        {
+          "start": 72.42,
+          "end": 72.64,
+          "word": " who",
+          "probability": 0.9559019207954407
+        },
+        {
+          "start": 72.64,
+          "end": 72.94,
+          "word": " knows",
+          "probability": 0.99552321434021
+        },
+        {
+          "start": 72.94,
+          "end": 73.24,
+          "word": " how",
+          "probability": 0.9473229050636292
+        },
+        {
+          "start": 73.24,
+          "end": 73.52,
+          "word": " long?",
+          "probability": 0.8538007140159607
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 76.04,
+      "end": 77.28,
+      "text": " Why? Why?",
+      "avg_logprob": -0.14330200598401538,
+      "no_speech_prob": 0.4153735339641571,
+      "words": [
+        {
+          "start": 76.04,
+          "end": 76.48,
+          "word": " Why?",
+          "probability": 0.9818728566169739
+        },
+        {
+          "start": 76.96,
+          "end": 77.28,
+          "word": " Why?",
+          "probability": 0.9678525924682617
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 77.92,
+      "end": 79.9,
+      "text": " How about because this is the most important thing",
+      "avg_logprob": -0.14330200598401538,
+      "no_speech_prob": 0.4153735339641571,
+      "words": [
+        {
+          "start": 77.92,
+          "end": 78.36,
+          "word": " How",
+          "probability": 0.964387059211731
+        },
+        {
+          "start": 78.36,
+          "end": 78.48,
+          "word": " about",
+          "probability": 0.9282306432723999
+        },
+        {
+          "start": 78.48,
+          "end": 78.74,
+          "word": " because",
+          "probability": 0.9388273358345032
+        },
+        {
+          "start": 78.74,
+          "end": 78.88,
+          "word": " this",
+          "probability": 0.9938848614692688
+        },
+        {
+          "start": 78.88,
+          "end": 78.96,
+          "word": " is",
+          "probability": 0.9902738928794861
+        },
+        {
+          "start": 78.96,
+          "end": 79.1,
+          "word": " the",
+          "probability": 0.9984716773033142
+        },
+        {
+          "start": 79.1,
+          "end": 79.24,
+          "word": " most",
+          "probability": 0.9991232752799988
+        },
+        {
+          "start": 79.24,
+          "end": 79.44,
+          "word": " important",
+          "probability": 0.9987441301345825
+        },
+        {
+          "start": 79.44,
+          "end": 79.9,
+          "word": " thing",
+          "probability": 0.9982314705848694
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 79.9,
+      "end": 81.62,
+      "text": " that ever happened in the history of the world?",
+      "avg_logprob": -0.14330200598401538,
+      "no_speech_prob": 0.4153735339641571,
+      "words": [
+        {
+          "start": 79.9,
+          "end": 80.08,
+          "word": " that",
+          "probability": 0.7298353910446167
+        },
+        {
+          "start": 80.08,
+          "end": 80.34,
+          "word": " ever",
+          "probability": 0.9733722805976868
+        },
+        {
+          "start": 80.34,
+          "end": 80.58,
+          "word": " happened",
+          "probability": 0.9857660531997681
+        },
+        {
+          "start": 80.58,
+          "end": 80.74,
+          "word": " in",
+          "probability": 0.9779999852180481
+        },
+        {
+          "start": 80.74,
+          "end": 80.84,
+          "word": " the",
+          "probability": 0.7455440163612366
+        },
+        {
+          "start": 80.84,
+          "end": 81.08,
+          "word": " history",
+          "probability": 0.995819091796875
+        },
+        {
+          "start": 81.08,
+          "end": 81.32,
+          "word": " of",
+          "probability": 0.9984011054039001
+        },
+        {
+          "start": 81.32,
+          "end": 81.42,
+          "word": " the",
+          "probability": 0.9983025789260864
+        },
+        {
+          "start": 81.42,
+          "end": 81.62,
+          "word": " world?",
+          "probability": 0.9974708557128906
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 82.14,
+      "end": 85.87,
+      "text": " You're the great improviser, but this,",
+      "avg_logprob": -0.14330200598401538,
+      "no_speech_prob": 0.4153735339641571,
+      "words": [
+        {
+          "start": 82.14,
+          "end": 82.46,
+          "word": " You're",
+          "probability": 0.9652114510536194
+        },
+        {
+          "start": 84.51,
+          "end": 84.57,
+          "word": " the",
+          "probability": 0.9868025183677673
+        },
+        {
+          "start": 84.57,
+          "end": 84.79,
+          "word": " great",
+          "probability": 0.9766445159912109
+        },
+        {
+          "start": 84.79,
+          "end": 85.53,
+          "word": " improviser,",
+          "probability": 0.9723621606826782
+        },
+        {
+          "start": 85.59,
+          "end": 85.69,
+          "word": " but",
+          "probability": 0.9968282580375671
+        },
+        {
+          "start": 85.69,
+          "end": 85.87,
+          "word": " this,",
+          "probability": 0.8993530869483948
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 88.34,
+      "end": 89.6,
+      "text": " you can't do in your head.",
+      "avg_logprob": -0.14330200598401538,
+      "no_speech_prob": 0.4153735339641571,
+      "words": [
+        {
+          "start": 88.34,
+          "end": 88.78,
+          "word": " you",
+          "probability": 0.996138870716095
+        },
+        {
+          "start": 88.78,
+          "end": 89.08,
+          "word": " can't",
+          "probability": 0.9980472028255463
+        },
+        {
+          "start": 89.08,
+          "end": 89.16,
+          "word": " do",
+          "probability": 0.9949725866317749
+        },
+        {
+          "start": 89.16,
+          "end": 89.28,
+          "word": " in",
+          "probability": 0.864801824092865
+        },
+        {
+          "start": 89.28,
+          "end": 89.4,
+          "word": " your",
+          "probability": 0.9957311749458313
+        },
+        {
+          "start": 89.4,
+          "end": 89.6,
+          "word": " head.",
+          "probability": 0.9908169507980347
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 90.84,
+      "end": 94.18,
+      "text": " Are we saying there's a chance that when we push that button,",
+      "avg_logprob": -0.14330200598401538,
+      "no_speech_prob": 0.4153735339641571,
+      "words": [
+        {
+          "start": 90.84,
+          "end": 91.28,
+          "word": " Are",
+          "probability": 0.8968780636787415
+        },
+        {
+          "start": 91.28,
+          "end": 91.38,
+          "word": " we",
+          "probability": 0.9979729056358337
+        },
+        {
+          "start": 91.38,
+          "end": 91.66,
+          "word": " saying",
+          "probability": 0.9978456497192383
+        },
+        {
+          "start": 91.66,
+          "end": 92.12,
+          "word": " there's",
+          "probability": 0.9316018521785736
+        },
+        {
+          "start": 92.12,
+          "end": 92.24,
+          "word": " a",
+          "probability": 0.998695433139801
+        },
+        {
+          "start": 92.24,
+          "end": 92.58,
+          "word": " chance",
+          "probability": 0.9976552724838257
+        },
+        {
+          "start": 92.58,
+          "end": 92.9,
+          "word": " that",
+          "probability": 0.9899809956550598
+        },
+        {
+          "start": 92.9,
+          "end": 93.08,
+          "word": " when",
+          "probability": 0.9710144996643066
+        },
+        {
+          "start": 93.08,
+          "end": 93.28,
+          "word": " we",
+          "probability": 0.9980103373527527
+        },
+        {
+          "start": 93.28,
+          "end": 93.48,
+          "word": " push",
+          "probability": 0.9933102130889893
+        },
+        {
+          "start": 93.48,
+          "end": 93.76,
+          "word": " that",
+          "probability": 0.9989988207817078
+        },
+        {
+          "start": 93.76,
+          "end": 94.18,
+          "word": " button,",
+          "probability": 0.9993164539337158
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 95.0,
+      "end": 96.32,
+      "text": " We destroy the world.",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 95.0,
+          "end": 95.48,
+          "word": " We",
+          "probability": 0.25651681423187256
+        },
+        {
+          "start": 95.48,
+          "end": 95.76,
+          "word": " destroy",
+          "probability": 0.9328073859214783
+        },
+        {
+          "start": 95.76,
+          "end": 96.1,
+          "word": " the",
+          "probability": 0.9938160181045532
+        },
+        {
+          "start": 96.1,
+          "end": 96.32,
+          "word": " world.",
+          "probability": 0.9948115348815918
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 96.98,
+      "end": 98.08,
+      "text": " Chances are near zero.",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 96.98,
+          "end": 97.44,
+          "word": " Chances",
+          "probability": 0.9452991783618927
+        },
+        {
+          "start": 97.44,
+          "end": 97.66,
+          "word": " are",
+          "probability": 0.9473868012428284
+        },
+        {
+          "start": 97.66,
+          "end": 97.84,
+          "word": " near",
+          "probability": 0.9942286014556885
+        },
+        {
+          "start": 97.84,
+          "end": 98.08,
+          "word": " zero.",
+          "probability": 0.9674084782600403
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 99.74,
+      "end": 100.66,
+      "text": " Near zero.",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 99.74,
+          "end": 100.22,
+          "word": " Near",
+          "probability": 0.8234071135520935
+        },
+        {
+          "start": 100.22,
+          "end": 100.66,
+          "word": " zero.",
+          "probability": 0.978880763053894
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 101.24,
+      "end": 102.46,
+      "text": " What do you want from theory alone?",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 101.24,
+          "end": 101.4,
+          "word": " What",
+          "probability": 0.8282611966133118
+        },
+        {
+          "start": 101.4,
+          "end": 101.4,
+          "word": " do",
+          "probability": 0.9375415444374084
+        },
+        {
+          "start": 101.4,
+          "end": 101.5,
+          "word": " you",
+          "probability": 0.9932663440704346
+        },
+        {
+          "start": 101.5,
+          "end": 101.7,
+          "word": " want",
+          "probability": 0.9983488321304321
+        },
+        {
+          "start": 101.7,
+          "end": 101.96,
+          "word": " from",
+          "probability": 0.7748796939849854
+        },
+        {
+          "start": 101.96,
+          "end": 102.16,
+          "word": " theory",
+          "probability": 0.6923784613609314
+        },
+        {
+          "start": 102.16,
+          "end": 102.46,
+          "word": " alone?",
+          "probability": 0.8588762879371643
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 102.78,
+      "end": 104.26,
+      "text": " Zero would be nice.",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 102.78,
+          "end": 103.12,
+          "word": " Zero",
+          "probability": 0.9649214148521423
+        },
+        {
+          "start": 103.12,
+          "end": 103.92,
+          "word": " would",
+          "probability": 0.3985863924026489
+        },
+        {
+          "start": 103.92,
+          "end": 104.06,
+          "word": " be",
+          "probability": 0.9989039897918701
+        },
+        {
+          "start": 104.06,
+          "end": 104.26,
+          "word": " nice.",
+          "probability": 0.9986129999160767
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 104.76,
+      "end": 111.28,
+      "text": " This is a matter of life and death.",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 104.76,
+          "end": 105.0,
+          "word": " This",
+          "probability": 0.9527035355567932
+        },
+        {
+          "start": 110.22,
+          "end": 110.34,
+          "word": " is",
+          "probability": 0.9555136561393738
+        },
+        {
+          "start": 110.34,
+          "end": 110.46,
+          "word": " a",
+          "probability": 0.8765738010406494
+        },
+        {
+          "start": 110.46,
+          "end": 110.56,
+          "word": " matter",
+          "probability": 0.9853212237358093
+        },
+        {
+          "start": 110.56,
+          "end": 110.72,
+          "word": " of",
+          "probability": 0.996877908706665
+        },
+        {
+          "start": 110.72,
+          "end": 110.9,
+          "word": " life",
+          "probability": 0.9976813793182373
+        },
+        {
+          "start": 110.9,
+          "end": 111.08,
+          "word": " and",
+          "probability": 0.9847579002380371
+        },
+        {
+          "start": 111.08,
+          "end": 111.28,
+          "word": " death.",
+          "probability": 0.9976929426193237
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 112.74,
+      "end": 114.46,
+      "text": " I can't perform this miracle.",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 112.74,
+          "end": 113.22,
+          "word": " I",
+          "probability": 0.9385375380516052
+        },
+        {
+          "start": 113.22,
+          "end": 113.7,
+          "word": " can't",
+          "probability": 0.9409396052360535
+        },
+        {
+          "start": 113.7,
+          "end": 113.92,
+          "word": " perform",
+          "probability": 0.28408339619636536
+        },
+        {
+          "start": 113.92,
+          "end": 114.16,
+          "word": " this",
+          "probability": 0.9444504380226135
+        },
+        {
+          "start": 114.16,
+          "end": 114.46,
+          "word": " miracle.",
+          "probability": 0.9951987862586975
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 116.78,
+      "end": 117.94,
+      "text": " World War II would be over.",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 116.78,
+          "end": 116.98,
+          "word": " World",
+          "probability": 0.9524310827255249
+        },
+        {
+          "start": 116.98,
+          "end": 117.18,
+          "word": " War",
+          "probability": 0.8663709163665771
+        },
+        {
+          "start": 117.18,
+          "end": 117.46,
+          "word": " II",
+          "probability": 0.47947484254837036
+        },
+        {
+          "start": 117.46,
+          "end": 117.6,
+          "word": " would",
+          "probability": 0.9861754775047302
+        },
+        {
+          "start": 117.6,
+          "end": 117.72,
+          "word": " be",
+          "probability": 0.9974912405014038
+        },
+        {
+          "start": 117.72,
+          "end": 117.94,
+          "word": " over.",
+          "probability": 0.9989643096923828
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 118.76,
+      "end": 119.58,
+      "text": " Our boys would come home.",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 118.76,
+          "end": 118.82,
+          "word": " Our",
+          "probability": 0.9684523344039917
+        },
+        {
+          "start": 118.82,
+          "end": 119.04,
+          "word": " boys",
+          "probability": 0.9847961664199829
+        },
+        {
+          "start": 119.04,
+          "end": 119.22,
+          "word": " would",
+          "probability": 0.9944368600845337
+        },
+        {
+          "start": 119.22,
+          "end": 119.4,
+          "word": " come",
+          "probability": 0.9987585544586182
+        },
+        {
+          "start": 119.4,
+          "end": 119.58,
+          "word": " home.",
+          "probability": 0.9977547526359558
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 122.48,
+      "end": 123.52,
+      "text": " That's happening, isn't it?",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 122.48,
+          "end": 122.82,
+          "word": " That's",
+          "probability": 0.911179393529892
+        },
+        {
+          "start": 122.82,
+          "end": 123.02,
+          "word": " happening,",
+          "probability": 0.96897953748703
+        },
+        {
+          "start": 123.18,
+          "end": 123.4,
+          "word": " isn't",
+          "probability": 0.9945630133152008
+        },
+        {
+          "start": 123.4,
+          "end": 123.52,
+          "word": " it?",
+          "probability": 0.9990563988685608
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 127.69,
+      "end": 128.17,
+      "text": " World?",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 127.69,
+          "end": 128.17,
+          "word": " World?",
+          "probability": 0.6825902462005615
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 130.01,
+      "end": 131.29,
+      "text": " Well, remember this day.",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 130.01,
+          "end": 130.49,
+          "word": " Well,",
+          "probability": 0.4594596326351166
+        },
+        {
+          "start": 130.57,
+          "end": 130.71,
+          "word": " remember",
+          "probability": 0.9961372017860413
+        },
+        {
+          "start": 130.71,
+          "end": 131.01,
+          "word": " this",
+          "probability": 0.9973016977310181
+        },
+        {
+          "start": 131.01,
+          "end": 131.29,
+          "word": " day.",
+          "probability": 0.9780720472335815
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 134.84,
+      "end": 135.42,
+      "text": " I'll work here.",
+      "avg_logprob": -0.1734430948893229,
+      "no_speech_prob": 0.6002058386802673,
+      "words": [
+        {
+          "start": 134.84,
+          "end": 134.94,
+          "word": " I'll",
+          "probability": 0.6846125572919846
+        },
+        {
+          "start": 134.94,
+          "end": 135.14,
+          "word": " work",
+          "probability": 0.9900179505348206
+        },
+        {
+          "start": 135.14,
+          "end": 135.42,
+          "word": " here.",
+          "probability": 0.9961327314376831
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 135.42,
+      "end": 145.56,
+      "text": " Here, will ensure a peace mankind is never seen, until somebody be the same big as well.",
+      "avg_logprob": -0.5370192285897075,
+      "no_speech_prob": 0.31606706976890564,
+      "words": [
+        {
+          "start": 135.42,
+          "end": 135.52,
+          "word": " Here,",
+          "probability": 0.10706329345703125
+        },
+        {
+          "start": 135.58,
+          "end": 137.06,
+          "word": " will",
+          "probability": 0.8892848491668701
+        },
+        {
+          "start": 137.06,
+          "end": 137.28,
+          "word": " ensure",
+          "probability": 0.4417017102241516
+        },
+        {
+          "start": 137.28,
+          "end": 137.6,
+          "word": " a",
+          "probability": 0.3098904490470886
+        },
+        {
+          "start": 137.6,
+          "end": 137.8,
+          "word": " peace",
+          "probability": 0.8314789533615112
+        },
+        {
+          "start": 137.8,
+          "end": 138.04,
+          "word": " mankind",
+          "probability": 0.8016513586044312
+        },
+        {
+          "start": 138.04,
+          "end": 138.54,
+          "word": " is",
+          "probability": 0.5840657949447632
+        },
+        {
+          "start": 138.54,
+          "end": 138.76,
+          "word": " never",
+          "probability": 0.9970334768295288
+        },
+        {
+          "start": 138.76,
+          "end": 139.06,
+          "word": " seen,",
+          "probability": 0.9086315035820007
+        },
+        {
+          "start": 139.4,
+          "end": 139.78,
+          "word": " until",
+          "probability": 0.9523301720619202
+        },
+        {
+          "start": 144.26,
+          "end": 144.66,
+          "word": " somebody",
+          "probability": 0.9301932454109192
+        },
+        {
+          "start": 144.66,
+          "end": 144.84,
+          "word": " be",
+          "probability": 0.10163116455078125
+        },
+        {
+          "start": 144.84,
+          "end": 144.9,
+          "word": " the",
+          "probability": 0.7692709565162659
+        },
+        {
+          "start": 144.9,
+          "end": 145.08,
+          "word": " same",
+          "probability": 0.2236960232257843
+        },
+        {
+          "start": 145.08,
+          "end": 145.26,
+          "word": " big",
+          "probability": 0.2442323863506317
+        },
+        {
+          "start": 145.26,
+          "end": 145.36,
+          "word": " as",
+          "probability": 0.3654220998287201
+        },
+        {
+          "start": 145.36,
+          "end": 145.56,
+          "word": " well.",
+          "probability": 0.6801981925964355
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 150.04,
+      "end": 156.66,
+      "text": " You are the man who gave them the power to destroy themselves, and the world is not prepared.",
+      "avg_logprob": -0.5370192285897075,
+      "no_speech_prob": 0.31606706976890564,
+      "words": [
+        {
+          "start": 150.04,
+          "end": 150.48,
+          "word": " You",
+          "probability": 0.5959852933883667
+        },
+        {
+          "start": 150.48,
+          "end": 150.62,
+          "word": " are",
+          "probability": 0.7111462950706482
+        },
+        {
+          "start": 150.62,
+          "end": 150.74,
+          "word": " the",
+          "probability": 0.9797348380088806
+        },
+        {
+          "start": 150.74,
+          "end": 150.98,
+          "word": " man",
+          "probability": 0.7314878702163696
+        },
+        {
+          "start": 150.98,
+          "end": 151.36,
+          "word": " who",
+          "probability": 0.9811211228370667
+        },
+        {
+          "start": 151.36,
+          "end": 151.6,
+          "word": " gave",
+          "probability": 0.9956396818161011
+        },
+        {
+          "start": 151.6,
+          "end": 151.9,
+          "word": " them",
+          "probability": 0.984733521938324
+        },
+        {
+          "start": 151.9,
+          "end": 152.08,
+          "word": " the",
+          "probability": 0.9955947995185852
+        },
+        {
+          "start": 152.08,
+          "end": 152.38,
+          "word": " power",
+          "probability": 0.9984729886054993
+        },
+        {
+          "start": 152.38,
+          "end": 152.7,
+          "word": " to",
+          "probability": 0.9962301850318909
+        },
+        {
+          "start": 152.7,
+          "end": 153.24,
+          "word": " destroy",
+          "probability": 0.9981555342674255
+        },
+        {
+          "start": 153.24,
+          "end": 153.78,
+          "word": " themselves,",
+          "probability": 0.9960149526596069
+        },
+        {
+          "start": 153.84,
+          "end": 155.6,
+          "word": " and",
+          "probability": 0.9625911116600037
+        },
+        {
+          "start": 155.6,
+          "end": 155.74,
+          "word": " the",
+          "probability": 0.9971574544906616
+        },
+        {
+          "start": 155.74,
+          "end": 155.9,
+          "word": " world",
+          "probability": 0.9965834021568298
+        },
+        {
+          "start": 155.9,
+          "end": 156.12,
+          "word": " is",
+          "probability": 0.9957650899887085
+        },
+        {
+          "start": 156.12,
+          "end": 156.28,
+          "word": " not",
+          "probability": 0.9583657383918762
+        },
+        {
+          "start": 156.28,
+          "end": 156.66,
+          "word": " prepared.",
+          "probability": 0.9985601305961609
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "start": 169.34,
+      "end": 169.78,
+      "text": " Thanks!",
+      "avg_logprob": -0.5370192285897075,
+      "no_speech_prob": 0.31606706976890564,
+      "words": [
+        {
+          "start": 169.34,
+          "end": 169.78,
+          "word": " Thanks!",
+          "probability": 0.2450374811887741
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 175.35,
+      "end": 176.61,
+      "text": " Truman used to know what's next.",
+      "avg_logprob": -0.5370192285897075,
+      "no_speech_prob": 0.31606706976890564,
+      "words": [
+        {
+          "start": 175.35,
+          "end": 175.61,
+          "word": " Truman",
+          "probability": 0.6512323021888733
+        },
+        {
+          "start": 175.61,
+          "end": 175.91,
+          "word": " used",
+          "probability": 0.5496811270713806
+        },
+        {
+          "start": 175.91,
+          "end": 176.07,
+          "word": " to",
+          "probability": 0.9983227849006653
+        },
+        {
+          "start": 176.07,
+          "end": 176.21,
+          "word": " know",
+          "probability": 0.9974302649497986
+        },
+        {
+          "start": 176.21,
+          "end": 176.43,
+          "word": " what's",
+          "probability": 0.9769531488418579
+        },
+        {
+          "start": 176.43,
+          "end": 176.61,
+          "word": " next.",
+          "probability": 0.9994480013847351
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 177.29,
+      "end": 177.85,
+      "text": " What's next?",
+      "avg_logprob": -0.5370192285897075,
+      "no_speech_prob": 0.31606706976890564,
+      "words": [
+        {
+          "start": 177.29,
+          "end": 177.77,
+          "word": " What's",
+          "probability": 0.7249627113342285
+        },
+        {
+          "start": 177.77,
+          "end": 177.85,
+          "word": " next?",
+          "probability": 0.9982039928436279
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 178.29,
+      "end": 178.53,
+      "text": " One.",
+      "avg_logprob": -0.5370192285897075,
+      "no_speech_prob": 0.31606706976890564,
+      "words": [
+        {
+          "start": 178.29,
+          "end": 178.53,
+          "word": " One.",
+          "probability": 0.6315152645111084
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 4.378759860992432
+}

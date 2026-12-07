@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\documents\\html\\sec-resignation-20261111-filed-20261112.html",
+    "status": "ERROR",
+    "error": "<HTTPError 403: 'Forbidden'>"
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\documents\\html\\sec-reinstatement-20261122-filed-20261123.html",
+    "status": "ERROR",
+    "error": "<HTTPError 403: 'Forbidden'>"
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\documents\\html\\sec-reinstatement-release-20261123.html",
+    "status": "ERROR",
+    "error": "<HTTPError 403: 'Forbidden'>"
+  },
+  {
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000101287098000618/0001012870-98-000618.txt",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\documents\\html\\sega-s1-19980306.txt",
+    "status": "ERROR",
+    "error": "<HTTPError 403: 'Forbidden'>"
+  }
+]

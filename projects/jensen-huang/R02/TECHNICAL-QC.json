@@ -1,0 +1,640 @@
+{
+  "timeline_version": "TIMING-R3: final complete DX boundaries plus S008 high-resolution same-hearing photograph and restrained reframing",
+  "files": {
+    "english_master": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-DIRECTORS-ASSEMBLY-V1.mp4",
+      "sha256": "E2B5C09249B6A44F0EA622F88EB6720975A8C0B779698DFB00964D715BCAE761",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "profile": "High",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "bit_rate": "2864569",
+            "nb_frames": "4080",
+            "nb_read_frames": "4080"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "profile": "LC",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "bit_rate": "240208",
+            "nb_frames": "7970",
+            "nb_read_frames": "7969"
+          }
+        ],
+        "format": {
+          "filename": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-DIRECTORS-ASSEMBLY-V1.mp4",
+          "start_time": "0.000000",
+          "duration": "170.000000",
+          "size": "66096487",
+          "bit_rate": "3110422"
+        }
+      },
+      "verified_frames": 4080,
+      "checks": {
+        "frames_4080": true,
+        "fps_24": true,
+        "duration_170": true,
+        "expected_resolution": true,
+        "h264": true,
+        "audio_presence_expected": true,
+        "aac_when_audio_present": true,
+        "complete_decode_without_error": true
+      }
+    },
+    "chinese_review": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-ZH-REVIEW-V1.mp4",
+      "sha256": "619E9B3DDB0568659696F1E736362AF12590B6BE392BA41C5D14C82D4680544F",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "profile": "High",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "bit_rate": "2836197",
+            "nb_frames": "4080",
+            "nb_read_frames": "4080"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "profile": "LC",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "bit_rate": "240208",
+            "nb_frames": "7970",
+            "nb_read_frames": "7969"
+          }
+        ],
+        "format": {
+          "filename": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-ZH-REVIEW-V1.mp4",
+          "start_time": "0.000000",
+          "duration": "170.000000",
+          "size": "65493594",
+          "bit_rate": "3082051"
+        }
+      },
+      "verified_frames": 4080,
+      "checks": {
+        "frames_4080": true,
+        "fps_24": true,
+        "duration_170": true,
+        "expected_resolution": true,
+        "h264": true,
+        "audio_presence_expected": true,
+        "aac_when_audio_present": true,
+        "complete_decode_without_error": true
+      }
+    },
+    "no_hard_subs": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-NO-SUBS-V1.mp4",
+      "sha256": "AD20A177DE301F98A9AEE42643F415D54AB32FDF713AC231D836F49EB545B6EA",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "profile": "High",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "bit_rate": "2903114",
+            "nb_frames": "4080",
+            "nb_read_frames": "4080"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "profile": "LC",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "bit_rate": "240208",
+            "nb_frames": "7970",
+            "nb_read_frames": "7969"
+          }
+        ],
+        "format": {
+          "filename": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-NO-SUBS-V1.mp4",
+          "start_time": "0.000000",
+          "duration": "170.000000",
+          "size": "66915562",
+          "bit_rate": "3148967"
+        }
+      },
+      "verified_frames": 4080,
+      "checks": {
+        "frames_4080": true,
+        "fps_24": true,
+        "duration_170": true,
+        "expected_resolution": true,
+        "h264": true,
+        "audio_presence_expected": true,
+        "aac_when_audio_present": true,
+        "complete_decode_without_error": true
+      }
+    },
+    "review_proxy": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-REVIEW-PROXY-V1.mp4",
+      "sha256": "07D5B9BBE07AFFF7920279816E52D8F5046CBE0DBFC691B69DB0A197A010EC2E",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "profile": "High",
+            "codec_type": "video",
+            "width": 960,
+            "height": 540,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "bit_rate": "209468",
+            "nb_frames": "4080",
+            "nb_read_frames": "4080"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "profile": "LC",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "bit_rate": "124062",
+            "nb_frames": "7970",
+            "nb_read_frames": "7969"
+          }
+        ],
+        "format": {
+          "filename": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-REVIEW-PROXY-V1.mp4",
+          "start_time": "0.000000",
+          "duration": "170.000000",
+          "size": "7207335",
+          "bit_rate": "339168"
+        }
+      },
+      "verified_frames": 4080,
+      "checks": {
+        "frames_4080": true,
+        "fps_24": true,
+        "duration_170": true,
+        "expected_resolution": true,
+        "h264": true,
+        "audio_presence_expected": true,
+        "aac_when_audio_present": true,
+        "complete_decode_without_error": true
+      }
+    },
+    "clean_picture": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-CLEAN-TIMING-R3.mp4",
+      "sha256": "231A1E3DBE447800EADF98AA7623F4C59A3CE192DCC0E304A55E776046144C0E",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "profile": "High",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "bit_rate": "2903114",
+            "nb_frames": "4080",
+            "nb_read_frames": "4080"
+          }
+        ],
+        "format": {
+          "filename": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-CLEAN-TIMING-R3.mp4",
+          "start_time": "0.000000",
+          "duration": "170.000000",
+          "size": "61741517",
+          "bit_rate": "2905483"
+        }
+      },
+      "verified_frames": 4080,
+      "checks": {
+        "frames_4080": true,
+        "fps_24": true,
+        "duration_170": true,
+        "expected_resolution": true,
+        "h264": true,
+        "audio_presence_expected": true,
+        "aac_when_audio_present": true,
+        "complete_decode_without_error": true
+      }
+    }
+  },
+  "decode": {
+    "english_master": {
+      "returncode": 0,
+      "stderr": ""
+    },
+    "chinese_review": {
+      "returncode": 0,
+      "stderr": ""
+    },
+    "no_hard_subs": {
+      "returncode": 0,
+      "stderr": ""
+    },
+    "review_proxy": {
+      "returncode": 0,
+      "stderr": ""
+    },
+    "clean_picture": {
+      "returncode": 0,
+      "stderr": ""
+    }
+  },
+  "loudness": {
+    "english_master": {
+      "input_i": "-16.18",
+      "input_tp": "-0.96",
+      "input_lra": "8.30",
+      "input_thresh": "-26.69",
+      "output_i": "-15.70",
+      "output_tp": "-1.50",
+      "output_lra": "8.10",
+      "output_thresh": "-26.02",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.30"
+    },
+    "chinese_review": {
+      "input_i": "-16.18",
+      "input_tp": "-0.96",
+      "input_lra": "8.30",
+      "input_thresh": "-26.69",
+      "output_i": "-15.70",
+      "output_tp": "-1.50",
+      "output_lra": "8.10",
+      "output_thresh": "-26.02",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.30"
+    },
+    "no_hard_subs": {
+      "input_i": "-16.18",
+      "input_tp": "-0.96",
+      "input_lra": "8.30",
+      "input_thresh": "-26.69",
+      "output_i": "-15.70",
+      "output_tp": "-1.50",
+      "output_lra": "8.10",
+      "output_thresh": "-26.02",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.30"
+    },
+    "review_proxy": {
+      "input_i": "-16.21",
+      "input_tp": "-0.59",
+      "input_lra": "8.30",
+      "input_thresh": "-26.72",
+      "output_i": "-15.70",
+      "output_tp": "-1.50",
+      "output_lra": "8.00",
+      "output_thresh": "-26.02",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.30"
+    }
+  },
+  "picture_detection": {
+    "returncode": 0,
+    "black_intervals": [
+      {
+        "start": 60.5,
+        "end": 64.0,
+        "duration": 3.5
+      }
+    ],
+    "freeze_intervals": [
+      {
+        "start": 60.5
+      },
+      {
+        "start": 67.5
+      },
+      {
+        "start": 75.0
+      },
+      {
+        "start": 102.708333
+      },
+      {
+        "start": 105.416667
+      },
+      {
+        "start": 110.791667
+      },
+      {
+        "start": 113.333333
+      },
+      {
+        "start": 164.958333
+      }
+    ],
+    "manual_context_classification": {
+      "black_intervals": [
+        {
+          "start": 60.5,
+          "end": 64.0,
+          "shot_id": "S013",
+          "shot_type": "black",
+          "classification": "PLANNED_STATIC_CARD_DOCUMENT_OR_TITLE",
+          "expected": true
+        }
+      ],
+      "freeze_intervals": [
+        {
+          "start": 60.5,
+          "shot_id": "S013",
+          "shot_type": "black",
+          "classification": "PLANNED_STATIC_CARD_DOCUMENT_OR_TITLE",
+          "expected": true
+        },
+        {
+          "start": 67.5,
+          "shot_id": "S015",
+          "shot_type": "black",
+          "classification": "PLANNED_STATIC_CARD_DOCUMENT_OR_TITLE",
+          "expected": true
+        },
+        {
+          "start": 75.0,
+          "shot_id": "S018",
+          "shot_type": "black",
+          "classification": "PLANNED_STATIC_CARD_DOCUMENT_OR_TITLE",
+          "expected": true
+        },
+        {
+          "start": 102.708333,
+          "shot_id": "S028",
+          "shot_type": "black",
+          "classification": "PLANNED_STATIC_CARD_DOCUMENT_OR_TITLE",
+          "expected": true
+        },
+        {
+          "start": 105.416667,
+          "shot_id": "S029",
+          "shot_type": "black",
+          "classification": "PLANNED_STATIC_CARD_DOCUMENT_OR_TITLE",
+          "expected": true
+        },
+        {
+          "start": 110.791667,
+          "shot_id": "S030",
+          "shot_type": "document",
+          "classification": "PLANNED_STATIC_CARD_DOCUMENT_OR_TITLE",
+          "expected": true
+        },
+        {
+          "start": 113.333333,
+          "shot_id": "S032",
+          "shot_type": "black",
+          "classification": "PLANNED_STATIC_CARD_DOCUMENT_OR_TITLE",
+          "expected": true
+        },
+        {
+          "start": 164.958333,
+          "shot_id": "S037",
+          "shot_type": "black",
+          "classification": "PLANNED_STATIC_CARD_DOCUMENT_OR_TITLE",
+          "expected": true
+        }
+      ],
+      "unexpected_black_intervals": [],
+      "unexpected_freeze_intervals": [],
+      "basis": "Each detector candidate was mapped to the final timeline and the final encoded contact sheets were visually inspected."
+    }
+  },
+  "silence_detection": {
+    "start_times": [
+      163.182646
+    ],
+    "end_times": [
+      170.005333
+    ],
+    "expected_artistic_silence_start": 163.48,
+    "expected_end": 170.0,
+    "raw_log": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\qc\\final-logs\\english-master-silence.log"
+  },
+  "sample_peak_analysis": {
+    "source": "research/final-audio-envelope.json",
+    "domain": "Final English master AAC decoded to stereo float32 without downmix",
+    "decoded_peak_dbfs": -0.993,
+    "samples_at_or_above_full_scale": 0,
+    "samples_at_or_above_minus_0_0008_dbfs": 0,
+    "clipping_pass": true,
+    "planned_silence": {
+      "start": 163.48,
+      "end": 170.0,
+      "rms_dbfs": -157.95,
+      "peak_dbfs": -120.586,
+      "expected": "Near digital silence after AAC decode; small codec noise is acceptable."
+    },
+    "raw_astats_log": null
+  },
+  "otio_mapping": {
+    "tracks": 4,
+    "video_clips": 38,
+    "video_clip_frame_sum": 4080,
+    "expected_frames": 4080,
+    "subtitle_metadata_cues": 22,
+    "valid": true
+  },
+  "subtitle_file_validation": {
+    "valid": true,
+    "cue_count": 22,
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "first_cue": 6.15,
+    "last_cue_end": 163.1,
+    "timeline_revision": "TIMING-R2: recovery-verified complete sentence boundaries; DX06 restored through here in the United States; DX10 excludes the following sentence",
+    "checks": [
+      "ordered",
+      "non_overlapping",
+      "inside_linked_DX_event",
+      "SRT_and_ASS_generated"
+    ],
+    "verbatim_corrections": {
+      "opening": "many people / but ultimately, yes",
+      "closing_question": "you or Donald Trump?",
+      "closing_answer": "In a statement made by them, it is their assessment.",
+      "early_cofounding": "here in the United States",
+      "final_rules": "Look, this is exactly why ...; next sentence excluded"
+    },
+    "subtitle_content_unchanged_in_TIMING_R3": true,
+    "note": "TIMING-R2 is the last subtitle-content revision; TIMING-R3 changed only S008 picture."
+  },
+  "visual_review_materials": {
+    "shot_midpoints": 38,
+    "english_subtitle_frames": 22,
+    "chinese_subtitle_frames": 22,
+    "shot_contact_sheet": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\qc\\FINAL-SHOT-CONTACT-SHEET.jpg",
+    "english_contact_sheet": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\qc\\FINAL-SUBTITLES-EN-CONTACT-SHEET.jpg",
+    "chinese_contact_sheet": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\qc\\FINAL-SUBTITLES-ZH-CONTACT-SHEET.jpg"
+  },
+  "automatic_core_pass": true,
+  "status": "PASS_LOCAL_DIRECTOR_ASSEMBLY_TECHNICAL_QC",
+  "limitations": [
+    "Visual approval is based on actual encoded frame sampling, not a continuous theatrical playback session.",
+    "No continuous subjective listening or lip-sync judgement is claimed; objective stream/timeline/audio checks and targeted DX ASR were completed.",
+    "AAC decoding adds about 5.33 ms of codec padding beyond the 170.000 s container; both stream start times are zero.",
+    "Silence detector begins about 0.30 s before the exact 163.48 s mute because the planned fade falls below threshold; decoded planned-silence RMS is about -158 dBFS.",
+    "Rights clearance remains pending for every asset; do not publish."
+  ],
+  "av_sync": {
+    "video_start_time": 0.0,
+    "audio_start_time": 0.0,
+    "start_time_delta_seconds": 0.0,
+    "video_duration": 170.0,
+    "audio_duration": 170.0,
+    "decoded_aac_seconds": 170.00533333333334,
+    "codec_padding_seconds": 0.005333333333339851,
+    "timeline_DX_and_subtitle_mapping_valid": true,
+    "status": "PASS_CONTAINER_AND_TIMELINE; continuous perceptual lip-sync review not performed"
+  },
+  "audio_envelope": {
+    "chapters": [
+      {
+        "chapter": "I 证人",
+        "start": 0,
+        "end": 18,
+        "rms_dbfs": -20.83,
+        "peak_dbfs": -1.015
+      },
+      {
+        "chapter": "II 来处",
+        "start": 18,
+        "end": 46,
+        "rms_dbfs": -17.75,
+        "peak_dbfs": -0.998
+      },
+      {
+        "chapter": "III 错误",
+        "start": 46,
+        "end": 69,
+        "rms_dbfs": -23.222,
+        "peak_dbfs": -9.717
+      },
+      {
+        "chapter": "IV 机器",
+        "start": 69,
+        "end": 100,
+        "rms_dbfs": -20.302,
+        "peak_dbfs": -0.994
+      },
+      {
+        "chapter": "V 失去与归来",
+        "start": 100,
+        "end": 130,
+        "rms_dbfs": -18.134,
+        "peak_dbfs": -0.993
+      },
+      {
+        "chapter": "VI 回答",
+        "start": 130,
+        "end": 163.48,
+        "rms_dbfs": -18.497,
+        "peak_dbfs": -0.994
+      },
+      {
+        "chapter": "VII 未决",
+        "start": 163.48,
+        "end": 170,
+        "rms_dbfs": -157.946,
+        "peak_dbfs": -120.586
+      }
+    ],
+    "note": "RMS is an editorial envelope diagnostic, not integrated LUFS. Final loudness and true peak are in TECHNICAL-QC.json."
+  },
+  "manual_visual_review": {
+    "status": "COMPLETE_SAMPLED_FRAME_REVIEW",
+    "shot_midpoints_inspected": 38,
+    "english_subtitle_frames_inspected": 22,
+    "chinese_subtitle_frames_inspected": 22,
+    "S008_R3_full_resolution_EN_and_ZH_frames_inspected": true,
+    "materials": {
+      "shot_midpoints": 38,
+      "english_subtitle_frames": 22,
+      "chinese_subtitle_frames": 22,
+      "shot_contact_sheet": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\qc\\FINAL-SHOT-CONTACT-SHEET.jpg",
+      "english_contact_sheet": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\qc\\FINAL-SUBTITLES-EN-CONTACT-SHEET.jpg",
+      "chinese_contact_sheet": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\qc\\FINAL-SUBTITLES-ZH-CONTACT-SHEET.jpg"
+    },
+    "observations": [
+      "No sampled subtitle clipping or collision with active picture; subtitles sit in the lower letterbox bar.",
+      "S008 now uses the same-hearing 1280x720 original photograph instead of the former 287x382 crop.",
+      "Planned quote cards, date cards, pause and title cards account for all black/freeze detector candidates.",
+      "Dense document pages are identifiable and key captions are readable; this review does not claim every line of body copy is legible at 1080p."
+    ],
+    "not_performed": [
+      "Continuous real-time theatrical viewing",
+      "Continuous subjective music/lip-sync listening pass"
+    ]
+  },
+  "technical_pass": true,
+  "rights_release_status": "PENDING / LOCAL DIRECTOR REVIEW ONLY; technical pass is not rights clearance."
+}

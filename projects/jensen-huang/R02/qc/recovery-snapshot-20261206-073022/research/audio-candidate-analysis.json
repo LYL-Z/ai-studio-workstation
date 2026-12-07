@@ -1,0 +1,1514 @@
+[
+  {
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\MX\\mx-zabriskie-what-does-anybody-know.wav",
+    "status": "OK",
+    "sample_rate": 22050,
+    "duration_s": 256.57473922902494,
+    "integrated_rms_db": -15.28,
+    "windows": [
+      {
+        "start": 0.0,
+        "rms_db": -18.81,
+        "peak_db": -1.25,
+        "centroid_hz": 528.3
+      },
+      {
+        "start": 5.0,
+        "rms_db": -20.03,
+        "peak_db": -0.49,
+        "centroid_hz": 582.5
+      },
+      {
+        "start": 10.0,
+        "rms_db": -19.85,
+        "peak_db": -0.48,
+        "centroid_hz": 638.5
+      },
+      {
+        "start": 15.0,
+        "rms_db": -18.02,
+        "peak_db": -0.51,
+        "centroid_hz": 555.8
+      },
+      {
+        "start": 20.0,
+        "rms_db": -21.73,
+        "peak_db": -0.67,
+        "centroid_hz": 555.0
+      },
+      {
+        "start": 25.0,
+        "rms_db": -19.16,
+        "peak_db": -0.55,
+        "centroid_hz": 591.6
+      },
+      {
+        "start": 30.0,
+        "rms_db": -14.5,
+        "peak_db": -0.49,
+        "centroid_hz": 481.5
+      },
+      {
+        "start": 35.0,
+        "rms_db": -15.95,
+        "peak_db": -0.68,
+        "centroid_hz": 488.5
+      },
+      {
+        "start": 40.0,
+        "rms_db": -14.66,
+        "peak_db": -0.75,
+        "centroid_hz": 562.5
+      },
+      {
+        "start": 45.0,
+        "rms_db": -14.33,
+        "peak_db": -0.18,
+        "centroid_hz": 493.1
+      },
+      {
+        "start": 50.0,
+        "rms_db": -15.14,
+        "peak_db": -0.65,
+        "centroid_hz": 515.3
+      },
+      {
+        "start": 55.0,
+        "rms_db": -14.8,
+        "peak_db": -0.43,
+        "centroid_hz": 506.1
+      },
+      {
+        "start": 60.0,
+        "rms_db": -15.51,
+        "peak_db": -0.96,
+        "centroid_hz": 878.0
+      },
+      {
+        "start": 65.0,
+        "rms_db": -15.73,
+        "peak_db": -0.46,
+        "centroid_hz": 621.5
+      },
+      {
+        "start": 70.0,
+        "rms_db": -13.61,
+        "peak_db": -0.47,
+        "centroid_hz": 544.1
+      },
+      {
+        "start": 75.0,
+        "rms_db": -13.79,
+        "peak_db": -0.09,
+        "centroid_hz": 533.3
+      },
+      {
+        "start": 80.0,
+        "rms_db": -14.87,
+        "peak_db": -0.51,
+        "centroid_hz": 630.1
+      },
+      {
+        "start": 85.0,
+        "rms_db": -13.79,
+        "peak_db": -0.44,
+        "centroid_hz": 541.4
+      },
+      {
+        "start": 90.0,
+        "rms_db": -14.59,
+        "peak_db": -0.37,
+        "centroid_hz": 1056.5
+      },
+      {
+        "start": 95.0,
+        "rms_db": -16.66,
+        "peak_db": -0.6,
+        "centroid_hz": 638.6
+      },
+      {
+        "start": 100.0,
+        "rms_db": -13.22,
+        "peak_db": -0.45,
+        "centroid_hz": 558.1
+      },
+      {
+        "start": 105.0,
+        "rms_db": -14.89,
+        "peak_db": -0.66,
+        "centroid_hz": 628.1
+      },
+      {
+        "start": 110.0,
+        "rms_db": -15.73,
+        "peak_db": -0.57,
+        "centroid_hz": 669.3
+      },
+      {
+        "start": 115.0,
+        "rms_db": -13.0,
+        "peak_db": -0.52,
+        "centroid_hz": 541.2
+      },
+      {
+        "start": 120.0,
+        "rms_db": -14.6,
+        "peak_db": -0.52,
+        "centroid_hz": 1092.5
+      },
+      {
+        "start": 125.0,
+        "rms_db": -15.31,
+        "peak_db": -0.6,
+        "centroid_hz": 591.6
+      },
+      {
+        "start": 130.0,
+        "rms_db": -14.05,
+        "peak_db": -0.39,
+        "centroid_hz": 602.6
+      },
+      {
+        "start": 135.0,
+        "rms_db": -15.41,
+        "peak_db": -0.5,
+        "centroid_hz": 599.1
+      },
+      {
+        "start": 140.0,
+        "rms_db": -14.95,
+        "peak_db": -0.51,
+        "centroid_hz": 716.5
+      },
+      {
+        "start": 145.0,
+        "rms_db": -14.16,
+        "peak_db": -0.6,
+        "centroid_hz": 629.9
+      },
+      {
+        "start": 150.0,
+        "rms_db": -14.09,
+        "peak_db": -0.54,
+        "centroid_hz": 1096.9
+      },
+      {
+        "start": 155.0,
+        "rms_db": -14.18,
+        "peak_db": -0.25,
+        "centroid_hz": 621.2
+      },
+      {
+        "start": 160.0,
+        "rms_db": -14.09,
+        "peak_db": -0.45,
+        "centroid_hz": 556.6
+      },
+      {
+        "start": 165.0,
+        "rms_db": -12.86,
+        "peak_db": -0.22,
+        "centroid_hz": 488.8
+      },
+      {
+        "start": 170.0,
+        "rms_db": -13.74,
+        "peak_db": -0.4,
+        "centroid_hz": 566.1
+      },
+      {
+        "start": 175.0,
+        "rms_db": -14.19,
+        "peak_db": -0.49,
+        "centroid_hz": 565.7
+      },
+      {
+        "start": 180.0,
+        "rms_db": -14.32,
+        "peak_db": -0.47,
+        "centroid_hz": 958.6
+      },
+      {
+        "start": 185.0,
+        "rms_db": -13.76,
+        "peak_db": -0.7,
+        "centroid_hz": 628.6
+      },
+      {
+        "start": 190.0,
+        "rms_db": -14.3,
+        "peak_db": -0.34,
+        "centroid_hz": 640.9
+      },
+      {
+        "start": 195.0,
+        "rms_db": -13.38,
+        "peak_db": -0.4,
+        "centroid_hz": 602.4
+      },
+      {
+        "start": 200.0,
+        "rms_db": -12.61,
+        "peak_db": -0.76,
+        "centroid_hz": 616.6
+      },
+      {
+        "start": 205.0,
+        "rms_db": -14.33,
+        "peak_db": -0.4,
+        "centroid_hz": 684.1
+      },
+      {
+        "start": 210.0,
+        "rms_db": -14.79,
+        "peak_db": -0.88,
+        "centroid_hz": 688.7
+      },
+      {
+        "start": 215.0,
+        "rms_db": -17.57,
+        "peak_db": -0.74,
+        "centroid_hz": 784.1
+      },
+      {
+        "start": 220.0,
+        "rms_db": -18.58,
+        "peak_db": -0.61,
+        "centroid_hz": 606.6
+      },
+      {
+        "start": 225.0,
+        "rms_db": -19.53,
+        "peak_db": -0.87,
+        "centroid_hz": 627.3
+      },
+      {
+        "start": 230.0,
+        "rms_db": -16.2,
+        "peak_db": -0.5,
+        "centroid_hz": 541.4
+      },
+      {
+        "start": 235.0,
+        "rms_db": -20.08,
+        "peak_db": -0.74,
+        "centroid_hz": 539.0
+      },
+      {
+        "start": 240.0,
+        "rms_db": -18.21,
+        "peak_db": -0.65,
+        "centroid_hz": 567.0
+      },
+      {
+        "start": 245.0,
+        "rms_db": -26.41,
+        "peak_db": -11.01,
+        "centroid_hz": 1685.7
+      },
+      {
+        "start": 250.0,
+        "rms_db": -48.88,
+        "peak_db": -30.41,
+        "centroid_hz": 1244.9
+      },
+      {
+        "start": 255.0,
+        "rms_db": -103.37,
+        "peak_db": -84.04,
+        "centroid_hz": 1465.7
+      }
+    ]
+  },
+  {
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\MX\\mx-yamaha-ambient.wav",
+    "status": "OK",
+    "sample_rate": 22050,
+    "duration_s": 197.75410430839003,
+    "integrated_rms_db": -16.57,
+    "windows": [
+      {
+        "start": 0.0,
+        "rms_db": -19.02,
+        "peak_db": -6.93,
+        "centroid_hz": 458.0
+      },
+      {
+        "start": 5.0,
+        "rms_db": -20.74,
+        "peak_db": -7.77,
+        "centroid_hz": 492.2
+      },
+      {
+        "start": 10.0,
+        "rms_db": -18.61,
+        "peak_db": -7.54,
+        "centroid_hz": 532.1
+      },
+      {
+        "start": 15.0,
+        "rms_db": -17.75,
+        "peak_db": -5.01,
+        "centroid_hz": 467.7
+      },
+      {
+        "start": 20.0,
+        "rms_db": -19.13,
+        "peak_db": -6.52,
+        "centroid_hz": 480.2
+      },
+      {
+        "start": 25.0,
+        "rms_db": -20.17,
+        "peak_db": -7.24,
+        "centroid_hz": 579.1
+      },
+      {
+        "start": 30.0,
+        "rms_db": -19.28,
+        "peak_db": -7.37,
+        "centroid_hz": 613.8
+      },
+      {
+        "start": 35.0,
+        "rms_db": -18.14,
+        "peak_db": -7.19,
+        "centroid_hz": 656.9
+      },
+      {
+        "start": 40.0,
+        "rms_db": -18.69,
+        "peak_db": -5.82,
+        "centroid_hz": 832.9
+      },
+      {
+        "start": 45.0,
+        "rms_db": -15.74,
+        "peak_db": -3.79,
+        "centroid_hz": 683.8
+      },
+      {
+        "start": 50.0,
+        "rms_db": -15.64,
+        "peak_db": -4.45,
+        "centroid_hz": 794.0
+      },
+      {
+        "start": 55.0,
+        "rms_db": -15.79,
+        "peak_db": -4.17,
+        "centroid_hz": 774.9
+      },
+      {
+        "start": 60.0,
+        "rms_db": -15.12,
+        "peak_db": -2.81,
+        "centroid_hz": 814.3
+      },
+      {
+        "start": 65.0,
+        "rms_db": -14.76,
+        "peak_db": -3.33,
+        "centroid_hz": 779.1
+      },
+      {
+        "start": 70.0,
+        "rms_db": -15.59,
+        "peak_db": -3.65,
+        "centroid_hz": 746.5
+      },
+      {
+        "start": 75.0,
+        "rms_db": -13.39,
+        "peak_db": -2.01,
+        "centroid_hz": 859.1
+      },
+      {
+        "start": 80.0,
+        "rms_db": -14.72,
+        "peak_db": -3.77,
+        "centroid_hz": 702.6
+      },
+      {
+        "start": 85.0,
+        "rms_db": -15.66,
+        "peak_db": -3.5,
+        "centroid_hz": 814.3
+      },
+      {
+        "start": 90.0,
+        "rms_db": -15.62,
+        "peak_db": -3.69,
+        "centroid_hz": 841.9
+      },
+      {
+        "start": 95.0,
+        "rms_db": -15.97,
+        "peak_db": -2.77,
+        "centroid_hz": 890.1
+      },
+      {
+        "start": 100.0,
+        "rms_db": -13.46,
+        "peak_db": -2.37,
+        "centroid_hz": 918.9
+      },
+      {
+        "start": 105.0,
+        "rms_db": -13.42,
+        "peak_db": -1.03,
+        "centroid_hz": 824.4
+      },
+      {
+        "start": 110.0,
+        "rms_db": -15.12,
+        "peak_db": -4.08,
+        "centroid_hz": 694.4
+      },
+      {
+        "start": 115.0,
+        "rms_db": -17.51,
+        "peak_db": -4.5,
+        "centroid_hz": 848.0
+      },
+      {
+        "start": 120.0,
+        "rms_db": -18.77,
+        "peak_db": -7.37,
+        "centroid_hz": 597.1
+      },
+      {
+        "start": 125.0,
+        "rms_db": -18.33,
+        "peak_db": -6.0,
+        "centroid_hz": 572.9
+      },
+      {
+        "start": 130.0,
+        "rms_db": -18.76,
+        "peak_db": -6.68,
+        "centroid_hz": 609.5
+      },
+      {
+        "start": 135.0,
+        "rms_db": -17.38,
+        "peak_db": -5.28,
+        "centroid_hz": 603.6
+      },
+      {
+        "start": 140.0,
+        "rms_db": -16.77,
+        "peak_db": -3.64,
+        "centroid_hz": 722.9
+      },
+      {
+        "start": 145.0,
+        "rms_db": -16.01,
+        "peak_db": -3.18,
+        "centroid_hz": 688.5
+      },
+      {
+        "start": 150.0,
+        "rms_db": -15.28,
+        "peak_db": -3.09,
+        "centroid_hz": 727.5
+      },
+      {
+        "start": 155.0,
+        "rms_db": -16.13,
+        "peak_db": -3.55,
+        "centroid_hz": 734.6
+      },
+      {
+        "start": 160.0,
+        "rms_db": -16.1,
+        "peak_db": -3.09,
+        "centroid_hz": 717.0
+      },
+      {
+        "start": 165.0,
+        "rms_db": -15.37,
+        "peak_db": -2.65,
+        "centroid_hz": 818.6
+      },
+      {
+        "start": 170.0,
+        "rms_db": -16.24,
+        "peak_db": -3.59,
+        "centroid_hz": 712.6
+      },
+      {
+        "start": 175.0,
+        "rms_db": -17.82,
+        "peak_db": -6.07,
+        "centroid_hz": 689.3
+      },
+      {
+        "start": 180.0,
+        "rms_db": -18.34,
+        "peak_db": -6.0,
+        "centroid_hz": 766.8
+      },
+      {
+        "start": 185.0,
+        "rms_db": -19.06,
+        "peak_db": -7.07,
+        "centroid_hz": 904.4
+      },
+      {
+        "start": 190.0,
+        "rms_db": -22.32,
+        "peak_db": -8.78,
+        "centroid_hz": 1046.2
+      },
+      {
+        "start": 195.0,
+        "rms_db": -61.51,
+        "peak_db": -44.9,
+        "centroid_hz": 4095.5
+      }
+    ]
+  },
+  {
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\MX\\mx-antti-luode.wav",
+    "status": "OK",
+    "sample_rate": 22050,
+    "duration_s": 184.64761904761906,
+    "integrated_rms_db": -16.16,
+    "windows": [
+      {
+        "start": 0.0,
+        "rms_db": -28.35,
+        "peak_db": -12.75,
+        "centroid_hz": 2322.5
+      },
+      {
+        "start": 5.0,
+        "rms_db": -24.34,
+        "peak_db": -9.79,
+        "centroid_hz": 2606.9
+      },
+      {
+        "start": 10.0,
+        "rms_db": -21.69,
+        "peak_db": -6.62,
+        "centroid_hz": 2370.1
+      },
+      {
+        "start": 15.0,
+        "rms_db": -20.03,
+        "peak_db": -6.27,
+        "centroid_hz": 1898.3
+      },
+      {
+        "start": 20.0,
+        "rms_db": -20.67,
+        "peak_db": -5.73,
+        "centroid_hz": 1907.2
+      },
+      {
+        "start": 25.0,
+        "rms_db": -20.81,
+        "peak_db": -6.69,
+        "centroid_hz": 2005.5
+      },
+      {
+        "start": 30.0,
+        "rms_db": -21.37,
+        "peak_db": -4.15,
+        "centroid_hz": 2206.8
+      },
+      {
+        "start": 35.0,
+        "rms_db": -19.12,
+        "peak_db": -3.01,
+        "centroid_hz": 3369.9
+      },
+      {
+        "start": 40.0,
+        "rms_db": -20.49,
+        "peak_db": -3.39,
+        "centroid_hz": 3392.4
+      },
+      {
+        "start": 45.0,
+        "rms_db": -18.73,
+        "peak_db": -3.55,
+        "centroid_hz": 3242.7
+      },
+      {
+        "start": 50.0,
+        "rms_db": -19.69,
+        "peak_db": -4.35,
+        "centroid_hz": 3276.9
+      },
+      {
+        "start": 55.0,
+        "rms_db": -15.51,
+        "peak_db": -1.43,
+        "centroid_hz": 1917.7
+      },
+      {
+        "start": 60.0,
+        "rms_db": -15.12,
+        "peak_db": -1.38,
+        "centroid_hz": 1769.4
+      },
+      {
+        "start": 65.0,
+        "rms_db": -15.4,
+        "peak_db": -1.58,
+        "centroid_hz": 2067.2
+      },
+      {
+        "start": 70.0,
+        "rms_db": -15.26,
+        "peak_db": -1.15,
+        "centroid_hz": 1799.8
+      },
+      {
+        "start": 75.0,
+        "rms_db": -15.39,
+        "peak_db": -1.36,
+        "centroid_hz": 2950.5
+      },
+      {
+        "start": 80.0,
+        "rms_db": -15.29,
+        "peak_db": -1.79,
+        "centroid_hz": 2760.4
+      },
+      {
+        "start": 85.0,
+        "rms_db": -15.93,
+        "peak_db": -1.3,
+        "centroid_hz": 2883.4
+      },
+      {
+        "start": 90.0,
+        "rms_db": -15.35,
+        "peak_db": -1.83,
+        "centroid_hz": 2653.8
+      },
+      {
+        "start": 95.0,
+        "rms_db": -15.02,
+        "peak_db": -1.08,
+        "centroid_hz": 3347.4
+      },
+      {
+        "start": 100.0,
+        "rms_db": -14.24,
+        "peak_db": -1.32,
+        "centroid_hz": 2585.8
+      },
+      {
+        "start": 105.0,
+        "rms_db": -13.73,
+        "peak_db": -1.12,
+        "centroid_hz": 2594.1
+      },
+      {
+        "start": 110.0,
+        "rms_db": -13.89,
+        "peak_db": -1.01,
+        "centroid_hz": 2521.3
+      },
+      {
+        "start": 115.0,
+        "rms_db": -13.67,
+        "peak_db": -0.87,
+        "centroid_hz": 2578.9
+      },
+      {
+        "start": 120.0,
+        "rms_db": -13.43,
+        "peak_db": -1.2,
+        "centroid_hz": 2674.3
+      },
+      {
+        "start": 125.0,
+        "rms_db": -13.52,
+        "peak_db": -1.16,
+        "centroid_hz": 2750.9
+      },
+      {
+        "start": 130.0,
+        "rms_db": -13.68,
+        "peak_db": -1.01,
+        "centroid_hz": 2698.4
+      },
+      {
+        "start": 135.0,
+        "rms_db": -13.85,
+        "peak_db": -1.22,
+        "centroid_hz": 2694.2
+      },
+      {
+        "start": 140.0,
+        "rms_db": -13.6,
+        "peak_db": -1.0,
+        "centroid_hz": 2572.7
+      },
+      {
+        "start": 145.0,
+        "rms_db": -13.98,
+        "peak_db": -1.04,
+        "centroid_hz": 2506.9
+      },
+      {
+        "start": 150.0,
+        "rms_db": -13.43,
+        "peak_db": -1.14,
+        "centroid_hz": 2574.9
+      },
+      {
+        "start": 155.0,
+        "rms_db": -13.98,
+        "peak_db": -1.02,
+        "centroid_hz": 2574.4
+      },
+      {
+        "start": 160.0,
+        "rms_db": -16.74,
+        "peak_db": -1.31,
+        "centroid_hz": 2366.0
+      },
+      {
+        "start": 165.0,
+        "rms_db": -19.96,
+        "peak_db": -2.02,
+        "centroid_hz": 3449.2
+      },
+      {
+        "start": 170.0,
+        "rms_db": -26.7,
+        "peak_db": -8.54,
+        "centroid_hz": 4025.5
+      },
+      {
+        "start": 175.0,
+        "rms_db": -36.71,
+        "peak_db": -17.07,
+        "centroid_hz": 1504.9
+      },
+      {
+        "start": 180.0,
+        "rms_db": -80.06,
+        "peak_db": -59.71,
+        "centroid_hz": 2731.7
+      }
+    ]
+  },
+  {
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\FX\\fx-restaurant.wav",
+    "status": "OK",
+    "sample_rate": 22050,
+    "duration_s": 76.25147392290249,
+    "integrated_rms_db": -22.19,
+    "windows": [
+      {
+        "start": 0.0,
+        "rms_db": -24.65,
+        "peak_db": -11.19,
+        "centroid_hz": 1568.7
+      },
+      {
+        "start": 5.0,
+        "rms_db": -22.46,
+        "peak_db": -7.75,
+        "centroid_hz": 1439.2
+      },
+      {
+        "start": 10.0,
+        "rms_db": -23.11,
+        "peak_db": -1.81,
+        "centroid_hz": 2097.1
+      },
+      {
+        "start": 15.0,
+        "rms_db": -25.8,
+        "peak_db": -10.79,
+        "centroid_hz": 1555.0
+      },
+      {
+        "start": 20.0,
+        "rms_db": -24.3,
+        "peak_db": -9.99,
+        "centroid_hz": 1456.6
+      },
+      {
+        "start": 25.0,
+        "rms_db": -24.79,
+        "peak_db": -7.84,
+        "centroid_hz": 1608.7
+      },
+      {
+        "start": 30.0,
+        "rms_db": -23.74,
+        "peak_db": -6.44,
+        "centroid_hz": 2006.5
+      },
+      {
+        "start": 35.0,
+        "rms_db": -22.44,
+        "peak_db": -8.49,
+        "centroid_hz": 1920.9
+      },
+      {
+        "start": 40.0,
+        "rms_db": -22.31,
+        "peak_db": -7.42,
+        "centroid_hz": 2127.7
+      },
+      {
+        "start": 45.0,
+        "rms_db": -20.07,
+        "peak_db": -4.23,
+        "centroid_hz": 1713.3
+      },
+      {
+        "start": 50.0,
+        "rms_db": -21.74,
+        "peak_db": -5.6,
+        "centroid_hz": 2397.6
+      },
+      {
+        "start": 55.0,
+        "rms_db": -19.96,
+        "peak_db": -3.34,
+        "centroid_hz": 2189.6
+      },
+      {
+        "start": 60.0,
+        "rms_db": -21.35,
+        "peak_db": -3.41,
+        "centroid_hz": 1726.3
+      },
+      {
+        "start": 65.0,
+        "rms_db": -20.67,
+        "peak_db": -4.21,
+        "centroid_hz": 1810.9
+      },
+      {
+        "start": 70.0,
+        "rms_db": -20.4,
+        "peak_db": -4.83,
+        "centroid_hz": 1751.8
+      },
+      {
+        "start": 75.0,
+        "rms_db": -24.19,
+        "peak_db": -13.14,
+        "centroid_hz": 1134.5
+      }
+    ]
+  },
+  {
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\FX\\fx-dishwasher.wav",
+    "status": "OK",
+    "sample_rate": 22050,
+    "duration_s": 275.82698412698414,
+    "integrated_rms_db": -27.96,
+    "windows": [
+      {
+        "start": 0.0,
+        "rms_db": -26.67,
+        "peak_db": -13.97,
+        "centroid_hz": 2011.4
+      },
+      {
+        "start": 5.0,
+        "rms_db": -26.77,
+        "peak_db": -13.31,
+        "centroid_hz": 2000.4
+      },
+      {
+        "start": 10.0,
+        "rms_db": -27.06,
+        "peak_db": -14.98,
+        "centroid_hz": 2036.4
+      },
+      {
+        "start": 15.0,
+        "rms_db": -26.87,
+        "peak_db": -13.23,
+        "centroid_hz": 2031.1
+      },
+      {
+        "start": 20.0,
+        "rms_db": -27.01,
+        "peak_db": -14.38,
+        "centroid_hz": 2037.5
+      },
+      {
+        "start": 25.0,
+        "rms_db": -26.91,
+        "peak_db": -14.24,
+        "centroid_hz": 1981.0
+      },
+      {
+        "start": 30.0,
+        "rms_db": -26.84,
+        "peak_db": -14.05,
+        "centroid_hz": 2028.9
+      },
+      {
+        "start": 35.0,
+        "rms_db": -35.74,
+        "peak_db": -15.66,
+        "centroid_hz": 1723.1
+      },
+      {
+        "start": 40.0,
+        "rms_db": -53.97,
+        "peak_db": -36.67,
+        "centroid_hz": 1422.3
+      },
+      {
+        "start": 45.0,
+        "rms_db": -30.74,
+        "peak_db": -15.32,
+        "centroid_hz": 2594.7
+      },
+      {
+        "start": 50.0,
+        "rms_db": -29.33,
+        "peak_db": -13.93,
+        "centroid_hz": 2658.0
+      },
+      {
+        "start": 55.0,
+        "rms_db": -32.25,
+        "peak_db": -17.56,
+        "centroid_hz": 1610.8
+      },
+      {
+        "start": 60.0,
+        "rms_db": -31.6,
+        "peak_db": -18.65,
+        "centroid_hz": 1580.6
+      },
+      {
+        "start": 65.0,
+        "rms_db": -29.96,
+        "peak_db": -15.04,
+        "centroid_hz": 1876.1
+      },
+      {
+        "start": 70.0,
+        "rms_db": -28.9,
+        "peak_db": -12.36,
+        "centroid_hz": 1903.6
+      },
+      {
+        "start": 75.0,
+        "rms_db": -27.26,
+        "peak_db": -15.26,
+        "centroid_hz": 2412.6
+      },
+      {
+        "start": 80.0,
+        "rms_db": -28.84,
+        "peak_db": -9.08,
+        "centroid_hz": 2321.9
+      },
+      {
+        "start": 85.0,
+        "rms_db": -26.44,
+        "peak_db": -15.15,
+        "centroid_hz": 2317.7
+      },
+      {
+        "start": 90.0,
+        "rms_db": -26.37,
+        "peak_db": -14.99,
+        "centroid_hz": 2375.9
+      },
+      {
+        "start": 95.0,
+        "rms_db": -30.66,
+        "peak_db": -17.12,
+        "centroid_hz": 2346.1
+      },
+      {
+        "start": 100.0,
+        "rms_db": -29.08,
+        "peak_db": -16.44,
+        "centroid_hz": 2420.1
+      },
+      {
+        "start": 105.0,
+        "rms_db": -30.79,
+        "peak_db": -16.66,
+        "centroid_hz": 2596.7
+      },
+      {
+        "start": 110.0,
+        "rms_db": -43.11,
+        "peak_db": -18.22,
+        "centroid_hz": 3105.9
+      },
+      {
+        "start": 115.0,
+        "rms_db": -39.88,
+        "peak_db": -25.15,
+        "centroid_hz": 5328.7
+      },
+      {
+        "start": 120.0,
+        "rms_db": -41.89,
+        "peak_db": -28.18,
+        "centroid_hz": 5847.8
+      },
+      {
+        "start": 125.0,
+        "rms_db": -30.25,
+        "peak_db": -8.75,
+        "centroid_hz": 5465.4
+      },
+      {
+        "start": 130.0,
+        "rms_db": -24.2,
+        "peak_db": -13.07,
+        "centroid_hz": 2138.2
+      },
+      {
+        "start": 135.0,
+        "rms_db": -26.25,
+        "peak_db": -16.37,
+        "centroid_hz": 2476.3
+      },
+      {
+        "start": 140.0,
+        "rms_db": -26.44,
+        "peak_db": -16.98,
+        "centroid_hz": 2689.5
+      },
+      {
+        "start": 145.0,
+        "rms_db": -26.69,
+        "peak_db": -16.36,
+        "centroid_hz": 2685.9
+      },
+      {
+        "start": 150.0,
+        "rms_db": -26.58,
+        "peak_db": -17.27,
+        "centroid_hz": 2680.6
+      },
+      {
+        "start": 155.0,
+        "rms_db": -27.33,
+        "peak_db": -16.39,
+        "centroid_hz": 2631.3
+      },
+      {
+        "start": 160.0,
+        "rms_db": -27.69,
+        "peak_db": -15.3,
+        "centroid_hz": 2368.1
+      },
+      {
+        "start": 165.0,
+        "rms_db": -25.33,
+        "peak_db": -13.78,
+        "centroid_hz": 2502.3
+      },
+      {
+        "start": 170.0,
+        "rms_db": -25.19,
+        "peak_db": -13.87,
+        "centroid_hz": 2536.8
+      },
+      {
+        "start": 175.0,
+        "rms_db": -25.47,
+        "peak_db": -14.8,
+        "centroid_hz": 2490.6
+      },
+      {
+        "start": 180.0,
+        "rms_db": -25.42,
+        "peak_db": -14.48,
+        "centroid_hz": 2522.7
+      },
+      {
+        "start": 185.0,
+        "rms_db": -25.64,
+        "peak_db": -14.04,
+        "centroid_hz": 2479.6
+      },
+      {
+        "start": 190.0,
+        "rms_db": -30.12,
+        "peak_db": -16.72,
+        "centroid_hz": 4076.4
+      },
+      {
+        "start": 195.0,
+        "rms_db": -41.05,
+        "peak_db": -27.56,
+        "centroid_hz": 5770.0
+      },
+      {
+        "start": 200.0,
+        "rms_db": -41.38,
+        "peak_db": -27.56,
+        "centroid_hz": 6077.8
+      },
+      {
+        "start": 205.0,
+        "rms_db": -26.44,
+        "peak_db": -12.73,
+        "centroid_hz": 2794.3
+      },
+      {
+        "start": 210.0,
+        "rms_db": -26.5,
+        "peak_db": -14.31,
+        "centroid_hz": 2024.4
+      },
+      {
+        "start": 215.0,
+        "rms_db": -27.03,
+        "peak_db": -16.41,
+        "centroid_hz": 2539.1
+      },
+      {
+        "start": 220.0,
+        "rms_db": -26.39,
+        "peak_db": -16.13,
+        "centroid_hz": 2495.6
+      },
+      {
+        "start": 225.0,
+        "rms_db": -26.23,
+        "peak_db": -15.17,
+        "centroid_hz": 2438.6
+      },
+      {
+        "start": 230.0,
+        "rms_db": -26.34,
+        "peak_db": -15.04,
+        "centroid_hz": 2562.9
+      },
+      {
+        "start": 235.0,
+        "rms_db": -33.86,
+        "peak_db": -16.25,
+        "centroid_hz": 1971.3
+      },
+      {
+        "start": 240.0,
+        "rms_db": -32.01,
+        "peak_db": -16.06,
+        "centroid_hz": 2156.4
+      },
+      {
+        "start": 245.0,
+        "rms_db": -26.2,
+        "peak_db": -16.16,
+        "centroid_hz": 2502.6
+      },
+      {
+        "start": 250.0,
+        "rms_db": -26.53,
+        "peak_db": -15.2,
+        "centroid_hz": 2600.3
+      },
+      {
+        "start": 255.0,
+        "rms_db": -26.54,
+        "peak_db": -16.55,
+        "centroid_hz": 2608.2
+      },
+      {
+        "start": 260.0,
+        "rms_db": -26.57,
+        "peak_db": -15.71,
+        "centroid_hz": 2629.2
+      },
+      {
+        "start": 265.0,
+        "rms_db": -31.51,
+        "peak_db": -16.44,
+        "centroid_hz": 2293.8
+      },
+      {
+        "start": 270.0,
+        "rms_db": -53.58,
+        "peak_db": -37.42,
+        "centroid_hz": 1038.5
+      },
+      {
+        "start": 275.0,
+        "rms_db": -53.41,
+        "peak_db": -39.32,
+        "centroid_hz": 1359.5
+      }
+    ]
+  },
+  {
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\FX\\fx-station-tunnel.wav",
+    "status": "OK",
+    "sample_rate": 22050,
+    "duration_s": 159.71269841269842,
+    "integrated_rms_db": -37.63,
+    "windows": [
+      {
+        "start": 0.0,
+        "rms_db": -51.15,
+        "peak_db": -34.9,
+        "centroid_hz": 2253.3
+      },
+      {
+        "start": 5.0,
+        "rms_db": -44.2,
+        "peak_db": -30.71,
+        "centroid_hz": 2060.5
+      },
+      {
+        "start": 10.0,
+        "rms_db": -42.54,
+        "peak_db": -26.41,
+        "centroid_hz": 2455.8
+      },
+      {
+        "start": 15.0,
+        "rms_db": -41.52,
+        "peak_db": -28.28,
+        "centroid_hz": 2258.9
+      },
+      {
+        "start": 20.0,
+        "rms_db": -40.92,
+        "peak_db": -26.0,
+        "centroid_hz": 2064.2
+      },
+      {
+        "start": 25.0,
+        "rms_db": -39.78,
+        "peak_db": -24.85,
+        "centroid_hz": 2308.6
+      },
+      {
+        "start": 30.0,
+        "rms_db": -42.57,
+        "peak_db": -19.34,
+        "centroid_hz": 2383.0
+      },
+      {
+        "start": 35.0,
+        "rms_db": -41.56,
+        "peak_db": -22.8,
+        "centroid_hz": 2124.9
+      },
+      {
+        "start": 40.0,
+        "rms_db": -41.84,
+        "peak_db": -18.75,
+        "centroid_hz": 1895.5
+      },
+      {
+        "start": 45.0,
+        "rms_db": -41.09,
+        "peak_db": -18.3,
+        "centroid_hz": 2026.7
+      },
+      {
+        "start": 50.0,
+        "rms_db": -39.51,
+        "peak_db": -21.35,
+        "centroid_hz": 1697.8
+      },
+      {
+        "start": 55.0,
+        "rms_db": -39.65,
+        "peak_db": -27.1,
+        "centroid_hz": 1785.8
+      },
+      {
+        "start": 60.0,
+        "rms_db": -42.72,
+        "peak_db": -27.58,
+        "centroid_hz": 2038.2
+      },
+      {
+        "start": 65.0,
+        "rms_db": -37.06,
+        "peak_db": -22.48,
+        "centroid_hz": 1572.7
+      },
+      {
+        "start": 70.0,
+        "rms_db": -33.98,
+        "peak_db": -16.09,
+        "centroid_hz": 1709.2
+      },
+      {
+        "start": 75.0,
+        "rms_db": -35.89,
+        "peak_db": -21.28,
+        "centroid_hz": 1688.1
+      },
+      {
+        "start": 80.0,
+        "rms_db": -34.91,
+        "peak_db": -15.75,
+        "centroid_hz": 1921.6
+      },
+      {
+        "start": 85.0,
+        "rms_db": -37.97,
+        "peak_db": -20.63,
+        "centroid_hz": 2521.5
+      },
+      {
+        "start": 90.0,
+        "rms_db": -40.7,
+        "peak_db": -20.55,
+        "centroid_hz": 3407.9
+      },
+      {
+        "start": 95.0,
+        "rms_db": -40.75,
+        "peak_db": -20.9,
+        "centroid_hz": 2814.6
+      },
+      {
+        "start": 100.0,
+        "rms_db": -34.67,
+        "peak_db": -17.38,
+        "centroid_hz": 2434.9
+      },
+      {
+        "start": 105.0,
+        "rms_db": -33.57,
+        "peak_db": -18.93,
+        "centroid_hz": 2920.0
+      },
+      {
+        "start": 110.0,
+        "rms_db": -34.76,
+        "peak_db": -21.59,
+        "centroid_hz": 2465.9
+      },
+      {
+        "start": 115.0,
+        "rms_db": -35.74,
+        "peak_db": -21.25,
+        "centroid_hz": 2475.5
+      },
+      {
+        "start": 120.0,
+        "rms_db": -34.95,
+        "peak_db": -17.12,
+        "centroid_hz": 2263.8
+      },
+      {
+        "start": 125.0,
+        "rms_db": -38.93,
+        "peak_db": -21.09,
+        "centroid_hz": 2953.4
+      },
+      {
+        "start": 130.0,
+        "rms_db": -41.69,
+        "peak_db": -25.63,
+        "centroid_hz": 3469.2
+      },
+      {
+        "start": 135.0,
+        "rms_db": -37.8,
+        "peak_db": -18.87,
+        "centroid_hz": 1966.9
+      },
+      {
+        "start": 140.0,
+        "rms_db": -33.33,
+        "peak_db": -19.5,
+        "centroid_hz": 2074.2
+      },
+      {
+        "start": 145.0,
+        "rms_db": -33.74,
+        "peak_db": -19.09,
+        "centroid_hz": 1838.7
+      },
+      {
+        "start": 150.0,
+        "rms_db": -38.79,
+        "peak_db": -19.4,
+        "centroid_hz": 2354.4
+      },
+      {
+        "start": 155.0,
+        "rms_db": -47.23,
+        "peak_db": -29.75,
+        "centroid_hz": 2226.1
+      }
+    ]
+  },
+  {
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\FX\\fx-typewriter-ding.wav",
+    "status": "OK",
+    "sample_rate": 22050,
+    "duration_s": 1.0560090702947846,
+    "integrated_rms_db": -42.84,
+    "windows": [
+      {
+        "start": 0.0,
+        "rms_db": -42.84,
+        "peak_db": -15.39,
+        "centroid_hz": 2780.7
+      }
+    ]
+  },
+  {
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\FX\\fx-typewriter.wav",
+    "status": "OK",
+    "sample_rate": 22050,
+    "duration_s": 25.897551020408162,
+    "integrated_rms_db": -33.34,
+    "windows": [
+      {
+        "start": 0.0,
+        "rms_db": -31.87,
+        "peak_db": -3.88,
+        "centroid_hz": 5121.9
+      },
+      {
+        "start": 5.0,
+        "rms_db": -32.25,
+        "peak_db": -4.37,
+        "centroid_hz": 5218.6
+      },
+      {
+        "start": 10.0,
+        "rms_db": -32.44,
+        "peak_db": -3.67,
+        "centroid_hz": 4881.2
+      },
+      {
+        "start": 15.0,
+        "rms_db": -34.13,
+        "peak_db": -4.28,
+        "centroid_hz": 5098.8
+      },
+      {
+        "start": 20.0,
+        "rms_db": -39.64,
+        "peak_db": -18.86,
+        "centroid_hz": 3387.5
+      },
+      {
+        "start": 25.0,
+        "rms_db": -32.91,
+        "peak_db": -17.97,
+        "centroid_hz": 310.6
+      }
+    ]
+  }
+]

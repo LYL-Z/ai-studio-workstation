@@ -1,0 +1,67 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-DIRECTORS-ASSEMBLY-V1.mp4",
+  "decoded_seconds": 170.00533333333334,
+  "sample_rate": 48000,
+  "decoded_peak_dbfs": -0.993,
+  "samples_at_or_above_full_scale": 0,
+  "samples_at_or_above_minus_0_0008_dbfs": 0,
+  "chapters": [
+    {
+      "chapter": "I 证人",
+      "start": 0,
+      "end": 18,
+      "rms_dbfs": -20.83,
+      "peak_dbfs": -1.015
+    },
+    {
+      "chapter": "II 来处",
+      "start": 18,
+      "end": 46,
+      "rms_dbfs": -17.75,
+      "peak_dbfs": -0.998
+    },
+    {
+      "chapter": "III 错误",
+      "start": 46,
+      "end": 69,
+      "rms_dbfs": -23.222,
+      "peak_dbfs": -9.717
+    },
+    {
+      "chapter": "IV 机器",
+      "start": 69,
+      "end": 100,
+      "rms_dbfs": -20.302,
+      "peak_dbfs": -0.994
+    },
+    {
+      "chapter": "V 失去与归来",
+      "start": 100,
+      "end": 130,
+      "rms_dbfs": -18.134,
+      "peak_dbfs": -0.993
+    },
+    {
+      "chapter": "VI 回答",
+      "start": 130,
+      "end": 163.48,
+      "rms_dbfs": -18.497,
+      "peak_dbfs": -0.994
+    },
+    {
+      "chapter": "VII 未决",
+      "start": 163.48,
+      "end": 170,
+      "rms_dbfs": -157.946,
+      "peak_dbfs": -120.586
+    }
+  ],
+  "planned_silence": {
+    "start": 163.48,
+    "end": 170.0,
+    "rms_dbfs": -157.95,
+    "peak_dbfs": -120.586,
+    "expected": "Near digital silence after AAC decode; small codec noise is acceptable."
+  },
+  "note": "RMS is an editorial envelope diagnostic, not integrated LUFS. Final loudness and true peak are in TECHNICAL-QC.json."
+}

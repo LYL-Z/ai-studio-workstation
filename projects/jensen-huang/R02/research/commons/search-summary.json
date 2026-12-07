@@ -1,0 +1,129 @@
+{
+  "restaurant_dishes": {
+    "query": "filetype:bitmap restaurant dishes sink",
+    "count": 1,
+    "titles": [
+      "File:DSC 6529 A street-food chef in a striped apron prepares dishes behind a counter stacked with clean bowls and utensils at a bustling night market.jpg"
+    ]
+  },
+  "restaurant_table": {
+    "query": "filetype:bitmap empty restaurant table plate",
+    "count": 1,
+    "titles": [
+      "File:오프레 런치 코스 01.jpg"
+    ]
+  },
+  "classroom_chair": {
+    "query": "filetype:bitmap empty classroom chair window",
+    "count": 1,
+    "titles": [
+      "File:A chair is placed by the window in an empty classroom at a school near Bagram Airfield, Parwan province, Afghanistan, April 16, 2014 140416-A-IY570-142.jpg"
+    ]
+  },
+  "water_glass": {
+    "query": "filetype:bitmap water glass table window",
+    "count": 8,
+    "titles": [
+      "File:Dülmen, Haus Osthoff -- 2012 -- 7754.jpg",
+      "File:Three young Walapai Indian women water carriers, Hackbury, Arizona, ca.1900 (CHS-3148).jpg",
+      "File:Catalogue of useful information and tables relative to iron, sheet and other products manufactured by Milliken Brothers, arranged for the use of engineers, architects and builders (1901) (14595669477).jpg",
+      "File:Catalogue of useful information and tables relative to iron, sheet and other products manufactured by Milliken Brothers, arranged for the use of engineers, architects and builders (1901) (14779819094).jpg",
+      "File:Crockery and glass journal (1875) (14756270386).jpg",
+      "File:Looking Back (213844263).jpeg",
+      "File:Haltern am See, Sythen, Wassermühle -- 2022 -- 9791.jpg",
+      "File:Hands pour water from a bottle into a glass.jpg"
+    ]
+  },
+  "engineering_book": {
+    "query": "filetype:bitmap electrical engineering book circuit",
+    "count": 8,
+    "titles": [
+      "File:Electrical world (1904) (14598132030).jpg",
+      "File:Electric engineering. (1902) (14590693878).jpg",
+      "File:Electrical news and engineering (1922) (14595092210).jpg",
+      "File:Electrical news and engineering (1922) (14779588214).jpg",
+      "File:Electrical world (1904) (14782536824).jpg",
+      "File:Electric engineering. (1902) (14797387963).jpg",
+      "File:Electrical news and engineering (1911) (14589793329).jpg",
+      "File:Image from page 473 of \"Electrical news and engineering\" (1891).jpg"
+    ]
+  },
+  "hearing_microphone": {
+    "query": "filetype:bitmap senate hearing microphone",
+    "count": 8,
+    "titles": [
+      "File:Hillary Clinton at the Senate Armed Services Committee.jpg",
+      "File:U.S. Secretary of State Hillary Rodham Clinton testifies in front of the U.S. Senate Committee on Foreign Relations 091203-N-TT977-239.jpg",
+      "File:U.S. Secretary of State Hillary Rodham Clinton testifies in front of the U.S. Senate Armed Services Committee regarding President Barack Obama's announcement that he is sending an additional 30,000 troops to 091202-N-TT977-273.jpg",
+      "File:Hagel, Dempsey testify before senate 140916-D-KC128-587.jpg",
+      "File:Hillary Clinton at the Senate Armed Services Committee (cropped).jpg",
+      "File:Joe Biden introduces Mike McCabe at a Senate hearing.jpg",
+      "File:Ruth Bader Ginsburg at her confirmation hearing (1).jpg",
+      "File:Ruth Bader Ginsburg at her confirmation hearing (a).jpg"
+    ]
+  },
+  "server_cooling": {
+    "query": "filetype:bitmap data center cooling server",
+    "count": 8,
+    "titles": [
+      "File:Single-server-immersion-cooling.jpg",
+      "File:Colo Colo - Huachipato, 2018-03-03 - Formación Colo Colo - 01.jpg",
+      "File:Universidad de Chile - Colo-Colo, 2018-04-15 - Formación Colo-Colo - 01.jpg",
+      "File:Universidad de Chile - Colo-Colo, 2018-04-15 - 1 a 2 de Colo-Colo.jpg",
+      "File:The proximity of the cooling system with the server cabinet allows a high-performance solution.jpg",
+      "File:Unión La Calera - Colo-Colo 20190506 33.jpg",
+      "File:Audax Italiano v Colo-Colo 20200209 39.jpg",
+      "File:Le torrette con i bocchettoni per il raffreddamento ad aria dei server in un data center attivo dal 2015.jpg"
+    ]
+  },
+  "dgx1": {
+    "query": "filetype:bitmap NVIDIA DGX-1",
+    "count": 8,
+    "titles": [
+      "File:NetApp ONTAP AI.jpg",
+      "File:RTX 50系显卡来了！NV有哪些干货？ (2160p 60fps VP9-128kbit AAC)-00.00.21.904.png",
+      "File:RTX 50系显卡来了！NV有哪些干货？ (2160p 60fps VP9-128kbit AAC)-00.18.49.165.png",
+      "File:RTX 50系显卡来了！NV有哪些干货？ (2160p 60fps VP9-128kbit AAC)-00.18.57.052.png",
+      "File:Le Centre Datarmor, les coulisses (Ifremer 00957-106840 - 54950).jpg",
+      "File:Le Centre Datarmor, les coulisses (Ifremer 00957-106840 - 54953).jpg",
+      "File:Nvidia DGX GB200.jpg",
+      "File:KXRORS S300 SFF PC with GeForce RTX 5070 Founders Edition next to NVIDIA DGX Spark 2026 dllu.jpg"
+    ]
+  },
+  "riva128": {
+    "query": "filetype:bitmap NVIDIA RIVA 128",
+    "count": 8,
+    "titles": [
+      "File:NVidia Riva 128.jpg",
+      "File:RIVA 128 GPU.jpg",
+      "File:RIVA 128ZX GPU.jpg",
+      "File:RIVA 128 NV GPU.jpg",
+      "File:Elsa Victory Erazor-AGP-4 - Nvidia RIVA 128-7094.jpg",
+      "File:Package bottom - NVIDIA RIVA 128 - John McMaster.jpg",
+      "File:Package top - NVIDIA RIVA 128 - John McMaster.jpg",
+      "File:Package open - NVIDIA RIVA 128 - John McMaster.jpg"
+    ]
+  },
+  "nv1": {
+    "query": "filetype:bitmap NVIDIA NV1",
+    "count": 8,
+    "titles": [
+      "File:NVIDIA@500nm@Fixed-pipeline@NV1@STG2000X B A22FN9609 MALTA DSCx17 metal@125x.jpg",
+      "File:NVIDIA@500nm@Fixed-pipeline@NV1@STG2000X B A22FN9609 MALTA DSCx16 metal@50x.jpg",
+      "File:NVIDIA@500nm@Fixed-pipeline@NV1@STG2000X B A22CI9601 MALTA DSCx14 polysilicon@makrolens.jpg",
+      "File:NVIDIA@500nm@Fixed-pipeline@NV1@STG2000X B A22CI9601 MALTA DSCx13 polysilicon@makrolens.jpg",
+      "File:NVIDIA@500nm@Fixed-pipeline@NV1@STG2000X B A22CI9601 MALTA DSCx12 polysilicon@125x.jpg",
+      "File:NVIDIA@500nm@Fixed-pipeline@NV1@STG2000X B A22CI9601 MALTA DSCx11 polysilicon@5x.jpg",
+      "File:NVIDIA@500nm@Fixed-pipeline@NV1@STG2000X B A22CI9601 MALTA DSCx10 top metal@5x.jpg",
+      "File:NVIDIA@500nm@Fixed-pipeline@NV1@STG2000X B A22CI9601 MALTA DSCx7 top metal@50x.jpg"
+    ]
+  },
+  "frontier": {
+    "query": "filetype:bitmap Frontier supercomputer ORNL",
+    "error": "<HTTPError 429: 'Too Many Requests'>"
+  },
+  "summit": {
+    "query": "filetype:bitmap Summit supercomputer ORNL",
+    "error": "<HTTPError 429: 'Too Many Requests'>"
+  }
+}

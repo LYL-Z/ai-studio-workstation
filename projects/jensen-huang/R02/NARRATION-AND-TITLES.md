@@ -1,0 +1,45 @@
+# 原创叙述文字与片名规范
+
+## 三套语言层
+
+1. **真实人物原声**：仅来自已定位、可回放的原始媒体；在 `QUOTE-AND-CLAIM-MAP.csv` 记录源文件、入出点、说话人与上下文。
+2. **真实书面文件**：以 `WRITTEN TESTIMONY`、`SEC FILING`、`PERSONAL STATEMENT` 等来源标签出现，不转成当事人原声。
+3. **原创电影叙述文字**：只承担时间、地点、身份和必要限定，不冒充黄仁勋言论，不使用“他改变世界”“传奇崛起”等套话。
+
+## 原则性文字
+
+- 当前版本不设置原创 VO。
+- 早年通用物件画面在首次出现时标注：`SYMBOLIC PHOTOGRAPHY — NOT BIOGRAPHICAL ARCHIVE`；中文：`象征性摄影，非人物历史档案`。
+- 技术史身份卡：`NV1 / 1995`、`RIVA 128 / 1997`、`GEFORCE 256 / 1999`、`CUDA / 2006`、`ALEXNET / 2012`、`DGX / 2016`。
+- AlexNet 署名卡：`ALEX KRIZHEVSKY · ILYA SUTSKEVER · GEOFFREY E. HINTON`。
+- 共同创业署名：`FOUNDED BY JENSEN HUANG · CURTIS PRIEM · CHRIS MALACHOWSKY`。
+
+## 2026 文件卡
+
+- `NOVEMBER 8 / INDEPENDENT INVESTIGATION ANNOUNCED`
+- `NOVEMBER 11 / RESIGNATION DECISION`
+- `NOVEMBER 12 / ANNOUNCED · COLETTE KRESS, INTERIM CEO`
+- `NOVEMBER 17 / PERSONAL STATEMENT — WRITTEN`
+- `NOVEMBER 22 / REINSTATEMENT DECISION`
+- `NOVEMBER 23 / REINSTATEMENT ANNOUNCED`
+- `THE INDEPENDENT INVESTIGATION CONTINUES`
+
+11-08 员工邮件与 11-17 个人声明始终分列，不合并为同一文件。
+
+## 结尾片名
+
+主片名：
+
+`JENSEN HUANG`  
+`黄仁勋`
+
+属性标注：
+
+`独立、非官方概念预告片`  
+`INDEPENDENT · UNOFFICIAL CONCEPT TRAILER`
+
+工作样片标注：
+
+`DIRECTOR'S ASSEMBLY · LOCAL REVIEW ONLY · RIGHTS PENDING`
+
+片名之后不追加结论，不预告调查结果。

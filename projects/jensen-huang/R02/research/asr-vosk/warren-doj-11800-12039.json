@@ -1,0 +1,4009 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\audio-selections\\warren-doj-11800-12039.wav",
+  "model": "D:\\AI-Studio\\models\\vosk\\vosk-model-small-en-us-0.15",
+  "segments": [
+    {
+      "result": [
+        {
+          "conf": 0.348598,
+          "end": 0.33,
+          "start": 0.06,
+          "word": "calling"
+        },
+        {
+          "conf": 0.534565,
+          "end": 0.449211,
+          "start": 0.33,
+          "word": "so"
+        },
+        {
+          "conf": 0.666587,
+          "end": 0.87,
+          "start": 0.449211,
+          "word": "vast"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.32,
+          "start": 0.96,
+          "word": "yes"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.77,
+          "start": 1.53,
+          "word": "thank"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.01,
+          "start": 1.77,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.25,
+          "start": 2.13,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.73,
+          "start": 2.25,
+          "word": "appreciate"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.88,
+          "start": 2.73,
+          "word": "it"
+        },
+        {
+          "conf": 0.62834,
+          "end": 3.24,
+          "start": 2.94,
+          "word": "a"
+        },
+        {
+          "conf": 0.62575,
+          "end": 3.63,
+          "start": 3.33,
+          "word": "mister"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.99,
+          "start": 3.63,
+          "word": "chairman"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.29,
+          "start": 3.99,
+          "word": "so"
+        },
+        {
+          "conf": 0.567322,
+          "end": 5.04,
+          "start": 4.77,
+          "word": "mr"
+        },
+        {
+          "conf": 0.467264,
+          "end": 5.31,
+          "start": 5.04,
+          "word": "won't"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.58,
+          "start": 5.328086,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.79,
+          "start": 5.58,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.06,
+          "start": 5.79,
+          "word": "been"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.78,
+          "start": 6.06,
+          "word": "questioned"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.35,
+          "start": 6.84,
+          "word": "about"
+        },
+        {
+          "conf": 0.30549,
+          "end": 7.8,
+          "start": 7.44,
+          "word": "ship"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.52,
+          "start": 7.823892,
+          "word": "smuggling"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.61,
+          "start": 8.52,
+          "word": "or"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.91,
+          "start": 8.61,
+          "word": "anything"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.3,
+          "start": 8.91,
+          "word": "related"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.42,
+          "start": 9.3,
+          "word": "to"
+        },
+        {
+          "conf": 0.539796,
+          "end": 9.72,
+          "start": 9.42,
+          "word": "chip"
+        },
+        {
+          "conf": 1.0,
+          "end": 10.35,
+          "start": 9.747612,
+          "word": "smuggling"
+        },
+        {
+          "conf": 1.0,
+          "end": 11.16,
+          "start": 10.92,
+          "word": "by"
+        },
+        {
+          "conf": 1.0,
+          "end": 11.34,
+          "start": 11.16,
+          "word": "any"
+        },
+        {
+          "conf": 1.0,
+          "end": 11.58,
+          "start": 11.34,
+          "word": "one"
+        },
+        {
+          "conf": 1.0,
+          "end": 11.64,
+          "start": 11.58,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 11.73,
+          "start": 11.64,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 12.33,
+          "start": 11.73,
+          "word": "department"
+        },
+        {
+          "conf": 1.0,
+          "end": 12.42,
+          "start": 12.33,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 13.08,
+          "start": 12.42,
+          "word": "justice"
+        },
+        {
+          "conf": 1.0,
+          "end": 13.26,
+          "start": 13.08,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 13.53,
+          "start": 13.26,
+          "word": "f"
+        },
+        {
+          "conf": 1.0,
+          "end": 13.71,
+          "start": 13.53,
+          "word": "b"
+        },
+        {
+          "conf": 1.0,
+          "end": 13.98,
+          "start": 13.71,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 14.46,
+          "start": 14.01,
+          "word": "homeland"
+        },
+        {
+          "conf": 1.0,
+          "end": 15.21,
+          "start": 14.46,
+          "word": "security"
+        },
+        {
+          "conf": 0.364272,
+          "end": 15.84,
+          "start": 15.66,
+          "word": "and"
+        },
+        {
+          "conf": 0.70099,
+          "end": 16.59,
+          "start": 15.84,
+          "word": "essay"
+        },
+        {
+          "conf": 1.0,
+          "end": 16.83,
+          "start": 16.71,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 17.37,
+          "start": 16.83,
+          "word": "commerce"
+        },
+        {
+          "conf": 1.0,
+          "end": 18.06,
+          "start": 17.37,
+          "word": "department"
+        },
+        {
+          "conf": 1.0,
+          "end": 18.3,
+          "start": 18.18,
+          "word": "and"
+        },
+        {
+          "conf": 0.828,
+          "end": 18.36,
+          "start": 18.3,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 18.48137,
+          "start": 18.36,
+          "word": "want"
+        },
+        {
+          "conf": 0.859741,
+          "end": 18.54,
+          "start": 18.48137,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 18.9,
+          "start": 18.57,
+          "word": "federal"
+        },
+        {
+          "conf": 1.0,
+          "end": 19.32,
+          "start": 18.9,
+          "word": "government"
+        }
+      ],
+      "text": "calling so vast yes thank you i appreciate it a mister chairman so mr won't have you been questioned about ship smuggling or anything related to chip smuggling by any one of the department of justice the f b i homeland security and essay the commerce department and you want to federal government"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 22.44,
+          "start": 22.2,
+          "word": "was"
+        },
+        {
+          "conf": 0.813456,
+          "end": 22.59,
+          "start": 22.44,
+          "word": "it"
+        },
+        {
+          "conf": 0.672984,
+          "end": 23.28,
+          "start": 22.92,
+          "word": "question"
+        },
+        {
+          "conf": 1.0,
+          "end": 23.43,
+          "start": 23.289811,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 23.64,
+          "start": 23.43,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 23.91,
+          "start": 23.64,
+          "word": "been"
+        },
+        {
+          "conf": 0.465913,
+          "end": 24.48,
+          "start": 23.91,
+          "word": "question"
+        },
+        {
+          "conf": 0.349519,
+          "end": 24.54,
+          "start": 24.48,
+          "word": "or"
+        },
+        {
+          "conf": 0.568674,
+          "end": 24.99,
+          "start": 24.54,
+          "word": "solely"
+        },
+        {
+          "conf": 1.0,
+          "end": 25.68,
+          "start": 25.17,
+          "word": "about"
+        },
+        {
+          "conf": 0.309529,
+          "end": 26.272242,
+          "start": 25.89,
+          "word": "ships"
+        },
+        {
+          "conf": 1.0,
+          "end": 26.88,
+          "start": 26.272242,
+          "word": "smuggling"
+        },
+        {
+          "conf": 1.0,
+          "end": 27.57,
+          "start": 27.33,
+          "word": "or"
+        },
+        {
+          "conf": 1.0,
+          "end": 27.78,
+          "start": 27.57,
+          "word": "any"
+        },
+        {
+          "conf": 1.0,
+          "end": 28.53,
+          "start": 27.78,
+          "word": "related"
+        },
+        {
+          "conf": 1.0,
+          "end": 29.37,
+          "start": 28.56,
+          "word": "subjects"
+        },
+        {
+          "conf": 1.0,
+          "end": 30.15,
+          "start": 29.79,
+          "word": "by"
+        },
+        {
+          "conf": 1.0,
+          "end": 30.48,
+          "start": 30.24,
+          "word": "any"
+        },
+        {
+          "conf": 1.0,
+          "end": 30.57,
+          "start": 30.48,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 30.75,
+          "start": 30.57,
+          "word": "those"
+        },
+        {
+          "conf": 1.0,
+          "end": 31.14,
+          "start": 30.75,
+          "word": "groups"
+        },
+        {
+          "conf": 1.0,
+          "end": 31.32,
+          "start": 31.14,
+          "word": "d"
+        },
+        {
+          "conf": 1.0,
+          "end": 31.41,
+          "start": 31.32,
+          "word": "o"
+        },
+        {
+          "conf": 1.0,
+          "end": 31.77,
+          "start": 31.41,
+          "word": "j"
+        },
+        {
+          "conf": 1.0,
+          "end": 31.95,
+          "start": 31.77,
+          "word": "f"
+        },
+        {
+          "conf": 1.0,
+          "end": 32.13,
+          "start": 31.95,
+          "word": "b"
+        },
+        {
+          "conf": 1.0,
+          "end": 32.31,
+          "start": 32.13,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 32.76,
+          "start": 32.34,
+          "word": "homeland"
+        },
+        {
+          "conf": 1.0,
+          "end": 33.33,
+          "start": 32.76,
+          "word": "security"
+        },
+        {
+          "conf": 1.0,
+          "end": 33.69,
+          "start": 33.42,
+          "word": "not"
+        },
+        {
+          "conf": 1.0,
+          "end": 33.81,
+          "start": 33.69,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 33.84,
+          "start": 33.81,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 34.26,
+          "start": 33.84,
+          "word": "recall"
+        },
+        {
+          "conf": 1.0,
+          "end": 34.68,
+          "start": 34.38,
+          "word": "okay"
+        },
+        {
+          "conf": 1.0,
+          "end": 34.98,
+          "start": 34.8,
+          "word": "so"
+        },
+        {
+          "conf": 1.0,
+          "end": 35.13,
+          "start": 34.98,
+          "word": "you"
+        },
+        {
+          "conf": 0.828219,
+          "end": 35.22,
+          "start": 35.13,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 35.4,
+          "start": 35.255153,
+          "word": "been"
+        },
+        {
+          "conf": 1.0,
+          "end": 35.7,
+          "start": 35.4,
+          "word": "asked"
+        },
+        {
+          "conf": 1.0,
+          "end": 35.85,
+          "start": 35.7,
+          "word": "any"
+        },
+        {
+          "conf": 1.0,
+          "end": 36.39,
+          "start": 35.85,
+          "word": "questions"
+        },
+        {
+          "conf": 1.0,
+          "end": 36.72,
+          "start": 36.39,
+          "word": "about"
+        },
+        {
+          "conf": 1.0,
+          "end": 36.93,
+          "start": 36.72,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 37.23,
+          "start": 37.11,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 37.32,
+          "start": 37.23,
+          "word": "you"
+        },
+        {
+          "conf": 0.819995,
+          "end": 37.56,
+          "start": 37.32,
+          "word": "met"
+        },
+        {
+          "conf": 1.0,
+          "end": 38.01,
+          "start": 37.62,
+          "word": "as"
+        },
+        {
+          "conf": 1.0,
+          "end": 38.19,
+          "start": 38.04,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 38.91,
+          "start": 38.19,
+          "word": "preserve"
+        },
+        {
+          "conf": 1.0,
+          "end": 39.48,
+          "start": 39.21,
+          "word": "books"
+        },
+        {
+          "conf": 1.0,
+          "end": 39.57,
+          "start": 39.48,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 40.02,
+          "start": 39.57,
+          "word": "records"
+        },
+        {
+          "conf": 0.667836,
+          "end": 40.14,
+          "start": 40.02,
+          "word": "were"
+        },
+        {
+          "conf": 0.472962,
+          "end": 40.32,
+          "start": 40.14,
+          "word": "too"
+        }
+      ],
+      "text": "was it question have you been question or solely about ships smuggling or any related subjects by any of those groups d o j f b i homeland security not that i recall okay so you have been asked any questions about that have you met as to preserve books and records were too"
+    },
+    {
+      "result": [
+        {
+          "conf": 0.533559,
+          "end": 40.47,
+          "start": 40.32,
+          "word": "turn"
+        },
+        {
+          "conf": 0.578407,
+          "end": 40.71,
+          "start": 40.47,
+          "word": "over"
+        },
+        {
+          "conf": 1.0,
+          "end": 41.01,
+          "start": 40.71,
+          "word": "books"
+        },
+        {
+          "conf": 1.0,
+          "end": 41.13,
+          "start": 41.01,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 41.67,
+          "start": 41.13,
+          "word": "records"
+        }
+      ],
+      "text": "turn over books and records"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 42.96,
+          "start": 42.75,
+          "word": "by"
+        },
+        {
+          "conf": 1.0,
+          "end": 43.2,
+          "start": 42.96,
+          "word": "any"
+        },
+        {
+          "conf": 1.0,
+          "end": 43.29,
+          "start": 43.2,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 43.8,
+          "start": 43.29,
+          "word": "those"
+        },
+        {
+          "conf": 1.0,
+          "end": 44.82,
+          "start": 44.28,
+          "word": "entities"
+        },
+        {
+          "conf": 1.0,
+          "end": 45.96,
+          "start": 45.75,
+          "word": "my"
+        },
+        {
+          "conf": 1.0,
+          "end": 46.2,
+          "start": 45.96,
+          "word": "books"
+        },
+        {
+          "conf": 1.0,
+          "end": 46.29,
+          "start": 46.2,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 46.59,
+          "start": 46.29,
+          "word": "records"
+        },
+        {
+          "conf": 0.319981,
+          "end": 46.676045,
+          "start": 46.59,
+          "word": "of"
+        },
+        {
+          "conf": 0.794994,
+          "end": 46.98,
+          "start": 46.676045,
+          "word": "bottom"
+        },
+        {
+          "conf": 0.934798,
+          "end": 47.07,
+          "start": 46.98,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 47.31,
+          "start": 47.114396,
+          "word": "the"
+        },
+        {
+          "conf": 0.344979,
+          "end": 47.7,
+          "start": 47.31,
+          "word": "mob"
+        },
+        {
+          "conf": 1.0,
+          "end": 48.24,
+          "start": 47.91,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 48.36,
+          "start": 48.24,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 48.57,
+          "start": 48.36,
+          "word": "been"
+        },
+        {
+          "conf": 1.0,
+          "end": 48.99,
+          "start": 48.57,
+          "word": "asked"
+        },
+        {
+          "conf": 1.0,
+          "end": 49.11,
+          "start": 48.99,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 49.77,
+          "start": 49.11,
+          "word": "preserve"
+        },
+        {
+          "conf": 1.0,
+          "end": 50.07,
+          "start": 49.77,
+          "word": "books"
+        },
+        {
+          "conf": 1.0,
+          "end": 50.16,
+          "start": 50.07,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 50.49,
+          "start": 50.16,
+          "word": "records"
+        },
+        {
+          "conf": 1.0,
+          "end": 50.64,
+          "start": 50.49,
+          "word": "or"
+        },
+        {
+          "conf": 0.615749,
+          "end": 50.91,
+          "start": 50.64,
+          "word": "turn"
+        },
+        {
+          "conf": 0.615749,
+          "end": 51.12,
+          "start": 50.91,
+          "word": "over"
+        },
+        {
+          "conf": 1.0,
+          "end": 51.42,
+          "start": 51.12,
+          "word": "books"
+        },
+        {
+          "conf": 1.0,
+          "end": 51.51,
+          "start": 51.42,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 51.9,
+          "start": 51.51,
+          "word": "records"
+        },
+        {
+          "conf": 1.0,
+          "end": 52.47,
+          "start": 52.2,
+          "word": "by"
+        },
+        {
+          "conf": 1.0,
+          "end": 52.74,
+          "start": 52.47,
+          "word": "any"
+        },
+        {
+          "conf": 1.0,
+          "end": 52.83,
+          "start": 52.74,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 53.04,
+          "start": 52.83,
+          "word": "those"
+        },
+        {
+          "conf": 1.0,
+          "end": 53.25,
+          "start": 53.04,
+          "word": "law"
+        },
+        {
+          "conf": 1.0,
+          "end": 53.79,
+          "start": 53.25,
+          "word": "enforcement"
+        },
+        {
+          "conf": 1.0,
+          "end": 54.24,
+          "start": 53.79,
+          "word": "entities"
+        },
+        {
+          "conf": 1.0,
+          "end": 54.84,
+          "start": 54.69,
+          "word": "are"
+        },
+        {
+          "conf": 1.0,
+          "end": 55.08,
+          "start": 54.84,
+          "word": "not"
+        },
+        {
+          "conf": 1.0,
+          "end": 55.26,
+          "start": 55.08,
+          "word": "that"
+        },
+        {
+          "conf": 0.316203,
+          "end": 55.35,
+          "start": 55.26,
+          "word": "it's"
+        },
+        {
+          "conf": 1.0,
+          "end": 55.59,
+          "start": 55.359485,
+          "word": "not"
+        },
+        {
+          "conf": 1.0,
+          "end": 55.71,
+          "start": 55.59,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 55.77,
+          "start": 55.71,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 56.01,
+          "start": 55.77,
+          "word": "know"
+        },
+        {
+          "conf": 1.0,
+          "end": 56.43,
+          "start": 56.13,
+          "word": "okay"
+        },
+        {
+          "conf": 1.0,
+          "end": 56.61,
+          "start": 56.43,
+          "word": "has"
+        },
+        {
+          "conf": 1.0,
+          "end": 56.94,
+          "start": 56.61,
+          "word": "anyone"
+        },
+        {
+          "conf": 1.0,
+          "end": 57.122285,
+          "start": 56.94,
+          "word": "else"
+        },
+        {
+          "conf": 0.486907,
+          "end": 57.21,
+          "start": 57.122285,
+          "word": "it"
+        },
+        {
+          "conf": 0.354885,
+          "end": 57.327502,
+          "start": 57.260204,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 57.78,
+          "start": 57.327502,
+          "word": "video"
+        }
+      ],
+      "text": "by any of those entities my books and records of bottom of the mob have you been asked to preserve books and records or turn over books and records by any of those law enforcement entities are not that it's not that i know okay has anyone else it the video"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 59.16,
+          "start": 58.89,
+          "word": "been"
+        },
+        {
+          "conf": 1.0,
+          "end": 59.88,
+          "start": 59.16,
+          "word": "questioned"
+        },
+        {
+          "conf": 1.0,
+          "end": 60.75,
+          "start": 60.51,
+          "word": "by"
+        },
+        {
+          "conf": 1.0,
+          "end": 61.26,
+          "start": 60.75,
+          "word": "those"
+        },
+        {
+          "conf": 1.0,
+          "end": 61.98,
+          "start": 61.41,
+          "word": "government"
+        },
+        {
+          "conf": 1.0,
+          "end": 62.67,
+          "start": 62.07,
+          "word": "officials"
+        },
+        {
+          "conf": 1.0,
+          "end": 62.85,
+          "start": 62.67,
+          "word": "d"
+        },
+        {
+          "conf": 1.0,
+          "end": 62.94,
+          "start": 62.85,
+          "word": "o"
+        },
+        {
+          "conf": 1.0,
+          "end": 63.33,
+          "start": 62.94,
+          "word": "j"
+        },
+        {
+          "conf": 1.0,
+          "end": 63.51,
+          "start": 63.33,
+          "word": "f"
+        },
+        {
+          "conf": 1.0,
+          "end": 63.66,
+          "start": 63.51,
+          "word": "b"
+        },
+        {
+          "conf": 1.0,
+          "end": 63.87,
+          "start": 63.66,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 63.99,
+          "start": 63.87,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 64.23,
+          "start": 63.99,
+          "word": "so"
+        },
+        {
+          "conf": 1.0,
+          "end": 64.44,
+          "start": 64.23,
+          "word": "on"
+        }
+      ],
+      "text": "been questioned by those government officials d o j f b i and so on"
+    },
+    {
+      "result": [
+        {
+          "conf": 0.926204,
+          "end": 67.56,
+          "start": 67.26,
+          "word": "i'd"
+        },
+        {
+          "conf": 1.0,
+          "end": 67.74,
+          "start": 67.581372,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 67.95,
+          "start": 67.74,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 68.07,
+          "start": 67.95,
+          "word": "know"
+        },
+        {
+          "conf": 1.0,
+          "end": 68.25,
+          "start": 68.07,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 68.52,
+          "start": 68.25,
+          "word": "answer"
+        },
+        {
+          "conf": 1.0,
+          "end": 68.64,
+          "start": 68.52,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 68.91,
+          "start": 68.64,
+          "word": "that"
+        },
+        {
+          "conf": 0.699436,
+          "end": 69.84,
+          "start": 69.63,
+          "word": "which"
+        },
+        {
+          "conf": 1.0,
+          "end": 70.11,
+          "start": 69.99,
+          "word": "are"
+        },
+        {
+          "conf": 1.0,
+          "end": 70.32,
+          "start": 70.11,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 70.8,
+          "start": 70.32,
+          "word": "aware"
+        },
+        {
+          "conf": 1.0,
+          "end": 70.98,
+          "start": 70.8,
+          "word": "of"
+        },
+        {
+          "conf": 0.544186,
+          "end": 71.1,
+          "start": 70.98,
+          "word": "and"
+        },
+        {
+          "conf": 0.662861,
+          "end": 71.52,
+          "start": 71.16,
+          "word": "point"
+        },
+        {
+          "conf": 0.763673,
+          "end": 72.178433,
+          "start": 71.94,
+          "word": "being"
+        },
+        {
+          "conf": 0.718618,
+          "end": 72.75,
+          "start": 72.178433,
+          "word": "question"
+        },
+        {
+          "conf": 1.0,
+          "end": 73.35,
+          "start": 73.23,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 73.56,
+          "start": 73.35,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 73.83,
+          "start": 73.56,
+          "word": "believe"
+        },
+        {
+          "conf": 1.0,
+          "end": 74.19,
+          "start": 73.83,
+          "word": "so"
+        },
+        {
+          "conf": 0.838681,
+          "end": 74.61,
+          "start": 74.49,
+          "word": "all"
+        },
+        {
+          "conf": 0.838681,
+          "end": 74.91,
+          "start": 74.61,
+          "word": "right"
+        },
+        {
+          "conf": 1.0,
+          "end": 75.72,
+          "start": 75.33,
+          "word": "so"
+        },
+        {
+          "conf": 1.0,
+          "end": 75.96,
+          "start": 75.72,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 76.17,
+          "start": 75.96,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 76.8,
+          "start": 76.17,
+          "word": "said"
+        },
+        {
+          "conf": 1.0,
+          "end": 77.88,
+          "start": 77.22,
+          "word": "multiple"
+        },
+        {
+          "conf": 1.0,
+          "end": 78.39,
+          "start": 77.88,
+          "word": "times"
+        },
+        {
+          "conf": 0.585442,
+          "end": 78.57,
+          "start": 78.42,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 79.03429,
+          "start": 78.57,
+          "word": "answer"
+        },
+        {
+          "conf": 0.476242,
+          "end": 79.23,
+          "start": 79.05,
+          "word": "as"
+        },
+        {
+          "conf": 1.0,
+          "end": 79.41,
+          "start": 79.23,
+          "word": "we"
+        },
+        {
+          "conf": 1.0,
+          "end": 79.56,
+          "start": 79.41,
+          "word": "have"
+        },
+        {
+          "conf": 0.346871,
+          "end": 79.646631,
+          "start": 79.56,
+          "word": "to"
+        },
+        {
+          "conf": 0.565567,
+          "end": 80.1,
+          "start": 79.655852,
+          "word": "female"
+        },
+        {
+          "conf": 1.0,
+          "end": 80.64,
+          "start": 80.1,
+          "word": "questions"
+        },
+        {
+          "conf": 1.0,
+          "end": 81.15,
+          "start": 80.64,
+          "word": "multi"
+        },
+        {
+          "conf": 0.879312,
+          "end": 81.72,
+          "start": 81.15,
+          "word": "okay"
+        },
+        {
+          "conf": 0.813955,
+          "end": 82.17,
+          "start": 81.99,
+          "word": "we"
+        },
+        {
+          "conf": 0.813955,
+          "end": 82.32,
+          "start": 82.17,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 82.92,
+          "start": 82.35,
+          "word": "christopher"
+        },
+        {
+          "conf": 0.6967,
+          "end": 83.64,
+          "start": 83.34,
+          "word": "reeve"
+        },
+        {
+          "conf": 1.0,
+          "end": 84.15,
+          "start": 83.73,
+          "word": "questions"
+        },
+        {
+          "conf": 0.757415,
+          "end": 84.295583,
+          "start": 84.15,
+          "word": "from"
+        },
+        {
+          "conf": 1.0,
+          "end": 84.39,
+          "start": 84.295583,
+          "word": "the"
+        },
+        {
+          "conf": 0.870751,
+          "end": 84.57,
+          "start": 84.39,
+          "word": "d"
+        },
+        {
+          "conf": 0.870751,
+          "end": 84.66,
+          "start": 84.57,
+          "word": "o"
+        },
+        {
+          "conf": 1.0,
+          "end": 85.11,
+          "start": 84.66,
+          "word": "j"
+        },
+        {
+          "conf": 0.617331,
+          "end": 85.53,
+          "start": 85.29,
+          "word": "wait"
+        },
+        {
+          "conf": 1.0,
+          "end": 85.68,
+          "start": 85.53,
+          "word": "you"
+        }
+      ],
+      "text": "i'd i don't know the answer to that which are you aware of and point being question i don't believe so all right so you have said multiple times and answer as we have to female questions multi okay we have christopher reeve questions from the d o j wait you"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 85.98,
+          "start": 85.718994,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 86.19,
+          "start": 85.98,
+          "word": "been"
+        },
+        {
+          "conf": 1.0,
+          "end": 86.85,
+          "start": 86.19,
+          "word": "contacted"
+        },
+        {
+          "conf": 1.0,
+          "end": 86.97,
+          "start": 86.85,
+          "word": "by"
+        },
+        {
+          "conf": 0.754436,
+          "end": 87.078193,
+          "start": 86.97,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 87.24,
+          "start": 87.078193,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 87.33,
+          "start": 87.24,
+          "word": "oh"
+        },
+        {
+          "conf": 1.0,
+          "end": 87.69,
+          "start": 87.33,
+          "word": "no"
+        },
+        {
+          "conf": 1.0,
+          "end": 87.96,
+          "start": 87.78,
+          "word": "no"
+        },
+        {
+          "conf": 1.0,
+          "end": 88.08,
+          "start": 87.96,
+          "word": "we"
+        },
+        {
+          "conf": 1.0,
+          "end": 88.32,
+          "start": 88.08,
+          "word": "have"
+        },
+        {
+          "conf": 0.814909,
+          "end": 88.77,
+          "start": 88.5,
+          "word": "we"
+        },
+        {
+          "conf": 1.0,
+          "end": 88.98,
+          "start": 88.8,
+          "word": "were"
+        },
+        {
+          "conf": 1.0,
+          "end": 89.07,
+          "start": 88.98,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 89.76,
+          "start": 89.07,
+          "word": "communications"
+        },
+        {
+          "conf": 1.0,
+          "end": 89.896326,
+          "start": 89.76,
+          "word": "with"
+        },
+        {
+          "conf": 0.54414,
+          "end": 89.94,
+          "start": 89.91,
+          "word": "a"
+        },
+        {
+          "conf": 0.944058,
+          "end": 90.18,
+          "start": 89.94,
+          "word": "deal"
+        },
+        {
+          "conf": 0.504064,
+          "end": 90.45,
+          "start": 90.183333,
+          "word": "j"
+        },
+        {
+          "conf": 1.0,
+          "end": 90.6,
+          "start": 90.48,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 90.81,
+          "start": 90.6,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 90.93,
+          "start": 90.81,
+          "word": "know"
+        },
+        {
+          "conf": 1.0,
+          "end": 91.11,
+          "start": 90.93,
+          "word": "what"
+        },
+        {
+          "conf": 1.0,
+          "end": 91.59,
+          "start": 91.11,
+          "word": "requirements"
+        },
+        {
+          "conf": 1.0,
+          "end": 91.68,
+          "start": 91.59,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 91.86,
+          "start": 91.68,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 92.13,
+          "start": 91.86,
+          "word": "made"
+        },
+        {
+          "conf": 0.892447,
+          "end": 92.28613,
+          "start": 92.13,
+          "word": "to"
+        },
+        {
+          "conf": 0.720663,
+          "end": 92.58,
+          "start": 92.28613,
+          "word": "was"
+        },
+        {
+          "conf": 1.0,
+          "end": 92.88,
+          "start": 92.61,
+          "word": "about"
+        },
+        {
+          "conf": 1.0,
+          "end": 93.63,
+          "start": 92.88,
+          "word": "preservation"
+        },
+        {
+          "conf": 0.727424,
+          "end": 94.2,
+          "start": 94.11,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 94.47,
+          "start": 94.203157,
+          "word": "just"
+        },
+        {
+          "conf": 0.558125,
+          "end": 94.74,
+          "start": 94.53,
+          "word": "did"
+        },
+        {
+          "conf": 1.0,
+          "end": 94.98,
+          "start": 94.753257,
+          "word": "not"
+        },
+        {
+          "conf": 0.993197,
+          "end": 95.16,
+          "start": 94.98,
+          "word": "made"
+        },
+        {
+          "conf": 1.0,
+          "end": 95.4,
+          "start": 95.16,
+          "word": "any"
+        },
+        {
+          "conf": 0.450882,
+          "end": 96.39,
+          "start": 96.15,
+          "word": "some"
+        },
+        {
+          "conf": 1.0,
+          "end": 96.66,
+          "start": 96.45,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 96.81,
+          "start": 96.66,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 97.11,
+          "start": 96.84,
+          "word": "not"
+        },
+        {
+          "conf": 1.0,
+          "end": 97.32,
+          "start": 97.11,
+          "word": "been"
+        },
+        {
+          "conf": 1.0,
+          "end": 97.83,
+          "start": 97.32,
+          "word": "interviewed"
+        },
+        {
+          "conf": 1.0,
+          "end": 97.92,
+          "start": 97.83,
+          "word": "or"
+        },
+        {
+          "conf": 0.792175,
+          "end": 98.46,
+          "start": 97.92,
+          "word": "questioned"
+        },
+        {
+          "conf": 1.0,
+          "end": 98.64,
+          "start": 98.466233,
+          "word": "by"
+        },
+        {
+          "conf": 1.0,
+          "end": 98.76,
+          "start": 98.64,
+          "word": "the"
+        },
+        {
+          "conf": 0.860403,
+          "end": 98.94,
+          "start": 98.76,
+          "word": "d"
+        },
+        {
+          "conf": 0.860403,
+          "end": 99.03,
+          "start": 98.94,
+          "word": "o"
+        },
+        {
+          "conf": 0.860403,
+          "end": 99.42,
+          "start": 99.03,
+          "word": "j"
+        },
+        {
+          "conf": 1.0,
+          "end": 99.93,
+          "start": 99.72,
+          "word": "but"
+        },
+        {
+          "conf": 1.0,
+          "end": 100.08,
+          "start": 99.93,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 100.35,
+          "start": 100.17,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 100.74,
+          "start": 100.35,
+          "word": "have"
+        },
+        {
+          "conf": 0.713765,
+          "end": 101.91,
+          "start": 101.64,
+          "word": "as"
+        },
+        {
+          "conf": 1.0,
+          "end": 102.09,
+          "start": 101.918584,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 102.69,
+          "start": 102.09,
+          "word": "information"
+        },
+        {
+          "conf": 1.0,
+          "end": 102.93,
+          "start": 102.69,
+          "word": "from"
+        },
+        {
+          "conf": 0.732785,
+          "end": 103.41,
+          "start": 102.93,
+          "word": "inferior"
+        },
+        {
+          "conf": 1.0,
+          "end": 103.65,
+          "start": 103.53,
+          "word": "is"
+        },
+        {
+          "conf": 1.0,
+          "end": 103.74,
+          "start": 103.65,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 104.04,
+          "start": 103.74,
+          "word": "right"
+        },
+        {
+          "conf": 1.0,
+          "end": 104.22,
+          "start": 104.07,
+          "word": "we"
+        },
+        {
+          "conf": 1.0,
+          "end": 104.37,
+          "start": 104.22,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 105.03,
+          "start": 104.37,
+          "word": "conversations"
+        },
+        {
+          "conf": 1.0,
+          "end": 105.15,
+          "start": 105.03,
+          "word": "with"
+        },
+        {
+          "conf": 0.710769,
+          "end": 105.21,
+          "start": 105.15,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 105.48,
+          "start": 105.21,
+          "word": "deal"
+        },
+        {
+          "conf": 0.495881,
+          "end": 105.84,
+          "start": 105.48,
+          "word": "job"
+        }
+      ],
+      "text": "have been contacted by the the oh no no we have we were in communications with a deal j i don't know what requirements they have made to was about preservation a just did not made any some you have not been interviewed or questioned by the d o j but they don't have as for information from inferior is that right we have conversations with the deal job"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 105.93,
+          "start": 105.84,
+          "word": "we"
+        },
+        {
+          "conf": 1.0,
+          "end": 106.02,
+          "start": 105.93,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 106.59,
+          "start": 106.02,
+          "word": "conversations"
+        },
+        {
+          "conf": 1.0,
+          "end": 106.74,
+          "start": 106.59,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 106.8,
+          "start": 106.74,
+          "word": "the"
+        },
+        {
+          "conf": 0.830986,
+          "end": 107.43,
+          "start": 106.8,
+          "word": "rcc"
+        },
+        {
+          "conf": 0.542223,
+          "end": 107.60053,
+          "start": 107.49,
+          "word": "we"
+        },
+        {
+          "conf": 0.457777,
+          "end": 107.91,
+          "start": 107.60053,
+          "word": "right"
+        },
+        {
+          "conf": 1.0,
+          "end": 108.54,
+          "start": 108.3,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 108.69,
+          "start": 108.54,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 109.44,
+          "start": 108.69,
+          "word": "said"
+        },
+        {
+          "conf": 1.0,
+          "end": 109.92,
+          "start": 109.65,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 110.49,
+          "start": 109.98,
+          "word": "response"
+        },
+        {
+          "conf": 1.0,
+          "end": 110.58,
+          "start": 110.49,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 110.97,
+          "start": 110.58,
+          "word": "multiple"
+        },
+        {
+          "conf": 1.0,
+          "end": 111.57,
+          "start": 110.97,
+          "word": "questions"
+        },
+        {
+          "conf": 0.718075,
+          "end": 111.93,
+          "start": 111.78,
+          "word": "that"
+        },
+        {
+          "conf": 0.731742,
+          "end": 112.02,
+          "start": 111.96,
+          "word": "are"
+        },
+        {
+          "conf": 1.0,
+          "end": 112.29,
+          "start": 112.02,
+          "word": "still"
+        },
+        {
+          "conf": 0.723998,
+          "end": 112.523723,
+          "start": 112.29,
+          "word": "trying"
+        },
+        {
+          "conf": 1.0,
+          "end": 112.598276,
+          "start": 112.523723,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 112.77,
+          "start": 112.598276,
+          "word": "get"
+        },
+        {
+          "conf": 1.0,
+          "end": 112.86,
+          "start": 112.77,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 112.95,
+          "start": 112.86,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 113.34,
+          "start": 112.95,
+          "word": "bottom"
+        },
+        {
+          "conf": 1.0,
+          "end": 113.46,
+          "start": 113.34,
+          "word": "of"
+        },
+        {
+          "conf": 0.782879,
+          "end": 113.88,
+          "start": 113.46,
+          "word": "this"
+        },
+        {
+          "conf": 1.0,
+          "end": 114.24,
+          "start": 114.06,
+          "word": "there's"
+        },
+        {
+          "conf": 1.0,
+          "end": 114.3,
+          "start": 114.24,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 114.6,
+          "start": 114.3,
+          "word": "lot"
+        },
+        {
+          "conf": 1.0,
+          "end": 114.75,
+          "start": 114.6,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 115.02,
+          "start": 114.75,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 115.38,
+          "start": 115.02,
+          "word": "know"
+        },
+        {
+          "conf": 1.0,
+          "end": 115.53,
+          "start": 115.38,
+          "word": "you're"
+        },
+        {
+          "conf": 1.0,
+          "end": 115.8,
+          "start": 115.53,
+          "word": "trying"
+        },
+        {
+          "conf": 1.0,
+          "end": 115.86,
+          "start": 115.8,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 116.22,
+          "start": 115.86,
+          "word": "figure"
+        },
+        {
+          "conf": 1.0,
+          "end": 116.4,
+          "start": 116.22,
+          "word": "out"
+        },
+        {
+          "conf": 1.0,
+          "end": 116.52,
+          "start": 116.4,
+          "word": "what"
+        },
+        {
+          "conf": 1.0,
+          "end": 116.67,
+          "start": 116.52,
+          "word": "has"
+        },
+        {
+          "conf": 1.0,
+          "end": 117.24,
+          "start": 116.67,
+          "word": "happened"
+        },
+        {
+          "conf": 1.0,
+          "end": 117.6,
+          "start": 117.24,
+          "word": "here"
+        }
+      ],
+      "text": "we have conversations with the rcc we right you have said in response to multiple questions that are still trying to get to the bottom of this there's a lot you don't know you're trying to figure out what has happened here"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 118.59,
+          "start": 118.32,
+          "word": "turns"
+        },
+        {
+          "conf": 1.0,
+          "end": 118.92,
+          "start": 118.59,
+          "word": "out"
+        },
+        {
+          "conf": 1.0,
+          "end": 119.07,
+          "start": 118.92,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 119.22,
+          "start": 119.07,
+          "word": "on"
+        },
+        {
+          "conf": 1.0,
+          "end": 119.64,
+          "start": 119.22,
+          "word": "november"
+        },
+        {
+          "conf": 1.0,
+          "end": 120.09,
+          "start": 119.64,
+          "word": "twenty"
+        },
+        {
+          "conf": 1.0,
+          "end": 120.81,
+          "start": 120.09,
+          "word": "third"
+        }
+      ],
+      "text": "turns out that on november twenty third"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 122.31,
+          "start": 121.77,
+          "word": "president"
+        },
+        {
+          "conf": 1.0,
+          "end": 122.94,
+          "start": 122.31,
+          "word": "trump"
+        },
+        {
+          "conf": 1.0,
+          "end": 123.84,
+          "start": 123.09,
+          "word": "said"
+        },
+        {
+          "conf": 0.852017,
+          "end": 124.56,
+          "start": 124.05,
+          "word": "tweeted"
+        },
+        {
+          "conf": 1.0,
+          "end": 125.19,
+          "start": 125.04,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 125.58,
+          "start": 125.19,
+          "word": "united"
+        },
+        {
+          "conf": 1.0,
+          "end": 125.91,
+          "start": 125.58,
+          "word": "states"
+        },
+        {
+          "conf": 1.0,
+          "end": 126.3,
+          "start": 125.91,
+          "word": "government"
+        },
+        {
+          "conf": 1.0,
+          "end": 126.69,
+          "start": 126.3,
+          "word": "has"
+        },
+        {
+          "conf": 1.0,
+          "end": 127.08,
+          "start": 126.75,
+          "word": "no"
+        },
+        {
+          "conf": 1.0,
+          "end": 127.41,
+          "start": 127.08,
+          "word": "reason"
+        },
+        {
+          "conf": 1.0,
+          "end": 127.5,
+          "start": 127.41,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 127.86,
+          "start": 127.5,
+          "word": "believe"
+        },
+        {
+          "conf": 1.0,
+          "end": 128.01,
+          "start": 127.86,
+          "word": "that"
+        },
+        {
+          "conf": 0.442174,
+          "end": 128.58,
+          "start": 128.04,
+          "word": "johnson's"
+        },
+        {
+          "conf": 0.758574,
+          "end": 129.18,
+          "start": 128.58,
+          "word": "return"
+        },
+        {
+          "conf": 1.0,
+          "end": 129.36,
+          "start": 129.187236,
+          "word": "to"
+        },
+        {
+          "conf": 0.600778,
+          "end": 129.45,
+          "start": 129.36,
+          "word": "and"
+        },
+        {
+          "conf": 0.648684,
+          "end": 129.81,
+          "start": 129.45,
+          "word": "video"
+        },
+        {
+          "conf": 1.0,
+          "end": 130.59,
+          "start": 130.17,
+          "word": "poses"
+        },
+        {
+          "conf": 1.0,
+          "end": 130.86,
+          "start": 130.59,
+          "word": "any"
+        },
+        {
+          "conf": 0.33903,
+          "end": 131.16,
+          "start": 130.86,
+          "word": "risk"
+        },
+        {
+          "conf": 0.875111,
+          "end": 131.279092,
+          "start": 131.162505,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 131.64,
+          "start": 131.279092,
+          "word": "national"
+        },
+        {
+          "conf": 1.0,
+          "end": 132.21,
+          "start": 131.64,
+          "word": "security"
+        },
+        {
+          "conf": 1.0,
+          "end": 132.6,
+          "start": 132.51,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 132.99,
+          "start": 132.6,
+          "word": "attorney"
+        },
+        {
+          "conf": 1.0,
+          "end": 133.32,
+          "start": 132.99,
+          "word": "general"
+        },
+        {
+          "conf": 1.0,
+          "end": 133.41,
+          "start": 133.32,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 133.47,
+          "start": 133.41,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 133.86,
+          "start": 133.47,
+          "word": "united"
+        },
+        {
+          "conf": 1.0,
+          "end": 134.13,
+          "start": 133.86,
+          "word": "states"
+        },
+        {
+          "conf": 1.0,
+          "end": 134.31,
+          "start": 134.13,
+          "word": "has"
+        },
+        {
+          "conf": 0.77212,
+          "end": 134.97,
+          "start": 134.31,
+          "word": "confirm"
+        },
+        {
+          "conf": 1.0,
+          "end": 135.6,
+          "start": 135.39,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 135.69,
+          "start": 135.6,
+          "word": "the"
+        },
+        {
+          "conf": 0.669908,
+          "end": 136.05,
+          "start": 135.69,
+          "word": "us"
+        },
+        {
+          "conf": 1.0,
+          "end": 136.56,
+          "start": 136.05,
+          "word": "government"
+        },
+        {
+          "conf": 1.0,
+          "end": 136.89,
+          "start": 136.59,
+          "word": "does"
+        },
+        {
+          "conf": 1.0,
+          "end": 137.25,
+          "start": 136.92,
+          "word": "not"
+        },
+        {
+          "conf": 1.0,
+          "end": 137.82,
+          "start": 137.25,
+          "word": "possess"
+        },
+        {
+          "conf": 1.0,
+          "end": 138.39,
+          "start": 137.82,
+          "word": "evidence"
+        },
+        {
+          "conf": 1.0,
+          "end": 138.54,
+          "start": 138.39,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 138.66,
+          "start": 138.54,
+          "word": "he"
+        },
+        {
+          "conf": 1.0,
+          "end": 138.81,
+          "start": 138.66,
+          "word": "has"
+        },
+        {
+          "conf": 1.0,
+          "end": 139.38,
+          "start": 138.81,
+          "word": "engaged"
+        },
+        {
+          "conf": 1.0,
+          "end": 140.01,
+          "start": 139.71,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 140.58,
+          "start": 140.1,
+          "word": "any"
+        },
+        {
+          "conf": 1.0,
+          "end": 141.57,
+          "start": 140.73,
+          "word": "unlawful"
+        }
+      ],
+      "text": "president trump said tweeted the united states government has no reason to believe that johnson's return to and video poses any risk to national security the attorney general of the united states has confirm that the us government does not possess evidence that he has engaged in any unlawful"
+    },
+    {
+      "result": [
+        {
+          "conf": 0.882627,
+          "end": 142.26,
+          "start": 141.84,
+          "word": "conduct"
+        },
+        {
+          "conf": 1.0,
+          "end": 142.47,
+          "start": 142.26,
+          "word": "so"
+        },
+        {
+          "conf": 1.0,
+          "end": 142.62,
+          "start": 142.47,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 143.34,
+          "start": 142.62,
+          "word": "appears"
+        },
+        {
+          "conf": 1.0,
+          "end": 144.06,
+          "start": 143.82,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 144.51,
+          "start": 144.06,
+          "word": "president"
+        },
+        {
+          "conf": 1.0,
+          "end": 144.63,
+          "start": 144.51,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 145.05,
+          "start": 144.63,
+          "word": "united"
+        },
+        {
+          "conf": 1.0,
+          "end": 145.44,
+          "start": 145.05,
+          "word": "states"
+        },
+        {
+          "conf": 0.871941,
+          "end": 145.53,
+          "start": 145.44,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 145.74,
+          "start": 145.53,
+          "word": "his"
+        },
+        {
+          "conf": 1.0,
+          "end": 146.1,
+          "start": 145.74,
+          "word": "attorney"
+        },
+        {
+          "conf": 1.0,
+          "end": 146.61,
+          "start": 146.1,
+          "word": "general"
+        },
+        {
+          "conf": 1.0,
+          "end": 147.21,
+          "start": 146.91,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 147.54,
+          "start": 147.21,
+          "word": "gotten"
+        },
+        {
+          "conf": 1.0,
+          "end": 147.66,
+          "start": 147.54,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 147.75,
+          "start": 147.66,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 148.17,
+          "start": 147.75,
+          "word": "bottom"
+        },
+        {
+          "conf": 1.0,
+          "end": 148.32,
+          "start": 148.2,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 148.56,
+          "start": 148.32,
+          "word": "this"
+        },
+        {
+          "conf": 1.0,
+          "end": 148.92,
+          "start": 148.56,
+          "word": "matter"
+        },
+        {
+          "conf": 0.549152,
+          "end": 149.16,
+          "start": 148.92,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 149.58,
+          "start": 149.22,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 149.91,
+          "start": 149.58,
+          "word": "can't"
+        },
+        {
+          "conf": 1.0,
+          "end": 150.18,
+          "start": 149.91,
+          "word": "seem"
+        },
+        {
+          "conf": 1.0,
+          "end": 150.27,
+          "start": 150.18,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 150.48,
+          "start": 150.27,
+          "word": "get"
+        },
+        {
+          "conf": 1.0,
+          "end": 150.6,
+          "start": 150.48,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 150.69,
+          "start": 150.6,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 151.02,
+          "start": 150.69,
+          "word": "bottom"
+        },
+        {
+          "conf": 1.0,
+          "end": 151.26,
+          "start": 151.02,
+          "word": "of"
+        },
+        {
+          "conf": 0.78652,
+          "end": 151.4296,
+          "start": 151.32,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 151.59,
+          "start": 151.4296,
+          "word": "your"
+        },
+        {
+          "conf": 1.0,
+          "end": 151.83,
+          "start": 151.59,
+          "word": "own"
+        },
+        {
+          "conf": 1.0,
+          "end": 152.34,
+          "start": 151.83,
+          "word": "company"
+        },
+        {
+          "conf": 1.0,
+          "end": 153.0,
+          "start": 152.73,
+          "word": "so"
+        },
+        {
+          "conf": 1.0,
+          "end": 153.45,
+          "start": 153.0,
+          "word": "who's"
+        },
+        {
+          "conf": 1.0,
+          "end": 154.02,
+          "start": 153.63,
+          "word": "telling"
+        },
+        {
+          "conf": 1.0,
+          "end": 154.11,
+          "start": 154.02,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 154.65,
+          "start": 154.11,
+          "word": "truth"
+        }
+      ],
+      "text": "conduct so it appears that president of united states in his attorney general have gotten to the bottom of this matter that you can't seem to get to the bottom of in your own company so who's telling the truth"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 155.483027,
+          "start": 155.28,
+          "word": "you"
+        },
+        {
+          "conf": 0.767501,
+          "end": 155.58,
+          "start": 155.49,
+          "word": "are"
+        },
+        {
+          "conf": 1.0,
+          "end": 155.91,
+          "start": 155.58,
+          "word": "donald"
+        },
+        {
+          "conf": 1.0,
+          "end": 156.33,
+          "start": 155.91,
+          "word": "trump"
+        }
+      ],
+      "text": "you are donald trump"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 158.91,
+          "start": 158.76,
+          "word": "it"
+        },
+        {
+          "conf": 0.625303,
+          "end": 158.995972,
+          "start": 158.91,
+          "word": "is"
+        },
+        {
+          "conf": 1.0,
+          "end": 159.39,
+          "start": 158.995972,
+          "word": "statement"
+        },
+        {
+          "conf": 1.0,
+          "end": 159.6,
+          "start": 159.39,
+          "word": "made"
+        },
+        {
+          "conf": 1.0,
+          "end": 159.75,
+          "start": 159.6,
+          "word": "by"
+        },
+        {
+          "conf": 1.0,
+          "end": 160.2,
+          "start": 159.75,
+          "word": "them"
+        }
+      ],
+      "text": "it is statement made by them"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 161.25,
+          "start": 161.07,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 161.4,
+          "start": 161.25,
+          "word": "is"
+        },
+        {
+          "conf": 1.0,
+          "end": 161.64,
+          "start": 161.4,
+          "word": "their"
+        },
+        {
+          "conf": 1.0,
+          "end": 162.24,
+          "start": 161.64,
+          "word": "assessment"
+        }
+      ],
+      "text": "it is their assessment"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 164.67,
+          "start": 164.55,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 164.88,
+          "start": 164.67,
+          "word": "think"
+        },
+        {
+          "conf": 1.0,
+          "end": 165.06,
+          "start": 164.88,
+          "word": "they've"
+        },
+        {
+          "conf": 0.653955,
+          "end": 165.27,
+          "start": 165.06,
+          "word": "got"
+        },
+        {
+          "conf": 0.653955,
+          "end": 165.45,
+          "start": 165.27,
+          "word": "into"
+        },
+        {
+          "conf": 1.0,
+          "end": 165.51,
+          "start": 165.45,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 165.84,
+          "start": 165.51,
+          "word": "bottom"
+        },
+        {
+          "conf": 1.0,
+          "end": 165.99,
+          "start": 165.84,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 166.08,
+          "start": 165.99,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 166.68,
+          "start": 166.5,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 166.89,
+          "start": 166.68,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 167.19,
+          "start": 166.89,
+          "word": "haven't"
+        },
+        {
+          "conf": 1.0,
+          "end": 167.34,
+          "start": 167.19,
+          "word": "been"
+        },
+        {
+          "conf": 1.0,
+          "end": 167.55,
+          "start": 167.34,
+          "word": "able"
+        },
+        {
+          "conf": 1.0,
+          "end": 167.79,
+          "start": 167.55,
+          "word": "to"
+        },
+        {
+          "conf": 0.796201,
+          "end": 167.88,
+          "start": 167.79,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 168.0,
+          "start": 167.88,
+          "word": "your"
+        },
+        {
+          "conf": 1.0,
+          "end": 168.18,
+          "start": 168.0,
+          "word": "own"
+        },
+        {
+          "conf": 1.0,
+          "end": 168.69,
+          "start": 168.18,
+          "word": "company"
+        },
+        {
+          "conf": 0.820027,
+          "end": 169.11,
+          "start": 168.9,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 169.26,
+          "start": 169.115405,
+          "word": "your"
+        },
+        {
+          "conf": 1.0,
+          "end": 169.83,
+          "start": 169.26,
+          "word": "testimony"
+        },
+        {
+          "conf": 1.0,
+          "end": 170.28,
+          "start": 169.83,
+          "word": "today"
+        },
+        {
+          "conf": 1.0,
+          "end": 170.7,
+          "start": 170.55,
+          "word": "at"
+        },
+        {
+          "conf": 1.0,
+          "end": 170.79,
+          "start": 170.7,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 171.27,
+          "start": 170.79,
+          "word": "highest"
+        },
+        {
+          "conf": 1.0,
+          "end": 171.63,
+          "start": 171.39,
+          "word": "my"
+        },
+        {
+          "conf": 1.0,
+          "end": 172.11,
+          "start": 171.63,
+          "word": "understanding"
+        },
+        {
+          "conf": 0.887785,
+          "end": 172.219541,
+          "start": 172.11,
+          "word": "is"
+        },
+        {
+          "conf": 0.690418,
+          "end": 172.5,
+          "start": 172.23,
+          "word": "a"
+        },
+        {
+          "conf": 0.72548,
+          "end": 172.98,
+          "start": 172.71,
+          "word": "they"
+        },
+        {
+          "conf": 0.72548,
+          "end": 173.37,
+          "start": 172.98,
+          "word": "gave"
+        },
+        {
+          "conf": 0.702422,
+          "end": 173.88,
+          "start": 173.7,
+          "word": "our"
+        },
+        {
+          "conf": 0.702422,
+          "end": 174.24,
+          "start": 173.88,
+          "word": "board"
+        },
+        {
+          "conf": 1.0,
+          "end": 174.93,
+          "start": 174.27,
+          "word": "access"
+        },
+        {
+          "conf": 1.0,
+          "end": 175.38,
+          "start": 175.23,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 175.47,
+          "start": 175.38,
+          "word": "the"
+        },
+        {
+          "conf": 0.677108,
+          "end": 175.735488,
+          "start": 175.47,
+          "word": "highest"
+        },
+        {
+          "conf": 1.0,
+          "end": 176.04,
+          "start": 175.735488,
+          "word": "levels"
+        },
+        {
+          "conf": 1.0,
+          "end": 176.13,
+          "start": 176.04,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 176.67,
+          "start": 176.13,
+          "word": "government"
+        },
+        {
+          "conf": 1.0,
+          "end": 177.15,
+          "start": 177.0,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 177.36,
+          "start": 177.15,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 177.6,
+          "start": 177.36,
+          "word": "know"
+        },
+        {
+          "conf": 1.0,
+          "end": 177.81,
+          "start": 177.6,
+          "word": "who"
+        },
+        {
+          "conf": 1.0,
+          "end": 177.99,
+          "start": 177.81,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 178.32,
+          "start": 177.99,
+          "word": "spoke"
+        },
+        {
+          "conf": 0.82725,
+          "end": 178.65,
+          "start": 178.32,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 179.28,
+          "start": 178.92,
+          "word": "but"
+        },
+        {
+          "conf": 1.0,
+          "end": 179.64,
+          "start": 179.28,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 180.27,
+          "start": 179.64,
+          "word": "provided"
+        },
+        {
+          "conf": 1.0,
+          "end": 180.48,
+          "start": 180.27,
+          "word": "my"
+        },
+        {
+          "conf": 1.0,
+          "end": 181.02,
+          "start": 180.48,
+          "word": "board"
+        }
+      ],
+      "text": "you think they've got into the bottom of it and you haven't been able to and your own company that your testimony today at the highest my understanding is a they gave our board access to the highest levels of government i don't know who they spoke to but they provided my board"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 182.7,
+          "start": 181.74,
+          "word": "assurances"
+        },
+        {
+          "conf": 1.0,
+          "end": 183.45,
+          "start": 182.97,
+          "word": "that"
+        },
+        {
+          "conf": 0.573089,
+          "end": 183.9,
+          "start": 183.72,
+          "word": "all"
+        },
+        {
+          "conf": 0.931798,
+          "end": 184.14,
+          "start": 183.9,
+          "word": "i"
+        },
+        {
+          "conf": 0.479082,
+          "end": 184.32,
+          "start": 184.144277,
+          "word": "do"
+        },
+        {
+          "conf": 0.324565,
+          "end": 184.47,
+          "start": 184.38,
+          "word": "have"
+        },
+        {
+          "conf": 0.509699,
+          "end": 184.56,
+          "start": 184.47,
+          "word": "has"
+        },
+        {
+          "conf": 0.981515,
+          "end": 184.83,
+          "start": 184.56,
+          "word": "going"
+        },
+        {
+          "conf": 1.0,
+          "end": 185.13104,
+          "start": 184.83,
+          "word": "about"
+        },
+        {
+          "conf": 0.68398,
+          "end": 185.25,
+          "start": 185.13104,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 185.73,
+          "start": 185.268135,
+          "word": "was"
+        },
+        {
+          "conf": 1.0,
+          "end": 186.06,
+          "start": 185.85,
+          "word": "what"
+        },
+        {
+          "conf": 1.0,
+          "end": 186.15,
+          "start": 186.06,
+          "word": "the"
+        },
+        {
+          "conf": 0.583308,
+          "end": 186.42,
+          "start": 186.15,
+          "word": "press"
+        },
+        {
+          "conf": 0.583308,
+          "end": 186.51,
+          "start": 186.42,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 186.63,
+          "start": 186.51,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 187.05,
+          "start": 186.63,
+          "word": "united"
+        },
+        {
+          "conf": 1.0,
+          "end": 187.56,
+          "start": 187.05,
+          "word": "states"
+        },
+        {
+          "conf": 1.0,
+          "end": 188.07,
+          "start": 187.56,
+          "word": "promised"
+        },
+        {
+          "conf": 0.762268,
+          "end": 188.19,
+          "start": 188.07,
+          "word": "your"
+        },
+        {
+          "conf": 0.487241,
+          "end": 188.339341,
+          "start": 188.22,
+          "word": "there"
+        },
+        {
+          "conf": 0.948454,
+          "end": 188.669062,
+          "start": 188.339341,
+          "word": "wasn't"
+        },
+        {
+          "conf": 1.0,
+          "end": 188.88,
+          "start": 188.669062,
+          "word": "leave"
+        },
+        {
+          "conf": 0.61966,
+          "end": 189.085723,
+          "start": 188.993057,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 189.24,
+          "start": 189.085723,
+          "word": "was"
+        },
+        {
+          "conf": 0.744682,
+          "end": 189.3,
+          "start": 189.24,
+          "word": "he"
+        },
+        {
+          "conf": 0.744682,
+          "end": 189.57,
+          "start": 189.3,
+          "word": "will"
+        },
+        {
+          "conf": 1.0,
+          "end": 190.02,
+          "start": 189.57,
+          "word": "ask"
+        },
+        {
+          "conf": 1.0,
+          "end": 190.32,
+          "start": 190.02,
+          "word": "those"
+        },
+        {
+          "conf": 1.0,
+          "end": 190.83,
+          "start": 190.32,
+          "word": "questions"
+        },
+        {
+          "conf": 1.0,
+          "end": 191.46,
+          "start": 191.25,
+          "word": "i'm"
+        },
+        {
+          "conf": 1.0,
+          "end": 191.82,
+          "start": 191.46,
+          "word": "asking"
+        },
+        {
+          "conf": 1.0,
+          "end": 191.91,
+          "start": 191.82,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 192.39,
+          "start": 191.91,
+          "word": "reverse"
+        },
+        {
+          "conf": 1.0,
+          "end": 192.99,
+          "start": 192.39,
+          "word": "question"
+        },
+        {
+          "conf": 1.0,
+          "end": 193.5,
+          "start": 193.32,
+          "word": "and"
+        },
+        {
+          "conf": 0.850354,
+          "end": 193.68,
+          "start": 193.5,
+          "word": "then"
+        },
+        {
+          "conf": 0.557864,
+          "end": 193.83,
+          "start": 193.68,
+          "word": "as"
+        },
+        {
+          "conf": 1.0,
+          "end": 194.13,
+          "start": 193.83,
+          "word": "has"
+        },
+        {
+          "conf": 0.748509,
+          "end": 194.67,
+          "start": 194.25,
+          "word": "any"
+        },
+        {
+          "conf": 0.748509,
+          "end": 195.24,
+          "start": 194.67,
+          "word": "one"
+        },
+        {
+          "conf": 0.94453,
+          "end": 195.936665,
+          "start": 195.75,
+          "word": "at"
+        },
+        {
+          "conf": 0.574221,
+          "end": 196.65,
+          "start": 195.936665,
+          "word": "india"
+        },
+        {
+          "conf": 1.0,
+          "end": 197.16,
+          "start": 196.71,
+          "word": "actually"
+        },
+        {
+          "conf": 1.0,
+          "end": 197.37,
+          "start": 197.16,
+          "word": "been"
+        },
+        {
+          "conf": 1.0,
+          "end": 198.21,
+          "start": 197.37,
+          "word": "questioned"
+        },
+        {
+          "conf": 1.0,
+          "end": 198.63,
+          "start": 198.3,
+          "word": "by"
+        },
+        {
+          "conf": 1.0,
+          "end": 199.26,
+          "start": 198.78,
+          "word": "any"
+        },
+        {
+          "conf": 1.0,
+          "end": 199.83,
+          "start": 199.56,
+          "word": "law"
+        },
+        {
+          "conf": 1.0,
+          "end": 200.46,
+          "start": 199.83,
+          "word": "enforcement"
+        },
+        {
+          "conf": 1.0,
+          "end": 201.18,
+          "start": 200.49,
+          "word": "outfit"
+        },
+        {
+          "conf": 1.0,
+          "end": 201.84,
+          "start": 201.63,
+          "word": "up"
+        }
+      ],
+      "text": "assurances that all i do have has going about don't was what the press to the united states promised your there wasn't leave it was he will ask those questions i'm asking the reverse question and then as has any one at india actually been questioned by any law enforcement outfit up"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 201.99,
+          "start": 201.84,
+          "word": "out"
+        },
+        {
+          "conf": 1.0,
+          "end": 202.26,
+          "start": 201.99,
+          "word": "what"
+        },
+        {
+          "conf": 1.0,
+          "end": 202.35,
+          "start": 202.26,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 202.71,
+          "start": 202.35,
+          "word": "heck"
+        },
+        {
+          "conf": 1.0,
+          "end": 203.119043,
+          "start": 202.71,
+          "word": "happened"
+        },
+        {
+          "conf": 0.580359,
+          "end": 203.390962,
+          "start": 203.22,
+          "word": "on"
+        },
+        {
+          "conf": 0.436044,
+          "end": 203.69395,
+          "start": 203.4,
+          "word": "ships"
+        },
+        {
+          "conf": 1.0,
+          "end": 204.09,
+          "start": 203.69395,
+          "word": "smuggling"
+        },
+        {
+          "conf": 0.310939,
+          "end": 204.15,
+          "start": 204.09,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 204.33,
+          "start": 204.157192,
+          "word": "just"
+        },
+        {
+          "conf": 1.0,
+          "end": 204.51,
+          "start": 204.33,
+          "word": "one"
+        },
+        {
+          "conf": 1.0,
+          "end": 204.66,
+          "start": 204.51,
+          "word": "know"
+        },
+        {
+          "conf": 1.0,
+          "end": 204.72,
+          "start": 204.66,
+          "word": "if"
+        },
+        {
+          "conf": 1.0,
+          "end": 204.96,
+          "start": 204.72,
+          "word": "there's"
+        },
+        {
+          "conf": 1.0,
+          "end": 205.41,
+          "start": 204.96,
+          "word": "been"
+        },
+        {
+          "conf": 1.0,
+          "end": 205.92,
+          "start": 205.77,
+          "word": "an"
+        },
+        {
+          "conf": 1.0,
+          "end": 206.67,
+          "start": 205.92,
+          "word": "investigation"
+        },
+        {
+          "conf": 1.0,
+          "end": 206.933906,
+          "start": 206.67,
+          "word": "since"
+        },
+        {
+          "conf": 1.0,
+          "end": 207.66,
+          "start": 206.993906,
+          "word": "president"
+        },
+        {
+          "conf": 1.0,
+          "end": 208.26,
+          "start": 207.66,
+          "word": "says"
+        },
+        {
+          "conf": 1.0,
+          "end": 209.25,
+          "start": 208.77,
+          "word": "that"
+        },
+        {
+          "conf": 0.818741,
+          "end": 210.086572,
+          "start": 209.85,
+          "word": "he's"
+        },
+        {
+          "conf": 1.0,
+          "end": 210.6,
+          "start": 210.086572,
+          "word": "sure"
+        },
+        {
+          "conf": 1.0,
+          "end": 211.41,
+          "start": 211.14,
+          "word": "ah"
+        },
+        {
+          "conf": 1.0,
+          "end": 211.62,
+          "start": 211.41,
+          "word": "he"
+        },
+        {
+          "conf": 1.0,
+          "end": 211.8,
+          "start": 211.62,
+          "word": "has"
+        },
+        {
+          "conf": 1.0,
+          "end": 212.76,
+          "start": 211.8,
+          "word": "confirmed"
+        },
+        {
+          "conf": 1.0,
+          "end": 213.36,
+          "start": 213.15,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 213.42,
+          "start": 213.36,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 213.78,
+          "start": 213.42,
+          "word": "us"
+        },
+        {
+          "conf": 1.0,
+          "end": 214.38,
+          "start": 213.78,
+          "word": "government"
+        },
+        {
+          "conf": 0.728859,
+          "end": 214.74,
+          "start": 214.62,
+          "word": "it's"
+        },
+        {
+          "conf": 1.0,
+          "end": 215.01,
+          "start": 214.74813,
+          "word": "not"
+        },
+        {
+          "conf": 1.0,
+          "end": 215.22,
+          "start": 215.01,
+          "word": "have"
+        },
+        {
+          "conf": 1.0,
+          "end": 215.85,
+          "start": 215.22,
+          "word": "evidence"
+        },
+        {
+          "conf": 1.0,
+          "end": 216.15,
+          "start": 215.88,
+          "word": "that"
+        },
+        {
+          "conf": 0.629779,
+          "end": 216.36,
+          "start": 216.15,
+          "word": "any"
+        },
+        {
+          "conf": 0.629779,
+          "end": 216.54,
+          "start": 216.36,
+          "word": "one"
+        },
+        {
+          "conf": 1.0,
+          "end": 216.66,
+          "start": 216.54,
+          "word": "is"
+        },
+        {
+          "conf": 1.0,
+          "end": 217.08,
+          "start": 216.66,
+          "word": "engaged"
+        },
+        {
+          "conf": 1.0,
+          "end": 217.17,
+          "start": 217.08,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 217.38,
+          "start": 217.17,
+          "word": "any"
+        },
+        {
+          "conf": 1.0,
+          "end": 217.8,
+          "start": 217.38,
+          "word": "unlawful"
+        },
+        {
+          "conf": 1.0,
+          "end": 218.22,
+          "start": 217.8,
+          "word": "conduct"
+        }
+      ],
+      "text": "out what the heck happened on ships smuggling i just one know if there's been an investigation since president says that he's sure ah he has confirmed that the us government it's not have evidence that any one is engaged in any unlawful conduct"
+    },
+    {
+      "result": [
+        {
+          "conf": 0.692848,
+          "end": 219.39,
+          "start": 219.18,
+          "word": "which"
+        },
+        {
+          "conf": 1.0,
+          "end": 219.57,
+          "start": 219.39,
+          "word": "one"
+        },
+        {
+          "conf": 1.0,
+          "end": 219.69,
+          "start": 219.57,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 219.93,
+          "start": 219.69,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 220.17,
+          "start": 219.93,
+          "word": "has"
+        },
+        {
+          "conf": 1.0,
+          "end": 220.38,
+          "start": 220.17,
+          "word": "this"
+        },
+        {
+          "conf": 1.0,
+          "end": 220.74,
+          "start": 220.38,
+          "word": "right"
+        },
+        {
+          "conf": 1.0,
+          "end": 221.04,
+          "start": 220.83,
+          "word": "you're"
+        },
+        {
+          "conf": 1.0,
+          "end": 221.13,
+          "start": 221.04,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 221.67,
+          "start": 221.13,
+          "word": "president"
+        },
+        {
+          "conf": 0.432393,
+          "end": 222.54,
+          "start": 222.06,
+          "word": "their"
+        },
+        {
+          "conf": 1.0,
+          "end": 222.81,
+          "start": 222.63,
+          "word": "as"
+        },
+        {
+          "conf": 1.0,
+          "end": 222.99,
+          "start": 222.81,
+          "word": "we've"
+        },
+        {
+          "conf": 1.0,
+          "end": 223.47,
+          "start": 222.99,
+          "word": "established"
+        },
+        {
+          "conf": 1.0,
+          "end": 223.95,
+          "start": 223.47,
+          "word": "today"
+        },
+        {
+          "conf": 1.0,
+          "end": 224.67,
+          "start": 224.34,
+          "word": "there"
+        },
+        {
+          "conf": 1.0,
+          "end": 224.94,
+          "start": 224.67,
+          "word": "are"
+        },
+        {
+          "conf": 1.0,
+          "end": 225.96,
+          "start": 224.94,
+          "word": "investigations"
+        },
+        {
+          "conf": 1.0,
+          "end": 226.29,
+          "start": 226.074316,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 226.56,
+          "start": 226.29,
+          "word": "we"
+        },
+        {
+          "conf": 1.0,
+          "end": 226.77,
+          "start": 226.56,
+          "word": "are"
+        },
+        {
+          "conf": 1.0,
+          "end": 227.13,
+          "start": 226.77,
+          "word": "part"
+        },
+        {
+          "conf": 1.0,
+          "end": 227.49,
+          "start": 227.16,
+          "word": "of"
+        },
+        {
+          "conf": 0.569468,
+          "end": 227.7,
+          "start": 227.52,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 227.91,
+          "start": 227.71292,
+          "word": "we"
+        },
+        {
+          "conf": 1.0,
+          "end": 228.03,
+          "start": 227.91,
+          "word": "are"
+        },
+        {
+          "conf": 1.0,
+          "end": 228.66,
+          "start": 228.03,
+          "word": "supporting"
+        },
+        {
+          "conf": 1.0,
+          "end": 228.81,
+          "start": 228.66,
+          "word": "and"
+        },
+        {
+          "conf": 0.77603,
+          "end": 228.93,
+          "start": 228.81,
+          "word": "that"
+        },
+        {
+          "conf": 0.523355,
+          "end": 229.08,
+          "start": 228.93,
+          "word": "we"
+        },
+        {
+          "conf": 0.523355,
+          "end": 229.166821,
+          "start": 229.08,
+          "word": "are"
+        },
+        {
+          "conf": 1.0,
+          "end": 229.47,
+          "start": 229.166821,
+          "word": "doing"
+        },
+        {
+          "conf": 1.0,
+          "end": 230.13,
+          "start": 229.47,
+          "word": "ourselves"
+        },
+        {
+          "conf": 1.0,
+          "end": 230.46,
+          "start": 230.25,
+          "word": "as"
+        },
+        {
+          "conf": 1.0,
+          "end": 230.55,
+          "start": 230.46,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 230.94,
+          "start": 230.55,
+          "word": "relates"
+        },
+        {
+          "conf": 1.0,
+          "end": 231.06,
+          "start": 230.94,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 231.63,
+          "start": 231.06,
+          "word": "smuggling"
+        },
+        {
+          "conf": 1.0,
+          "end": 231.78,
+          "start": 231.63,
+          "word": "so"
+        },
+        {
+          "conf": 1.0,
+          "end": 231.904131,
+          "start": 231.78,
+          "word": "you"
+        },
+        {
+          "conf": 0.711142,
+          "end": 232.14,
+          "start": 231.904131,
+          "word": "won't"
+        },
+        {
+          "conf": 0.711142,
+          "end": 232.422041,
+          "start": 232.14,
+          "word": "find"
+        },
+        {
+          "conf": 0.674387,
+          "end": 232.95,
+          "start": 232.47,
+          "word": "ongoing"
+        },
+        {
+          "conf": 1.0,
+          "end": 233.34,
+          "start": 232.95,
+          "word": "invest"
+        },
+        {
+          "conf": 0.698553,
+          "end": 233.67,
+          "start": 233.37,
+          "word": "if"
+        },
+        {
+          "conf": 1.0,
+          "end": 234.21,
+          "start": 233.7,
+          "word": "we"
+        },
+        {
+          "conf": 0.894347,
+          "end": 234.54,
+          "start": 234.27,
+          "word": "and"
+        },
+        {
+          "conf": 0.647712,
+          "end": 235.17,
+          "start": 234.9,
+          "word": "know"
+        },
+        {
+          "conf": 1.0,
+          "end": 235.32,
+          "start": 235.17,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 235.71,
+          "start": 235.32,
+          "word": "videos"
+        },
+        {
+          "conf": 1.0,
+          "end": 236.31,
+          "start": 235.71,
+          "word": "conducting"
+        },
+        {
+          "conf": 0.596603,
+          "end": 236.842866,
+          "start": 236.7,
+          "word": "and"
+        },
+        {
+          "conf": 0.672778,
+          "end": 237.06,
+          "start": 236.842866,
+          "word": "good"
+        }
+      ],
+      "text": "which one of you has this right you're the president their as we've established today there are investigations that we are part of the we are supporting and that we are doing ourselves as it relates to smuggling so you won't find ongoing invest if we and know and videos conducting and good"
+    }
+  ],
+  "elapsed_s": 13.514326810836792
+}

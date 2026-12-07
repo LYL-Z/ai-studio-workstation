@@ -1,0 +1,4 @@
+[00000.020 --> 00004.220] For over 30 years, I focused NVIDIA on moving technology forward and growing the company.
+[00004.680 --> 00008.840] I've been devoted to engineering and building a world-leading technology business and did
+[00008.840 --> 00013.600] not see clearly enough until recently NVIDIA's place in geopolitics.
+[00014.180 --> 00016.560] The company and I see it more clearly now.

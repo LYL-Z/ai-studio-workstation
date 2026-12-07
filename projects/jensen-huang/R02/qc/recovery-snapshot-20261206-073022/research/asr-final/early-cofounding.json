@@ -1,0 +1,104 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-cofounding.wav",
+  "model": "D:\\AI-Studio\\models\\faster-whisper\\base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 5.8,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.62,
+      "text": " and I studied electrical engineering in school before co-founding NVIDIA 33 years ago.",
+      "avg_logprob": -0.32778785228729246,
+      "no_speech_prob": 0.009037639014422894,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.18,
+          "word": " and",
+          "probability": 0.5468533039093018
+        },
+        {
+          "start": 0.18,
+          "end": 0.26,
+          "word": " I",
+          "probability": 0.9754251837730408
+        },
+        {
+          "start": 0.26,
+          "end": 0.58,
+          "word": " studied",
+          "probability": 0.9928458333015442
+        },
+        {
+          "start": 0.58,
+          "end": 1.0,
+          "word": " electrical",
+          "probability": 0.8024773001670837
+        },
+        {
+          "start": 1.0,
+          "end": 1.42,
+          "word": " engineering",
+          "probability": 0.9986279010772705
+        },
+        {
+          "start": 1.42,
+          "end": 1.64,
+          "word": " in",
+          "probability": 0.7939572930335999
+        },
+        {
+          "start": 1.64,
+          "end": 1.86,
+          "word": " school",
+          "probability": 0.9950683116912842
+        },
+        {
+          "start": 1.86,
+          "end": 2.88,
+          "word": " before",
+          "probability": 0.8405621647834778
+        },
+        {
+          "start": 2.88,
+          "end": 3.16,
+          "word": " co",
+          "probability": 0.9718923568725586
+        },
+        {
+          "start": 3.16,
+          "end": 3.62,
+          "word": "-founding",
+          "probability": 0.9836340149243673
+        },
+        {
+          "start": 3.62,
+          "end": 3.74,
+          "word": " NVIDIA",
+          "probability": 0.8209682106971741
+        },
+        {
+          "start": 3.74,
+          "end": 4.82,
+          "word": " 33",
+          "probability": 0.95509272813797
+        },
+        {
+          "start": 4.82,
+          "end": 5.28,
+          "word": " years",
+          "probability": 0.9947693943977356
+        },
+        {
+          "start": 5.28,
+          "end": 5.62,
+          "word": " ago.",
+          "probability": 0.9985311031341553
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 0.7730448246002197
+}

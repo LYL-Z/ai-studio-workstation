@@ -1,0 +1,84 @@
+[
+  {
+    "path": "D:\\Jensenhuang\\奥本海默\\SVID_20261206_155312_1.mp4",
+    "exists": true,
+    "bytes": 517807236,
+    "mtime": 1796548058.118883,
+    "sha256": "0A81D1C8C027D97455430872E2F1A7B3C0BCB356BEE0E752873951F3AD83E97D",
+    "decode_probe": "PASS",
+    "duration_s": 183.22,
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "bit_rate": "22609201",
+    "streams": [
+      {
+        "index": 0,
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 3134,
+        "height": 1440,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "50/1",
+        "avg_frame_rate": "50/1",
+        "sample_rate": null,
+        "channels": null,
+        "channel_layout": null,
+        "duration": "183.220000"
+      },
+      {
+        "index": 1,
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "width": null,
+        "height": null,
+        "pix_fmt": null,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "duration": "183.208000"
+      }
+    ]
+  },
+  {
+    "path": "D:\\Jensenhuang\\奥本海默\\SVID_20261206_165531_1.mp4",
+    "exists": true,
+    "bytes": 340112875,
+    "mtime": 1796547996.7199068,
+    "sha256": "2071BD327CEA2D1F11A02C37611F6E7B4918F6DD5971FFBFF814ED6E3DE45599",
+    "decode_probe": "PASS",
+    "duration_s": 116.265,
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "bit_rate": "23402597",
+    "streams": [
+      {
+        "index": 0,
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 3092,
+        "height": 1440,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "50/1",
+        "avg_frame_rate": "50/1",
+        "sample_rate": null,
+        "channels": null,
+        "channel_layout": null,
+        "duration": "116.260000"
+      },
+      {
+        "index": 1,
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "width": null,
+        "height": null,
+        "pix_fmt": null,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "duration": "116.265000"
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/AlexNet_Original_block_diagram.svg",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\licensed\\technical\\alexnet-original-block-diagram.ccbysa4.svg",
+    "bytes": 253243,
+    "sha256": "7CA2D1B3F147969DAE5F5A5CAC29679792448C77F42E4BEE9E5973637013ACD6",
+    "status": "OK"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Canopus_GeForce_256_DDR.png",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\licensed\\technical\\geforce256-canopus.pd.png",
+    "bytes": 2264512,
+    "sha256": "3C2B1636933E3BD01C47A8E4305B08DB6CA220E3197E604F10DAE524BAE3FB98",
+    "status": "OK"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/NVIDIA%40220nm%40Fixed-pipline%40NV10%40GeForce_256%40T5A3202220008_S1_Taiwan_A_DSC01375_%2829587991824%29.jpg",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\licensed\\technical\\geforce256-die-macro.cc0.jpg",
+    "bytes": 10318266,
+    "sha256": "23C0878C75C057E44ABF4ABDE942D8A042D837F9FB0226A232A90CBE148C54D4",
+    "status": "OK"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Nvidia_DGX-B200-HGX.jpg",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\licensed\\technical\\dgx-b200-hgx.ccbysa4.jpg",
+    "bytes": 2263481,
+    "sha256": "166CD83D0368185C31E0C125F64A87D65C594D4240A01B75390F3121A0E3F8A4",
+    "status": "OK"
+  }
+]

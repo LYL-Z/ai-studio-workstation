@@ -1,0 +1,44 @@
+{
+  "source": "D:\\Jensenhuang\\奥本海默\\SVID_20261206_165531_1.mp4",
+  "model": "D:\\AI-Studio\\models\\faster-whisper\\base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 116.2453125,
+  "segments": [
+    {
+      "id": 1,
+      "start": 21.2,
+      "end": 21.58,
+      "text": " The power of fires.",
+      "avg_logprob": -1.0115687549114227,
+      "no_speech_prob": 0.13002479076385498,
+      "words": [
+        {
+          "start": 21.2,
+          "end": 21.2,
+          "word": " The",
+          "probability": 0.037164051085710526
+        },
+        {
+          "start": 21.2,
+          "end": 21.26,
+          "word": " power",
+          "probability": 0.33230194449424744
+        },
+        {
+          "start": 21.26,
+          "end": 21.38,
+          "word": " of",
+          "probability": 0.5278820395469666
+        },
+        {
+          "start": 21.38,
+          "end": 21.58,
+          "word": " fires.",
+          "probability": 0.8810418248176575
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 0.7149441242218018
+}

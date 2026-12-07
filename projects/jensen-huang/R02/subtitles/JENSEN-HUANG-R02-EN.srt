@@ -1,0 +1,104 @@
+﻿1
+00:00:06,150 --> 00:00:09,440
+WARNER: So if you'll go along with me on that
+and answer my questions quickly, I'd appreciate it.
+
+2
+00:00:09,900 --> 00:00:12,400
+WARNER: You would agree that being CEO,
+the buck stops with you?
+
+3
+00:00:14,100 --> 00:00:17,980
+HUANG: I have the guidance and I rely on many people,
+but ultimately, yes.
+
+4
+00:00:18,240 --> 00:00:23,540
+My parents sent me to the United States when I was nine years old
+because they believed in the American dream.
+
+5
+00:00:24,350 --> 00:00:27,850
+I went to middle school in Kentucky,
+where I learned English,
+
+6
+00:00:29,500 --> 00:00:33,680
+and high school in Oregon, where I worked as a busboy
+and dishwasher at Denny's on weekends.
+
+7
+00:00:35,180 --> 00:00:37,800
+I was interested in math and computing
+from an early age,
+
+8
+00:00:38,200 --> 00:00:44,900
+and I studied electrical engineering in school before
+co-founding NVIDIA 33 years ago here in the United States.
+
+9
+00:01:30,250 --> 00:01:36,060
+The U.S. government sets policy,
+and NVIDIA's responsibility is to comply fully.
+
+10
+00:01:37,360 --> 00:01:39,660
+America's national security comes first.
+
+11
+00:01:53,320 --> 00:01:57,520
+For over 30 years, I focused NVIDIA on moving technology forward
+and growing the company.
+
+12
+00:01:57,980 --> 00:02:01,340
+I've been devoted to engineering and building
+a world-leading technology business,
+
+13
+00:02:01,340 --> 00:02:06,900
+and did not see clearly enough until recently
+NVIDIA's place in geopolitics.
+
+14
+00:02:07,480 --> 00:02:09,860
+The company and I see it more clearly now.
+
+15
+00:02:10,000 --> 00:02:15,740
+WARREN: So it appears that the President of the United States
+and his Attorney General have gotten to the bottom
+
+16
+00:02:15,740 --> 00:02:19,780
+of this matter that you can't seem to get
+to the bottom of in your own company.
+
+17
+00:02:20,360 --> 00:02:23,780
+WARREN: So who's telling the truth — you or Donald Trump?
+
+18
+00:02:26,260 --> 00:02:27,660
+HUANG: In a statement made by them,
+
+19
+00:02:28,380 --> 00:02:29,780
+it is their assessment.
+
+20
+00:02:30,250 --> 00:02:33,860
+WARREN: Look, this is exactly why
+the people of the United States believe
+
+21
+00:02:33,860 --> 00:02:40,140
+that you and the other tech giants
+should not be left in charge of writing your own rules
+
+22
+00:02:40,140 --> 00:02:43,100
+and investigating yourselves
+when things go wrong.

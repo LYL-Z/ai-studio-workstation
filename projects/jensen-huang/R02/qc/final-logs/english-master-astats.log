@@ -1,0 +1,108 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'D:\AI-Studio\projects\jensen-huang\R02\deliverables\JENSEN-HUANG-R02-DIRECTORS-ASSEMBLY-V1.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : JENSEN HUANG — R02 Directors Assembly
+    encoder         : Lavf62.12.101
+    comment         : Independent unofficial concept trailer; internal director review; rights clearance pending; TIMING-R3; no synthetic Jensen Huang portrait.
+  Duration: 00:02:50.00, start: 0.000000, bitrate: 3110 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 2864 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.101 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 240 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : JENSEN HUANG — R02 Directors Assembly
+    comment         : Independent unofficial concept trailer; internal director review; rights clearance pending; TIMING-R3; no synthetic Jensen Huang portrait.
+    encoder         : Lavf62.12.101
+  Stream #0:0(und): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.28.101 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_astats_0 @ 00000257d3216bc0] Channel: 1
+[Parsed_astats_0 @ 00000257d3216bc0] DC offset: -0.000010
+[Parsed_astats_0 @ 00000257d3216bc0] Min level: -0.891829
+[Parsed_astats_0 @ 00000257d3216bc0] Max level: 0.891885
+[Parsed_astats_0 @ 00000257d3216bc0] Min difference: 0.000000
+[Parsed_astats_0 @ 00000257d3216bc0] Max difference: 0.677237
+[Parsed_astats_0 @ 00000257d3216bc0] Mean difference: 0.006579
+[Parsed_astats_0 @ 00000257d3216bc0] RMS difference: 0.017314
+[Parsed_astats_0 @ 00000257d3216bc0] Peak level dB: -0.993820
+[Parsed_astats_0 @ 00000257d3216bc0] RMS level dB: -19.401769
+[Parsed_astats_0 @ 00000257d3216bc0] RMS peak dB: -8.669075
+[Parsed_astats_0 @ 00000257d3216bc0] RMS through dB: -617.565544
+[Parsed_astats_0 @ 00000257d3216bc0] Crest factor: 8.325253
+[Parsed_astats_0 @ 00000257d3216bc0] Flat factor: 0.000000
+[Parsed_astats_0 @ 00000257d3216bc0] Peak count: 2
+[Parsed_astats_0 @ 00000257d3216bc0] Abs Peak count: 1
+[Parsed_astats_0 @ 00000257d3216bc0] Noise floor dB: -inf
+[Parsed_astats_0 @ 00000257d3216bc0] Noise floor count: 309921
+[Parsed_astats_0 @ 00000257d3216bc0] Entropy: 0.800472
+[Parsed_astats_0 @ 00000257d3216bc0] Bit depth: 31/32/32/32
+[Parsed_astats_0 @ 00000257d3216bc0] Dynamic range: 206.365345
+[Parsed_astats_0 @ 00000257d3216bc0] Zero crossings: 238121
+[Parsed_astats_0 @ 00000257d3216bc0] Zero crossings rate: 0.029181
+[Parsed_astats_0 @ 00000257d3216bc0] Number of NaNs: 0
+[Parsed_astats_0 @ 00000257d3216bc0] Number of Infs: 0
+[Parsed_astats_0 @ 00000257d3216bc0] Number of denormals: 0
+[Parsed_astats_0 @ 00000257d3216bc0] Channel: 2
+[Parsed_astats_0 @ 00000257d3216bc0] DC offset: -0.000010
+[Parsed_astats_0 @ 00000257d3216bc0] Min level: -0.891974
+[Parsed_astats_0 @ 00000257d3216bc0] Max level: 0.891448
+[Parsed_astats_0 @ 00000257d3216bc0] Min difference: 0.000000
+[Parsed_astats_0 @ 00000257d3216bc0] Max difference: 0.677328
+[Parsed_astats_0 @ 00000257d3216bc0] Mean difference: 0.006590
+[Parsed_astats_0 @ 00000257d3216bc0] RMS difference: 0.017318
+[Parsed_astats_0 @ 00000257d3216bc0] Peak level dB: -0.992958
+[Parsed_astats_0 @ 00000257d3216bc0] RMS level dB: -19.399287
+[Parsed_astats_0 @ 00000257d3216bc0] RMS peak dB: -8.669046
+[Parsed_astats_0 @ 00000257d3216bc0] RMS through dB: -617.562824
+[Parsed_astats_0 @ 00000257d3216bc0] Crest factor: 8.323701
+[Parsed_astats_0 @ 00000257d3216bc0] Flat factor: 0.000000
+[Parsed_astats_0 @ 00000257d3216bc0] Peak count: 2
+[Parsed_astats_0 @ 00000257d3216bc0] Abs Peak count: 1
+[Parsed_astats_0 @ 00000257d3216bc0] Noise floor dB: -inf
+[Parsed_astats_0 @ 00000257d3216bc0] Noise floor count: 309921
+[Parsed_astats_0 @ 00000257d3216bc0] Entropy: 0.800585
+[Parsed_astats_0 @ 00000257d3216bc0] Bit depth: 31/32/32/32
+[Parsed_astats_0 @ 00000257d3216bc0] Dynamic range: 212.301786
+[Parsed_astats_0 @ 00000257d3216bc0] Zero crossings: 238555
+[Parsed_astats_0 @ 00000257d3216bc0] Zero crossings rate: 0.029234
+[Parsed_astats_0 @ 00000257d3216bc0] Number of NaNs: 0
+[Parsed_astats_0 @ 00000257d3216bc0] Number of Infs: 0
+[Parsed_astats_0 @ 00000257d3216bc0] Number of denormals: 0
+[Parsed_astats_0 @ 00000257d3216bc0] Overall
+[Parsed_astats_0 @ 00000257d3216bc0] DC offset: -0.000010
+[Parsed_astats_0 @ 00000257d3216bc0] Min level: -0.891974
+[Parsed_astats_0 @ 00000257d3216bc0] Max level: 0.891885
+[Parsed_astats_0 @ 00000257d3216bc0] Min difference: 0.000000
+[Parsed_astats_0 @ 00000257d3216bc0] Max difference: 0.677328
+[Parsed_astats_0 @ 00000257d3216bc0] Mean difference: 0.006584
+[Parsed_astats_0 @ 00000257d3216bc0] RMS difference: 0.017316
+[Parsed_astats_0 @ 00000257d3216bc0] Peak level dB: -0.992958
+[Parsed_astats_0 @ 00000257d3216bc0] RMS level dB: -19.400528
+[Parsed_astats_0 @ 00000257d3216bc0] RMS peak dB: -8.669046
+[Parsed_astats_0 @ 00000257d3216bc0] RMS through dB: -617.565544
+[Parsed_astats_0 @ 00000257d3216bc0] Flat factor: 0.000000
+[Parsed_astats_0 @ 00000257d3216bc0] Peak count: 2.000000
+[Parsed_astats_0 @ 00000257d3216bc0] Abs Peak count: 1.000000
+[Parsed_astats_0 @ 00000257d3216bc0] Noise floor dB: -inf
+[Parsed_astats_0 @ 00000257d3216bc0] Noise floor count: 309921.000000
+[Parsed_astats_0 @ 00000257d3216bc0] Entropy: 0.800529
+[Parsed_astats_0 @ 00000257d3216bc0] Bit depth: 31/32/32/32
+[Parsed_astats_0 @ 00000257d3216bc0] Number of samples: 8160256
+[Parsed_astats_0 @ 00000257d3216bc0] Number of NaNs: 0.000000
+[Parsed_astats_0 @ 00000257d3216bc0] Number of Infs: 0.000000
+[Parsed_astats_0 @ 00000257d3216bc0] Number of denormals: 0.000000
+[out#0/null @ 00000257d1106000] video:0KiB audio:31876KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:02:50.00 bitrate=N/A speed=46.8x elapsed=0:00:03.63    

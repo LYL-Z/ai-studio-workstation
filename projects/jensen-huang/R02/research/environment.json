@@ -1,0 +1,21 @@
+{
+  "python": "3.13.18 (main, Nov 11 2026, 00:19:14) [MSC v.1944 64 bit (AMD64)]",
+  "modules": {
+    "cv2": false,
+    "numpy": false,
+    "PIL": false,
+    "scipy": false,
+    "opentimelineio": false,
+    "scenedetect": false,
+    "torch": false,
+    "whisper": false,
+    "faster_whisper": false,
+    "librosa": false,
+    "soundfile": false,
+    "pydub": false,
+    "fitz": false,
+    "pandas": false
+  },
+  "gpu_lock_exists": false,
+  "processing_policy": "CPU inventory; GPU lock will be acquired before any GPU render or ASR"
+}

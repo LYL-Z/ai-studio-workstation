@@ -1,0 +1,86 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-math.wav",
+  "model": "D:\\AI-Studio\\models\\faster-whisper\\base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 2.94,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.18,
+      "end": 2.8,
+      "text": " I was interested in math and computing from an early age.",
+      "avg_logprob": -0.28875057299931844,
+      "no_speech_prob": 0.010301019996404648,
+      "words": [
+        {
+          "start": 0.18,
+          "end": 0.62,
+          "word": " I",
+          "probability": 0.9087066054344177
+        },
+        {
+          "start": 0.62,
+          "end": 0.74,
+          "word": " was",
+          "probability": 0.9982473850250244
+        },
+        {
+          "start": 0.74,
+          "end": 0.9,
+          "word": " interested",
+          "probability": 0.9934412240982056
+        },
+        {
+          "start": 0.9,
+          "end": 1.26,
+          "word": " in",
+          "probability": 0.9976922273635864
+        },
+        {
+          "start": 1.26,
+          "end": 1.44,
+          "word": " math",
+          "probability": 0.9698790311813354
+        },
+        {
+          "start": 1.44,
+          "end": 1.6,
+          "word": " and",
+          "probability": 0.9797489047050476
+        },
+        {
+          "start": 1.6,
+          "end": 1.88,
+          "word": " computing",
+          "probability": 0.9971741437911987
+        },
+        {
+          "start": 1.88,
+          "end": 2.16,
+          "word": " from",
+          "probability": 0.9772023558616638
+        },
+        {
+          "start": 2.16,
+          "end": 2.3,
+          "word": " an",
+          "probability": 0.9607713222503662
+        },
+        {
+          "start": 2.3,
+          "end": 2.5,
+          "word": " early",
+          "probability": 0.9975340366363525
+        },
+        {
+          "start": 2.5,
+          "end": 2.8,
+          "word": " age.",
+          "probability": 0.9966250658035278
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 0.4997365474700928
+}

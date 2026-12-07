@@ -1,0 +1,36 @@
+{
+  "commit": "4d96da8f5d3b503acdd955bad8eff2b35019a4b0",
+  "snapshots": [
+    {
+      "name": "quotes.csv",
+      "url": "https://raw.githubusercontent.com/LYL-Z/ai-studio-workstation/4d96da8f5d3b503acdd955bad8eff2b35019a4b0/projects/jensen-huang/R01/03-doubao-personal/quotes.csv",
+      "bytes": 21824,
+      "sha256": "EE84D74728DCB6D0B41CA1EAEDF0F16D580F206F802B753046CD6B818BBB1451",
+      "git_blob_sha1": "e2a4febbb94331952bae01501ce7f09d59dbbadf",
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\baseline-snapshot\\quotes.csv"
+    },
+    {
+      "name": "ARCHIVAL-LEADS.csv",
+      "url": "https://raw.githubusercontent.com/LYL-Z/ai-studio-workstation/4d96da8f5d3b503acdd955bad8eff2b35019a4b0/projects/jensen-huang/R01/03-doubao-personal/ARCHIVAL-LEADS.csv",
+      "bytes": 14596,
+      "sha256": "2863C1F03C953BFC77BC34AE89E75BDCA1217FE2B3AB4274240668FFAC5B4C6B",
+      "git_blob_sha1": "acb31623c93eaf8534de5c9ef9877a984ee75bd4",
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\baseline-snapshot\\ARCHIVAL-LEADS.csv"
+    },
+    {
+      "name": "HANDOFF.md",
+      "url": "https://raw.githubusercontent.com/LYL-Z/ai-studio-workstation/4d96da8f5d3b503acdd955bad8eff2b35019a4b0/projects/jensen-huang/R01/03-doubao-personal/HANDOFF.md",
+      "bytes": 8637,
+      "sha256": "0A7614E7716D88EE908452B106BD0DA5DF5B897C2BE71D12BE77B38549AF5394",
+      "git_blob_sha1": "6231ba6a6e493fcfb8a5fbadedb9a4a4b2d06811",
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\baseline-snapshot\\HANDOFF.md"
+    }
+  ],
+  "quotes_canvas_vs_fixed": {
+    "complete": true,
+    "canvas_rows": 50,
+    "remote_rows": 50,
+    "differences": [],
+    "difference_count": 0
+  }
+}

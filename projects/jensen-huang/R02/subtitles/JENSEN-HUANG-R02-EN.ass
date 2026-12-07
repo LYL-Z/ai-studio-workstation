@@ -1,0 +1,36 @@
+﻿[Script Info]
+Title: JENSEN HUANG R02 EN
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialogue,Arial,44,&H00FFFFFF,&H00FFFFFF,&H00101010,&H00101010,0,0,0,0,100,100,0,0,1,1.6,0,2,110,110,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.15,0:00:09.44,Dialogue,WARNER,0,0,0,,WARNER: So if you'll go along with me on that\Nand answer my questions quickly, I'd appreciate it.
+Dialogue: 0,0:00:09.90,0:00:12.40,Dialogue,WARNER,0,0,0,,WARNER: You would agree that being CEO,\Nthe buck stops with you?
+Dialogue: 0,0:00:14.10,0:00:17.98,Dialogue,HUANG,0,0,0,,HUANG: I have the guidance and I rely on many people,\Nbut ultimately, yes.
+Dialogue: 0,0:00:18.24,0:00:23.54,Dialogue,HUANG,0,0,0,,My parents sent me to the United States when I was nine years old\Nbecause they believed in the American dream.
+Dialogue: 0,0:00:24.35,0:00:27.85,Dialogue,HUANG,0,0,0,,I went to middle school in Kentucky,\Nwhere I learned English,
+Dialogue: 0,0:00:29.50,0:00:33.68,Dialogue,HUANG,0,0,0,,and high school in Oregon, where I worked as a busboy\Nand dishwasher at Denny's on weekends.
+Dialogue: 0,0:00:35.18,0:00:37.80,Dialogue,HUANG,0,0,0,,I was interested in math and computing\Nfrom an early age,
+Dialogue: 0,0:00:38.20,0:00:44.90,Dialogue,HUANG,0,0,0,,and I studied electrical engineering in school before\Nco-founding NVIDIA 33 years ago here in the United States.
+Dialogue: 0,0:01:30.25,0:01:36.06,Dialogue,HUANG,0,0,0,,The U.S. government sets policy,\Nand NVIDIA's responsibility is to comply fully.
+Dialogue: 0,0:01:37.36,0:01:39.66,Dialogue,HUANG,0,0,0,,America's national security comes first.
+Dialogue: 0,0:01:53.32,0:01:57.52,Dialogue,HUANG,0,0,0,,For over 30 years, I focused NVIDIA on moving technology forward\Nand growing the company.
+Dialogue: 0,0:01:57.98,0:02:01.34,Dialogue,HUANG,0,0,0,,I've been devoted to engineering and building\Na world-leading technology business,
+Dialogue: 0,0:02:01.34,0:02:06.90,Dialogue,HUANG,0,0,0,,and did not see clearly enough until recently\NNVIDIA's place in geopolitics.
+Dialogue: 0,0:02:07.48,0:02:09.86,Dialogue,HUANG,0,0,0,,The company and I see it more clearly now.
+Dialogue: 0,0:02:10.00,0:02:15.74,Dialogue,WARREN,0,0,0,,WARREN: So it appears that the President of the United States\Nand his Attorney General have gotten to the bottom
+Dialogue: 0,0:02:15.74,0:02:19.78,Dialogue,WARREN,0,0,0,,of this matter that you can't seem to get\Nto the bottom of in your own company.
+Dialogue: 0,0:02:20.36,0:02:23.78,Dialogue,WARREN,0,0,0,,WARREN: So who's telling the truth — you or Donald Trump?
+Dialogue: 0,0:02:26.26,0:02:27.66,Dialogue,HUANG,0,0,0,,HUANG: In a statement made by them,
+Dialogue: 0,0:02:28.38,0:02:29.78,Dialogue,HUANG,0,0,0,,it is their assessment.
+Dialogue: 0,0:02:30.25,0:02:33.86,Dialogue,WARREN,0,0,0,,WARREN: Look, this is exactly why\Nthe people of the United States believe
+Dialogue: 0,0:02:33.86,0:02:40.14,Dialogue,WARREN,0,0,0,,that you and the other tech giants\Nshould not be left in charge of writing your own rules
+Dialogue: 0,0:02:40.14,0:02:43.10,Dialogue,WARREN,0,0,0,,and investigating yourselves\Nwhen things go wrong.

@@ -1,0 +1,24 @@
+{
+  "valid": true,
+  "cue_count": 22,
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "first_cue": 6.15,
+  "last_cue_end": 163.1,
+  "timeline_revision": "TIMING-R2: recovery-verified complete sentence boundaries; DX06 restored through here in the United States; DX10 excludes the following sentence",
+  "checks": [
+    "ordered",
+    "non_overlapping",
+    "inside_linked_DX_event",
+    "SRT_and_ASS_generated"
+  ],
+  "verbatim_corrections": {
+    "opening": "many people / but ultimately, yes",
+    "closing_question": "you or Donald Trump?",
+    "closing_answer": "In a statement made by them, it is their assessment.",
+    "early_cofounding": "here in the United States",
+    "final_rules": "Look, this is exactly why ...; next sentence excluded"
+  }
+}

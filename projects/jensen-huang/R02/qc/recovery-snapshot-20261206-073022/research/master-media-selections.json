@@ -1,0 +1,94 @@
+[
+  {
+    "id": "opening",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_in": 4305.55,
+    "duration": 12.08,
+    "audio_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\opening.wav",
+    "audio_sha256": "6A18A51D3BB159EADA5FBD7A583192712A1421CF663CD18C72AC69EF3E3B5EF1",
+    "video_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\hearing\\opening.mp4",
+    "video_sha256": "36C2464CD3A6DF3BC5FC6B3B35A8C63EB37FFA61E349871CC442AD28D1BDC23D"
+  },
+  {
+    "id": "early-parents",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_in": 1722.45,
+    "duration": 5.8,
+    "audio_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-parents.wav",
+    "audio_sha256": "9D11E70097CA605C7E4C0364A622BAAF73DC013CEE6CDFAB5CDAC7D6282119C0",
+    "video_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\hearing\\early-parents.mp4",
+    "video_sha256": "F78BE12FF097CC214FEA8D081B52FF40A6B18F2E079B5A969150117A3DF1D9E8"
+  },
+  {
+    "id": "early-kentucky",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_in": 1728.95,
+    "duration": 3.97,
+    "audio_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-kentucky.wav",
+    "audio_sha256": "173FD48C1308545320994DEC8234F439BA1A9DF32D3F04AD709D2D675095C2B9"
+  },
+  {
+    "id": "early-dennys",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_in": 1734.95,
+    "duration": 4.5,
+    "audio_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-dennys.wav",
+    "audio_sha256": "98BA37DF1433561EA858D8B600245EBD97C941B2FE19CC93442B87FE0DDEC147"
+  },
+  {
+    "id": "early-math",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_in": 1740.3,
+    "duration": 2.94,
+    "audio_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-math.wav",
+    "audio_sha256": "6350152B2EC3A7921A42499B989E76AD6A380393D8924A36A4F3F842B92047F6"
+  },
+  {
+    "id": "early-cofounding",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_in": 1744.15,
+    "duration": 5.8,
+    "audio_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-cofounding.wav",
+    "audio_sha256": "0AAB5EDDA141A4ADD5563D80903468DD5B0C38D6B8AB157936DCF0454B34A515"
+  },
+  {
+    "id": "policy",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_in": 1839.35,
+    "duration": 9.95,
+    "audio_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\policy.wav",
+    "audio_sha256": "CC35EDB1C1C7A5981B3D06A893866D0D66D9B61788C75FFC26FF36D04AC94BFA",
+    "video_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\hearing\\policy.mp4",
+    "video_sha256": "F3477A2955C3FCB85DC85ED3BB6FBAE07F111D073422E3954BF875BEAC64B31A"
+  },
+  {
+    "id": "reflection",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_in": 2081.45,
+    "duration": 16.7,
+    "audio_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\reflection.wav",
+    "audio_sha256": "FAD3C557079218F3D05FF44F577D2B803D388C481444376D1B244B6C31E53C23",
+    "video_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\hearing\\reflection.mp4",
+    "video_sha256": "A2F402E0526A9651B350996F2154844CF7CB8D98A22BA47607708214FC2DA946"
+  },
+  {
+    "id": "final-truth",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_in": 11944.15,
+    "duration": 19.98,
+    "audio_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\final-truth.wav",
+    "audio_sha256": "F8AEAA314CFD280026F6DE14464153A65F2E36E0A3777D888B37FDF966E7380A",
+    "video_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\hearing\\final-truth.mp4",
+    "video_sha256": "59DD02517C2570997689FF476B5927BB4F321D73119A48177B90F293B4D6542C"
+  },
+  {
+    "id": "final-rules",
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\04-doubao-work\\sources\\commons-hearing-av02.webm",
+    "source_in": 12110.07,
+    "duration": 13.43,
+    "audio_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\final-rules.wav",
+    "audio_sha256": "8C48B250D0B88C66852A893F08CCF4A72096A000CEF93EA4F6DD6865CE011E0F",
+    "video_proxy": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\hearing\\final-rules.mp4",
+    "video_sha256": "410244E009D6DDFEE1D5298A1763FE38A35C9A1890B387A891FC3A89B90F9CA2"
+  }
+]

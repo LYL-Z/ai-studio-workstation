@@ -1,0 +1,792 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\audio-selections\\expanded-verification\\final-rules-window.wav",
+  "model": "D:\\AI-Studio\\models\\faster-whisper\\base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 40.0,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.38,
+      "text": " delighted today in answer to Mr. Kim's question.",
+      "avg_logprob": -0.24771150201559067,
+      "no_speech_prob": 0.09760881215333939,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.44,
+          "word": " delighted",
+          "probability": 0.14308206737041473
+        },
+        {
+          "start": 0.44,
+          "end": 1.02,
+          "word": " today",
+          "probability": 0.9271849989891052
+        },
+        {
+          "start": 1.02,
+          "end": 1.92,
+          "word": " in",
+          "probability": 0.4039996862411499
+        },
+        {
+          "start": 1.92,
+          "end": 2.28,
+          "word": " answer",
+          "probability": 0.9145129919052124
+        },
+        {
+          "start": 2.28,
+          "end": 2.48,
+          "word": " to",
+          "probability": 0.9961883425712585
+        },
+        {
+          "start": 2.48,
+          "end": 2.66,
+          "word": " Mr.",
+          "probability": 0.9550700783729553
+        },
+        {
+          "start": 3.0,
+          "end": 3.14,
+          "word": " Kim's",
+          "probability": 0.9806035757064819
+        },
+        {
+          "start": 3.14,
+          "end": 3.38,
+          "word": " question.",
+          "probability": 0.993779718875885
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.32,
+      "end": 7.32,
+      "text": " No, we were talking about when megaspead was formed.",
+      "avg_logprob": -0.24771150201559067,
+      "no_speech_prob": 0.09760881215333939,
+      "words": [
+        {
+          "start": 4.32,
+          "end": 4.88,
+          "word": " No,",
+          "probability": 0.3289319574832916
+        },
+        {
+          "start": 5.0,
+          "end": 5.1,
+          "word": " we",
+          "probability": 0.9946531057357788
+        },
+        {
+          "start": 5.1,
+          "end": 5.2,
+          "word": " were",
+          "probability": 0.9911921620368958
+        },
+        {
+          "start": 5.2,
+          "end": 5.44,
+          "word": " talking",
+          "probability": 0.9985613226890564
+        },
+        {
+          "start": 5.44,
+          "end": 5.8,
+          "word": " about",
+          "probability": 0.9980327486991882
+        },
+        {
+          "start": 5.8,
+          "end": 6.12,
+          "word": " when",
+          "probability": 0.9922966361045837
+        },
+        {
+          "start": 6.12,
+          "end": 6.76,
+          "word": " megaspead",
+          "probability": 0.5177638729413351
+        },
+        {
+          "start": 6.76,
+          "end": 6.88,
+          "word": " was",
+          "probability": 0.9844458699226379
+        },
+        {
+          "start": 6.88,
+          "end": 7.32,
+          "word": " formed.",
+          "probability": 0.9958667755126953
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8.56,
+      "end": 10.12,
+      "text": " Well, we'll go back and check the record.",
+      "avg_logprob": -0.24771150201559067,
+      "no_speech_prob": 0.09760881215333939,
+      "words": [
+        {
+          "start": 8.56,
+          "end": 9.12,
+          "word": " Well,",
+          "probability": 0.4175567328929901
+        },
+        {
+          "start": 9.12,
+          "end": 9.22,
+          "word": " we'll",
+          "probability": 0.7260355055332184
+        },
+        {
+          "start": 9.22,
+          "end": 9.38,
+          "word": " go",
+          "probability": 0.9712870717048645
+        },
+        {
+          "start": 9.38,
+          "end": 9.58,
+          "word": " back",
+          "probability": 0.999005138874054
+        },
+        {
+          "start": 9.58,
+          "end": 9.74,
+          "word": " and",
+          "probability": 0.2479805052280426
+        },
+        {
+          "start": 9.74,
+          "end": 9.96,
+          "word": " check",
+          "probability": 0.7703257203102112
+        },
+        {
+          "start": 9.96,
+          "end": 10.12,
+          "word": " the",
+          "probability": 0.17033055424690247
+        },
+        {
+          "start": 10.12,
+          "end": 10.12,
+          "word": " record.",
+          "probability": 0.7468851804733276
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 10.76,
+      "end": 12.1,
+      "text": " You were delighted back then, but you",
+      "avg_logprob": -0.24771150201559067,
+      "no_speech_prob": 0.09760881215333939,
+      "words": [
+        {
+          "start": 10.76,
+          "end": 10.76,
+          "word": " You",
+          "probability": 0.3260694742202759
+        },
+        {
+          "start": 10.76,
+          "end": 10.9,
+          "word": " were",
+          "probability": 0.8589478135108948
+        },
+        {
+          "start": 10.9,
+          "end": 11.2,
+          "word": " delighted",
+          "probability": 0.9975807666778564
+        },
+        {
+          "start": 11.2,
+          "end": 11.62,
+          "word": " back",
+          "probability": 0.9559214115142822
+        },
+        {
+          "start": 11.62,
+          "end": 11.86,
+          "word": " then,",
+          "probability": 0.9825094938278198
+        },
+        {
+          "start": 11.86,
+          "end": 12.0,
+          "word": " but",
+          "probability": 0.9912484884262085
+        },
+        {
+          "start": 12.0,
+          "end": 12.1,
+          "word": " you",
+          "probability": 0.9917216897010803
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 12.1,
+      "end": 13.66,
+      "text": " didn't want to mention today, you're not delighted.",
+      "avg_logprob": -0.24771150201559067,
+      "no_speech_prob": 0.09760881215333939,
+      "words": [
+        {
+          "start": 12.1,
+          "end": 12.3,
+          "word": " didn't",
+          "probability": 0.9940710365772247
+        },
+        {
+          "start": 12.3,
+          "end": 12.42,
+          "word": " want",
+          "probability": 0.9688104391098022
+        },
+        {
+          "start": 12.42,
+          "end": 12.48,
+          "word": " to",
+          "probability": 0.9977516531944275
+        },
+        {
+          "start": 12.48,
+          "end": 12.72,
+          "word": " mention",
+          "probability": 0.9985678195953369
+        },
+        {
+          "start": 12.72,
+          "end": 13.04,
+          "word": " today,",
+          "probability": 0.9675660729408264
+        },
+        {
+          "start": 13.18,
+          "end": 13.2,
+          "word": " you're",
+          "probability": 0.8584304451942444
+        },
+        {
+          "start": 13.2,
+          "end": 13.38,
+          "word": " not",
+          "probability": 0.9674214124679565
+        },
+        {
+          "start": 13.38,
+          "end": 13.66,
+          "word": " delighted.",
+          "probability": 0.9474025368690491
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 14.32,
+      "end": 17.92,
+      "text": " This is exactly why the people of the United States",
+      "avg_logprob": -0.24771150201559067,
+      "no_speech_prob": 0.09760881215333939,
+      "words": [
+        {
+          "start": 14.32,
+          "end": 14.42,
+          "word": " This",
+          "probability": 0.4435217082500458
+        },
+        {
+          "start": 14.42,
+          "end": 14.98,
+          "word": " is",
+          "probability": 0.9979931116104126
+        },
+        {
+          "start": 14.98,
+          "end": 15.2,
+          "word": " exactly",
+          "probability": 0.9951153993606567
+        },
+        {
+          "start": 15.2,
+          "end": 16.06,
+          "word": " why",
+          "probability": 0.9900042414665222
+        },
+        {
+          "start": 16.06,
+          "end": 16.66,
+          "word": " the",
+          "probability": 0.9381316304206848
+        },
+        {
+          "start": 16.66,
+          "end": 16.94,
+          "word": " people",
+          "probability": 0.9947836995124817
+        },
+        {
+          "start": 16.94,
+          "end": 17.08,
+          "word": " of",
+          "probability": 0.9906821250915527
+        },
+        {
+          "start": 17.08,
+          "end": 17.22,
+          "word": " the",
+          "probability": 0.9970019459724426
+        },
+        {
+          "start": 17.22,
+          "end": 17.42,
+          "word": " United",
+          "probability": 0.9960058331489563
+        },
+        {
+          "start": 17.42,
+          "end": 17.92,
+          "word": " States",
+          "probability": 0.9986523985862732
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 17.92,
+      "end": 20.4,
+      "text": " believe that you and the other tech giants",
+      "avg_logprob": -0.24771150201559067,
+      "no_speech_prob": 0.09760881215333939,
+      "words": [
+        {
+          "start": 17.92,
+          "end": 18.32,
+          "word": " believe",
+          "probability": 0.9549328684806824
+        },
+        {
+          "start": 18.32,
+          "end": 18.54,
+          "word": " that",
+          "probability": 0.9930029511451721
+        },
+        {
+          "start": 18.54,
+          "end": 18.8,
+          "word": " you",
+          "probability": 0.998579740524292
+        },
+        {
+          "start": 18.8,
+          "end": 19.24,
+          "word": " and",
+          "probability": 0.978133499622345
+        },
+        {
+          "start": 19.24,
+          "end": 19.42,
+          "word": " the",
+          "probability": 0.9972969889640808
+        },
+        {
+          "start": 19.42,
+          "end": 19.6,
+          "word": " other",
+          "probability": 0.9987216591835022
+        },
+        {
+          "start": 19.6,
+          "end": 19.88,
+          "word": " tech",
+          "probability": 0.960372269153595
+        },
+        {
+          "start": 19.88,
+          "end": 20.4,
+          "word": " giants",
+          "probability": 0.9975920915603638
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 20.84,
+      "end": 24.22,
+      "text": " should not be left in charge of writing your own rules",
+      "avg_logprob": -0.24771150201559067,
+      "no_speech_prob": 0.09760881215333939,
+      "words": [
+        {
+          "start": 20.84,
+          "end": 21.12,
+          "word": " should",
+          "probability": 0.9933302998542786
+        },
+        {
+          "start": 21.12,
+          "end": 21.4,
+          "word": " not",
+          "probability": 0.9989663362503052
+        },
+        {
+          "start": 21.4,
+          "end": 21.66,
+          "word": " be",
+          "probability": 0.9993959665298462
+        },
+        {
+          "start": 21.66,
+          "end": 21.88,
+          "word": " left",
+          "probability": 0.9996777772903442
+        },
+        {
+          "start": 21.88,
+          "end": 22.24,
+          "word": " in",
+          "probability": 0.9981192946434021
+        },
+        {
+          "start": 22.24,
+          "end": 22.54,
+          "word": " charge",
+          "probability": 0.9988596439361572
+        },
+        {
+          "start": 22.54,
+          "end": 23.02,
+          "word": " of",
+          "probability": 0.9984671473503113
+        },
+        {
+          "start": 23.02,
+          "end": 23.52,
+          "word": " writing",
+          "probability": 0.9695790410041809
+        },
+        {
+          "start": 23.52,
+          "end": 23.78,
+          "word": " your",
+          "probability": 0.9290024638175964
+        },
+        {
+          "start": 23.78,
+          "end": 23.92,
+          "word": " own",
+          "probability": 0.9995539784431458
+        },
+        {
+          "start": 23.92,
+          "end": 24.22,
+          "word": " rules",
+          "probability": 0.9987547397613525
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 24.22,
+      "end": 27.2,
+      "text": " and investigating yourselves when things go wrong.",
+      "avg_logprob": -0.24771150201559067,
+      "no_speech_prob": 0.09760881215333939,
+      "words": [
+        {
+          "start": 24.22,
+          "end": 24.58,
+          "word": " and",
+          "probability": 0.9714317917823792
+        },
+        {
+          "start": 24.58,
+          "end": 25.16,
+          "word": " investigating",
+          "probability": 0.9984488487243652
+        },
+        {
+          "start": 25.16,
+          "end": 25.66,
+          "word": " yourselves",
+          "probability": 0.9639290571212769
+        },
+        {
+          "start": 25.66,
+          "end": 26.28,
+          "word": " when",
+          "probability": 0.9842386841773987
+        },
+        {
+          "start": 26.28,
+          "end": 26.56,
+          "word": " things",
+          "probability": 0.999640703201294
+        },
+        {
+          "start": 26.56,
+          "end": 26.86,
+          "word": " go",
+          "probability": 0.9983693957328796
+        },
+        {
+          "start": 26.86,
+          "end": 27.2,
+          "word": " wrong.",
+          "probability": 0.9997825026512146
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 27.2,
+      "end": 29.94,
+      "text": " The American people are not delighted.",
+      "avg_logprob": -0.3005075606893986,
+      "no_speech_prob": 0.011134079657495022,
+      "words": [
+        {
+          "start": 27.2,
+          "end": 27.68,
+          "word": " The",
+          "probability": 0.4226851165294647
+        },
+        {
+          "start": 27.68,
+          "end": 27.9,
+          "word": " American",
+          "probability": 0.9892499446868896
+        },
+        {
+          "start": 27.9,
+          "end": 28.5,
+          "word": " people",
+          "probability": 0.9953294992446899
+        },
+        {
+          "start": 28.5,
+          "end": 29.16,
+          "word": " are",
+          "probability": 0.9924039244651794
+        },
+        {
+          "start": 29.16,
+          "end": 29.36,
+          "word": " not",
+          "probability": 0.9988735318183899
+        },
+        {
+          "start": 29.36,
+          "end": 29.94,
+          "word": " delighted.",
+          "probability": 0.9966347813606262
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 30.96,
+      "end": 37.1,
+      "text": " It is appalling and it is outrageous, and Congress is going to stop your company from endangering",
+      "avg_logprob": -0.3005075606893986,
+      "no_speech_prob": 0.011134079657495022,
+      "words": [
+        {
+          "start": 30.96,
+          "end": 31.64,
+          "word": " It",
+          "probability": 0.9937512278556824
+        },
+        {
+          "start": 31.64,
+          "end": 31.76,
+          "word": " is",
+          "probability": 0.990957498550415
+        },
+        {
+          "start": 31.76,
+          "end": 32.08,
+          "word": " appalling",
+          "probability": 0.9981264472007751
+        },
+        {
+          "start": 32.08,
+          "end": 32.58,
+          "word": " and",
+          "probability": 0.6605148911476135
+        },
+        {
+          "start": 32.58,
+          "end": 32.7,
+          "word": " it",
+          "probability": 0.9050369262695312
+        },
+        {
+          "start": 32.7,
+          "end": 32.82,
+          "word": " is",
+          "probability": 0.9889543056488037
+        },
+        {
+          "start": 32.82,
+          "end": 33.22,
+          "word": " outrageous,",
+          "probability": 0.9954299926757812
+        },
+        {
+          "start": 33.68,
+          "end": 33.7,
+          "word": " and",
+          "probability": 0.9923415184020996
+        },
+        {
+          "start": 33.7,
+          "end": 34.06,
+          "word": " Congress",
+          "probability": 0.9282342791557312
+        },
+        {
+          "start": 34.06,
+          "end": 34.4,
+          "word": " is",
+          "probability": 0.996415376663208
+        },
+        {
+          "start": 34.4,
+          "end": 34.62,
+          "word": " going",
+          "probability": 0.9974794983863831
+        },
+        {
+          "start": 34.62,
+          "end": 34.82,
+          "word": " to",
+          "probability": 0.9978939890861511
+        },
+        {
+          "start": 34.82,
+          "end": 35.16,
+          "word": " stop",
+          "probability": 0.9991143345832825
+        },
+        {
+          "start": 35.16,
+          "end": 35.42,
+          "word": " your",
+          "probability": 0.9919958114624023
+        },
+        {
+          "start": 35.42,
+          "end": 35.9,
+          "word": " company",
+          "probability": 0.9956383109092712
+        },
+        {
+          "start": 35.9,
+          "end": 36.62,
+          "word": " from",
+          "probability": 0.985770583152771
+        },
+        {
+          "start": 36.62,
+          "end": 37.1,
+          "word": " endangering",
+          "probability": 0.9900170862674713
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 37.1,
+      "end": 38.2,
+      "text": " our national security.",
+      "avg_logprob": -0.3005075606893986,
+      "no_speech_prob": 0.011134079657495022,
+      "words": [
+        {
+          "start": 37.1,
+          "end": 37.52,
+          "word": " our",
+          "probability": 0.9980015158653259
+        },
+        {
+          "start": 37.52,
+          "end": 37.86,
+          "word": " national",
+          "probability": 0.9677176475524902
+        },
+        {
+          "start": 37.86,
+          "end": 38.2,
+          "word": " security.",
+          "probability": 0.9985985159873962
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 39.06,
+      "end": 39.82,
+      "text": " Thank you, Mr. Chairman.",
+      "avg_logprob": -0.3005075606893986,
+      "no_speech_prob": 0.011134079657495022,
+      "words": [
+        {
+          "start": 39.06,
+          "end": 39.12,
+          "word": " Thank",
+          "probability": 0.9908879995346069
+        },
+        {
+          "start": 39.12,
+          "end": 39.32,
+          "word": " you,",
+          "probability": 0.9953840374946594
+        },
+        {
+          "start": 39.36,
+          "end": 39.62,
+          "word": " Mr.",
+          "probability": 0.9889240860939026
+        },
+        {
+          "start": 39.82,
+          "end": 39.82,
+          "word": " Chairman.",
+          "probability": 0.7132713794708252
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 39.82,
+      "end": 39.98,
+      "text": " .",
+      "avg_logprob": -0.40956651342326195,
+      "no_speech_prob": 0.5581494569778442,
+      "words": [
+        {
+          "start": 39.82,
+          "end": 39.98,
+          "word": " .",
+          "probability": 0.011968808248639107
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 2.739379644393921
+}

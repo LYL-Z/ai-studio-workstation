@@ -1,0 +1,157 @@
+{
+  "project": "JENSEN HUANG R02",
+  "checkpoint_date_user_local": "2026-12-06",
+  "current_stage": "COMPLETE_LOCAL_DIRECTOR_ASSEMBLY_TIMING_R3",
+  "timeline": {
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\timeline\\r02-timeline.json",
+    "version": "R02-V1 / TIMING-R3",
+    "revision": "TIMING-R3: final complete DX boundaries plus S008 high-resolution same-hearing photograph and restrained reframing",
+    "sha256": "6D25BC39E782E73A15201700195E96D65A31AB7E9AFA90BC203FB23882AB0598",
+    "otio_path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\timeline.otio",
+    "otio_sha256": "DF2F768FA4EA4B9AE582A21F4285B21F8300A8C82A248C589F51867ADA97FC56",
+    "shots": 38,
+    "frames": 4080,
+    "fps": 24,
+    "duration_seconds": 170.0,
+    "dx_events": 10,
+    "subtitle_cues_per_language": 22
+  },
+  "latest_completed_shot": {
+    "id": "S038",
+    "status": "ALL_38_SHOTS_COMPLETE",
+    "last_visual_revision": "S008 only: 192 frames replaced with same-hearing 1280x720 original photograph"
+  },
+  "latest_picture": {
+    "clean": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-CLEAN-TIMING-R3.mp4",
+      "sha256": "231A1E3DBE447800EADF98AA7623F4C59A3CE192DCC0E304A55E776046144C0E",
+      "bytes": 61741517
+    },
+    "english_master": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-DIRECTORS-ASSEMBLY-V1.mp4",
+      "sha256": "E2B5C09249B6A44F0EA622F88EB6720975A8C0B779698DFB00964D715BCAE761",
+      "bytes": 66096487
+    },
+    "chinese_review": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-ZH-REVIEW-V1.mp4",
+      "sha256": "619E9B3DDB0568659696F1E736362AF12590B6BE392BA41C5D14C82D4680544F",
+      "bytes": 65493594
+    },
+    "no_hard_subs": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-NO-SUBS-V1.mp4",
+      "sha256": "AD20A177DE301F98A9AEE42643F415D54AB32FDF713AC231D836F49EB545B6EA",
+      "bytes": 66915562
+    },
+    "review_proxy": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-REVIEW-PROXY-V1.mp4",
+      "sha256": "07D5B9BBE07AFFF7920279816E52D8F5046CBE0DBFC691B69DB0A197A010EC2E",
+      "bytes": 7207335
+    },
+    "status": "ALL_COMPLETE_4080_FRAMES_FULL_DECODE_PASS"
+  },
+  "latest_sound": {
+    "mix": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\audio\\JENSEN-HUANG-R02-MIX-V1.wav",
+    "version": "TIMING-R2 sound content retained unchanged in TIMING-R3",
+    "sha256": "B6175E9456372C814D6B31A50BAE0672BFC8700CAAB81B289C9BB6341F78E398",
+    "status": "COMPLETE",
+    "stems": ["DX.wav", "FX.wav", "MX.wav"],
+    "final_encoded_main_lufs": -16.18,
+    "final_encoded_main_true_peak_dbtp": -0.96,
+    "final_encoded_decoded_sample_peak_dbfs": -0.993,
+    "full_scale_samples": 0,
+    "analysis": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\final-audio-envelope.json"
+  },
+  "subtitles": {
+    "status": "COMPLETE_AND_R3_ENCODED_FRAME_REVIEWED",
+    "version": "TIMING-R2 subtitle content / official-transcript-corrected / unchanged in TIMING-R3",
+    "languages": ["EN", "ZH"],
+    "cues_per_language": 22,
+    "hashes": {
+      "EN.srt": "E36B70CCADE6919E6FF027B796E683E136605590CD5D946D0537870A3FFCE963",
+      "ZH.srt": "C91FB0EE5635A8DFB55992353B0422408CA6A2FB3BDBC6FE37F8473851AAC614",
+      "EN.ass": "D0DACC0179E0C56660EF3CD295DA3BE7493447445714B99A5C11FCD5108B9FC9",
+      "ZH.ass": "F1F6EDE6C2FFF9C41AF5D9A5111999A4B58FC16BE80C38D35EF47B83DC8E5A7D"
+    },
+    "validation": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\subtitle-validation.json"
+  },
+  "quality_control": {
+    "technical": "PASS_LOCAL_DIRECTOR_ASSEMBLY_TECHNICAL_QC",
+    "unexpected_black_intervals": 0,
+    "unexpected_freeze_intervals": 0,
+    "shot_midpoints_visually_reviewed": 38,
+    "english_subtitle_frames_visually_reviewed": 22,
+    "chinese_subtitle_frames_visually_reviewed": 22,
+    "factual_rights_checks": "18/18 true; 44 assets; hash and duration checks passed",
+    "continuous_theatrical_viewing": "NOT_PERFORMED",
+    "continuous_subjective_listening": "NOT_PERFORMED",
+    "release_rights": "PENDING / LOCAL DIRECTOR REVIEW ONLY"
+  },
+  "completed": [
+    "Recovery inventory and read-only snapshot",
+    "Complete DX06 ending and DX10 following-sentence exclusion",
+    "Official Warner/Warren transcript corrections and same-source DX mapping",
+    "22 English and Chinese subtitle cues with evidence map",
+    "Latest DX/FX/MX, premaster and final WAV mix",
+    "OTIO with 38 video clips, 3 audio tracks and 22 subtitle metadata cues",
+    "TIMING-R3 4080-frame picture and all four final MP4 versions",
+    "S008 targeted visual-quality revision with R2 versions archived",
+    "Final technical QC, sampled visual review, factual/rights verification and artistic self-review",
+    "HANDOFF and final checkpoint",
+    "CHATGPT-R02-REVIEW-PACK.zip and MANIFEST.sha256"
+  ],
+  "pending": [
+    "Optional future continuous real-time artistic viewing/listening",
+    "Third-party rights clearance before any publication"
+  ],
+  "review_pack": {
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\CHATGPT-R02-REVIEW-PACK.zip",
+    "status": "COMPLETE_47_ENTRIES",
+    "excluded": ["third-party original media", "reference films", "WAV", "MP4", "private material", "credentials"]
+  },
+  "delivery_validation": {
+    "manifest_path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\MANIFEST.sha256",
+    "manifest_entries": 72,
+    "sha256_failures": 0,
+    "review_zip_entries": 47,
+    "review_zip_crc": "PASS",
+    "forbidden_media_entries_in_review_zip": 0,
+    "note": "MANIFEST.sha256 is authoritative for the final package hash and byte-for-byte delivery state."
+  },
+  "next_command": "ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames,r_frame_rate:format=duration -of json 'D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-DIRECTORS-ASSEMBLY-V1.mp4'",
+  "current_output_paths": [
+    "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables",
+    "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\audio",
+    "D:\\AI-Studio\\projects\\jensen-huang\\R02\\subtitles",
+    "D:\\AI-Studio\\projects\\jensen-huang\\R02\\TECHNICAL-QC.json",
+    "D:\\AI-Studio\\projects\\jensen-huang\\R02\\ARTISTIC-SELF-REVIEW.md",
+    "D:\\AI-Studio\\projects\\jensen-huang\\R02\\HANDOFF.md"
+  ],
+  "known_failures": [
+    {
+      "failure": "Original conversation URL returned 404 through normal authorized fetch",
+      "recovery": "Used local R02 disk state as authoritative production baseline; no access-control bypass",
+      "status": "RESOLVED"
+    },
+    {
+      "failure": "Default sandbox Python 3.13 lacked NumPy",
+      "recovery": "Used original D:\\AI-Studio\\r02-venv\\Scripts\\python.exe; no environment rebuild",
+      "status": "RESOLVED"
+    },
+    {
+      "failure": "base.en ASR misrecognized opening many/yes and closing you or",
+      "recovery": "Verified official Warner/Warren transcripts and same-source media; did not overwrite corrected subtitles with base ASR",
+      "status": "RESOLVED"
+    },
+    {
+      "failure": "TIMING-R2 S008 enlarged a 287x382 crop",
+      "recovery": "TIMING-R3 replaced only S008 with same-hearing 1280x720 original; R2 outputs archived",
+      "status": "RESOLVED"
+    },
+    {
+      "failure": "Auxiliary mono downmix envelope showed false clipping relative to stereo loudnorm",
+      "recovery": "Recomputed from final AAC stereo float32 without downmix; peak -0.993 dBFS and zero full-scale samples",
+      "status": "RESOLVED_DIAGNOSTIC_ONLY"
+    }
+  ],
+  "recovery_method": "No render process remains active and no full render is needed. All MP4, WAV, review-pack and manifest deliverables are complete. Use next_command for a read-only frame/duration check and verify hashes against MANIFEST.sha256. If a future copy or packaging step is interrupted, rerun scripts/package_review.py, then revalidate the ZIP and manifest. For any new creative revision, preserve TIMING-R3 and follow HANDOFF.md; do not rerun R01 research or revise_timing_v1.py as a routine entry point."
+}

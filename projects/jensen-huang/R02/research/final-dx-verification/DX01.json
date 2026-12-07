@@ -1,0 +1,274 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\final-dx-verification\\DX01.wav",
+  "model": "base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 12.08,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.52,
+      "text": " So if you'll go along with me on that and answer my questions quickly, I'd appreciate it.",
+      "avg_logprob": -0.336713829907504,
+      "no_speech_prob": 0.01589210517704487,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.34,
+          "word": " So",
+          "probability": 0.6580085754394531
+        },
+        {
+          "start": 0.34,
+          "end": 0.66,
+          "word": " if",
+          "probability": 0.7792347073554993
+        },
+        {
+          "start": 0.66,
+          "end": 0.84,
+          "word": " you'll",
+          "probability": 0.9119076132774353
+        },
+        {
+          "start": 0.84,
+          "end": 1.08,
+          "word": " go",
+          "probability": 0.9938953518867493
+        },
+        {
+          "start": 1.08,
+          "end": 1.32,
+          "word": " along",
+          "probability": 0.9855828285217285
+        },
+        {
+          "start": 1.32,
+          "end": 1.5,
+          "word": " with",
+          "probability": 0.9986567497253418
+        },
+        {
+          "start": 1.5,
+          "end": 1.66,
+          "word": " me",
+          "probability": 0.9976571798324585
+        },
+        {
+          "start": 1.66,
+          "end": 1.74,
+          "word": " on",
+          "probability": 0.992240309715271
+        },
+        {
+          "start": 1.74,
+          "end": 1.88,
+          "word": " that",
+          "probability": 0.9982352256774902
+        },
+        {
+          "start": 1.88,
+          "end": 2.0,
+          "word": " and",
+          "probability": 0.8831307291984558
+        },
+        {
+          "start": 2.0,
+          "end": 2.16,
+          "word": " answer",
+          "probability": 0.9913204312324524
+        },
+        {
+          "start": 2.16,
+          "end": 2.3,
+          "word": " my",
+          "probability": 0.9913860559463501
+        },
+        {
+          "start": 2.3,
+          "end": 2.58,
+          "word": " questions",
+          "probability": 0.9777717590332031
+        },
+        {
+          "start": 2.58,
+          "end": 2.82,
+          "word": " quickly,",
+          "probability": 0.9831169843673706
+        },
+        {
+          "start": 2.82,
+          "end": 3.02,
+          "word": " I'd",
+          "probability": 0.9850493967533112
+        },
+        {
+          "start": 3.02,
+          "end": 3.24,
+          "word": " appreciate",
+          "probability": 0.9984745383262634
+        },
+        {
+          "start": 3.24,
+          "end": 3.52,
+          "word": " it.",
+          "probability": 0.9945618510246277
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.96,
+      "end": 6.48,
+      "text": " You would agree that being CEO of the Buckstops is you.",
+      "avg_logprob": -0.336713829907504,
+      "no_speech_prob": 0.01589210517704487,
+      "words": [
+        {
+          "start": 3.96,
+          "end": 4.06,
+          "word": " You",
+          "probability": 0.46500322222709656
+        },
+        {
+          "start": 4.06,
+          "end": 4.16,
+          "word": " would",
+          "probability": 0.9860848188400269
+        },
+        {
+          "start": 4.16,
+          "end": 4.36,
+          "word": " agree",
+          "probability": 0.998572587966919
+        },
+        {
+          "start": 4.36,
+          "end": 4.56,
+          "word": " that",
+          "probability": 0.9899272918701172
+        },
+        {
+          "start": 4.56,
+          "end": 5.08,
+          "word": " being",
+          "probability": 0.9658036231994629
+        },
+        {
+          "start": 5.08,
+          "end": 5.44,
+          "word": " CEO",
+          "probability": 0.990382730960846
+        },
+        {
+          "start": 5.44,
+          "end": 5.72,
+          "word": " of",
+          "probability": 0.9293952584266663
+        },
+        {
+          "start": 5.72,
+          "end": 5.8,
+          "word": " the",
+          "probability": 0.8965442776679993
+        },
+        {
+          "start": 5.8,
+          "end": 6.16,
+          "word": " Buckstops",
+          "probability": 0.6087328990300497
+        },
+        {
+          "start": 6.16,
+          "end": 6.34,
+          "word": " is",
+          "probability": 0.47652706503868103
+        },
+        {
+          "start": 6.34,
+          "end": 6.48,
+          "word": " you.",
+          "probability": 0.4106862246990204
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8.2,
+      "end": 11.7,
+      "text": " I have the guidance and I rely on people, but ultimately.",
+      "avg_logprob": -0.336713829907504,
+      "no_speech_prob": 0.01589210517704487,
+      "words": [
+        {
+          "start": 8.2,
+          "end": 8.66,
+          "word": " I",
+          "probability": 0.6400946378707886
+        },
+        {
+          "start": 8.66,
+          "end": 8.8,
+          "word": " have",
+          "probability": 0.9979304075241089
+        },
+        {
+          "start": 8.8,
+          "end": 8.92,
+          "word": " the",
+          "probability": 0.9472562670707703
+        },
+        {
+          "start": 8.92,
+          "end": 9.2,
+          "word": " guidance",
+          "probability": 0.9982346296310425
+        },
+        {
+          "start": 9.2,
+          "end": 9.56,
+          "word": " and",
+          "probability": 0.865565299987793
+        },
+        {
+          "start": 9.56,
+          "end": 9.72,
+          "word": " I",
+          "probability": 0.9978078007698059
+        },
+        {
+          "start": 9.72,
+          "end": 9.92,
+          "word": " rely",
+          "probability": 0.9978952407836914
+        },
+        {
+          "start": 9.92,
+          "end": 10.26,
+          "word": " on",
+          "probability": 0.9986127614974976
+        },
+        {
+          "start": 10.26,
+          "end": 10.56,
+          "word": " people,",
+          "probability": 0.09805463254451752
+        },
+        {
+          "start": 10.56,
+          "end": 11.16,
+          "word": " but",
+          "probability": 0.9759146571159363
+        },
+        {
+          "start": 11.16,
+          "end": 11.7,
+          "word": " ultimately.",
+          "probability": 0.95769864320755
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 0.8811779022216797
+}

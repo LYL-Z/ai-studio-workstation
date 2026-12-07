@@ -1,0 +1,60 @@
+{
+  "status": "AUTOMATIC_CORE_PASS__VISUAL_REVIEW_PENDING",
+  "automatic_core_pass": true,
+  "main_loudness": {
+    "input_i": "-16.18",
+    "input_tp": "-0.96",
+    "input_lra": "8.30",
+    "input_thresh": "-26.69",
+    "output_i": "-15.70",
+    "output_tp": "-1.50",
+    "output_lra": "8.10",
+    "output_thresh": "-26.02",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.30"
+  },
+  "picture_detection": {
+    "returncode": 0,
+    "black_intervals": [
+      {
+        "start": 60.5,
+        "end": 64.0,
+        "duration": 3.5
+      }
+    ],
+    "freeze_intervals": [
+      {
+        "start": 60.5
+      },
+      {
+        "start": 67.5
+      },
+      {
+        "start": 75.0
+      },
+      {
+        "start": 102.708333
+      },
+      {
+        "start": 105.416667
+      },
+      {
+        "start": 110.791667
+      },
+      {
+        "start": 113.333333
+      },
+      {
+        "start": 164.958333
+      }
+    ]
+  },
+  "otio_mapping": {
+    "tracks": 4,
+    "video_clips": 38,
+    "video_clip_frame_sum": 4080,
+    "expected_frames": 4080,
+    "subtitle_metadata_cues": 22,
+    "valid": true
+  }
+}

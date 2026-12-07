@@ -1,0 +1,36 @@
+﻿[Script Info]
+Title: JENSEN HUANG R02 ZH
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialogue,Microsoft YaHei,44,&H00FFFFFF,&H00FFFFFF,&H00101010,&H00101010,0,0,0,0,100,100,0,0,1,1.6,0,2,110,110,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.15,0:00:09.44,Dialogue,WARNER,0,0,0,,沃纳: 如果你同意这一点，请快速回答我的问题，\N我将不胜感激。
+Dialogue: 0,0:00:09.90,0:00:12.40,Dialogue,WARNER,0,0,0,,沃纳: 你同意作为 CEO，最终责任由你承担吗？
+Dialogue: 0,0:00:14.10,0:00:17.98,Dialogue,HUANG,0,0,0,,黄仁勋: 我得到指导，也依靠许多人，\N但最终，是的。
+Dialogue: 0,0:00:18.24,0:00:23.54,Dialogue,HUANG,0,0,0,,我九岁时，父母把我送到美国，\N因为他们相信美国梦。
+Dialogue: 0,0:00:24.35,0:00:27.85,Dialogue,HUANG,0,0,0,,我在肯塔基州读中学，\N在那里学习英语，
+Dialogue: 0,0:00:29.50,0:00:33.68,Dialogue,HUANG,0,0,0,,在俄勒冈州读高中，周末在 Denny's\N做服务员和洗碗工。
+Dialogue: 0,0:00:35.18,0:00:37.80,Dialogue,HUANG,0,0,0,,我从小就对数学和计算感兴趣，
+Dialogue: 0,0:00:38.20,0:00:44.90,Dialogue,HUANG,0,0,0,,后来学习电机工程，并于 33 年前\N在美国共同创办 NVIDIA。
+Dialogue: 0,0:01:30.25,0:01:36.06,Dialogue,HUANG,0,0,0,,美国政府制定政策，\NNVIDIA 的责任是完全遵守。
+Dialogue: 0,0:01:37.36,0:01:39.66,Dialogue,HUANG,0,0,0,,美国的国家安全放在第一位。
+Dialogue: 0,0:01:53.32,0:01:57.52,Dialogue,HUANG,0,0,0,,三十多年来，我专注于推动 NVIDIA 的技术进步\N和公司发展。
+Dialogue: 0,0:01:57.98,0:02:01.34,Dialogue,HUANG,0,0,0,,我一直致力于工程，\N打造世界领先的科技企业，
+Dialogue: 0,0:02:01.34,0:02:06.90,Dialogue,HUANG,0,0,0,,但直到最近，我才足够清楚地看到\NNVIDIA 在地缘政治中的位置。
+Dialogue: 0,0:02:07.48,0:02:09.86,Dialogue,HUANG,0,0,0,,现在，公司和我都看得更清楚了。
+Dialogue: 0,0:02:10.00,0:02:15.74,Dialogue,WARREN,0,0,0,,沃伦: 所以，看起来美国总统和他的司法部长
+Dialogue: 0,0:02:15.74,0:02:19.78,Dialogue,WARREN,0,0,0,,已经把这件事查清楚了，\N而你却似乎没能查清自己公司里的事。
+Dialogue: 0,0:02:20.36,0:02:23.78,Dialogue,WARREN,0,0,0,,沃伦: 那么，谁在说真话——你还是唐纳德·特朗普？
+Dialogue: 0,0:02:26.26,0:02:27.66,Dialogue,HUANG,0,0,0,,黄仁勋: 那是他们作出的声明，
+Dialogue: 0,0:02:28.38,0:02:29.78,Dialogue,HUANG,0,0,0,,是他们的评估。
+Dialogue: 0,0:02:30.25,0:02:33.86,Dialogue,WARREN,0,0,0,,沃伦: 看，这正是美国人民认为
+Dialogue: 0,0:02:33.86,0:02:40.14,Dialogue,WARREN,0,0,0,,你和其他科技巨头不应被允许\N自行制定规则，
+Dialogue: 0,0:02:40.14,0:02:43.10,Dialogue,WARREN,0,0,0,,也不应在出事后\N自行调查的原因。

@@ -1,0 +1,35 @@
+{
+  "factual_checks": {
+    "38_shots": true,
+    "10_real_dialogue_events": true,
+    "22_subtitle_cues": true,
+    "alexnet_1_2_million_images": true,
+    "alexnet_60_million_parameters": true,
+    "geforce_hardware_t_and_l": true,
+    "dgx_b200_and_gb200_distinct": true,
+    "no_dgx_spark_mislabel": true,
+    "reinstatement_not_investigation_end": true,
+    "opening_many_people_and_yes": true,
+    "closing_question_or_structure": true,
+    "closing_answer_official_structure": true,
+    "cofounding_complete": true,
+    "all_dx_same_av02_source_family": true,
+    "no_ai_generated_media": true,
+    "asset_hashes_and_durations_match": true,
+    "all_assets_local_review_only": true,
+    "rights_release_pending": true
+  },
+  "factual_pass": true,
+  "asset_count": 44,
+  "asset_hash_problems": [],
+  "rights_clearance_complete": false,
+  "public_release_authorized": false,
+  "rights_reason": "All 44 assets remain explicitly pending final source/license/likeness/embedded-content review; local director assembly only.",
+  "required_before_public_release": [
+    "Verify CC BY / CC BY-SA author, title, source and license attribution.",
+    "Resolve share-alike obligations for adaptations and final distribution.",
+    "Review SenateGov, NVIDIA, SEC, paper, portrait and embedded-content use terms.",
+    "Confirm music and each FX source record, not merely its local proxy filename.",
+    "Obtain director/legal clearance; do not infer permission from public availability."
+  ]
+}

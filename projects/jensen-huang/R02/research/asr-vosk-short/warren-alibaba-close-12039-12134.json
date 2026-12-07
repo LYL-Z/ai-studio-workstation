@@ -1,0 +1,1465 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\audio-selections\\warren-alibaba-close-12039-12134.wav",
+  "model": "D:\\AI-Studio\\models\\vosk\\vosk-model-small-en-us-0.15",
+  "segments": [
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 0.48,
+          "start": 0.0,
+          "word": "him"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.14,
+          "start": 0.99,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.321781,
+          "start": 1.14,
+          "word": "you"
+        },
+        {
+          "conf": 0.849345,
+          "end": 1.44,
+          "start": 1.321781,
+          "word": "were"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.74,
+          "start": 1.44,
+          "word": "quite"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.64,
+          "start": 1.8,
+          "word": "delighted"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.0,
+          "start": 2.82,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.21,
+          "start": 3.03,
+          "word": "all"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.442539,
+          "start": 3.21,
+          "word": "ya"
+        },
+        {
+          "conf": 0.751304,
+          "end": 3.72,
+          "start": 3.45,
+          "word": "book"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.02,
+          "start": 3.75,
+          "word": "was"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.35,
+          "start": 4.02,
+          "word": "mega"
+        },
+        {
+          "conf": 1.0,
+          "end": 5.07,
+          "start": 4.35,
+          "word": "speeds"
+        },
+        {
+          "conf": 0.744063,
+          "end": 6.06,
+          "start": 5.61,
+          "word": "anchor"
+        },
+        {
+          "conf": 1.0,
+          "end": 6.72,
+          "start": 6.06,
+          "word": "customer"
+        },
+        {
+          "conf": 1.0,
+          "end": 7.32,
+          "start": 7.17,
+          "word": "my"
+        },
+        {
+          "conf": 0.615889,
+          "end": 7.853595,
+          "start": 7.32,
+          "word": "colleagues"
+        },
+        {
+          "conf": 0.531302,
+          "end": 8.28,
+          "start": 7.853595,
+          "word": "sen"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.61,
+          "start": 8.28,
+          "word": "rick"
+        },
+        {
+          "conf": 1.0,
+          "end": 8.85,
+          "start": 8.61,
+          "word": "it's"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.15,
+          "start": 8.85,
+          "word": "just"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.48,
+          "start": 9.15,
+          "word": "pointed"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.66,
+          "start": 9.48,
+          "word": "out"
+        },
+        {
+          "conf": 1.0,
+          "end": 9.81,
+          "start": 9.66,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 10.2,
+          "start": 9.99,
+          "word": "all"
+        },
+        {
+          "conf": 0.640376,
+          "end": 10.403184,
+          "start": 10.2,
+          "word": "ya"
+        },
+        {
+          "conf": 0.166492,
+          "end": 10.618443,
+          "start": 10.41,
+          "word": "by"
+        },
+        {
+          "conf": 0.892447,
+          "end": 10.83,
+          "start": 10.618443,
+          "word": "is"
+        },
+        {
+          "conf": 1.0,
+          "end": 11.01,
+          "start": 10.83,
+          "word": "on"
+        },
+        {
+          "conf": 1.0,
+          "end": 11.1,
+          "start": 11.01,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 11.94,
+          "start": 11.1,
+          "word": "pentagon's"
+        },
+        {
+          "conf": 1.0,
+          "end": 12.45,
+          "start": 11.97,
+          "word": "list"
+        },
+        {
+          "conf": 1.0,
+          "end": 13.02,
+          "start": 12.84,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 13.71,
+          "start": 13.02,
+          "word": "chinese"
+        },
+        {
+          "conf": 1.0,
+          "end": 14.43,
+          "start": 13.71,
+          "word": "military"
+        },
+        {
+          "conf": 1.0,
+          "end": 15.03,
+          "start": 14.46,
+          "word": "companies"
+        },
+        {
+          "conf": 1.0,
+          "end": 15.78,
+          "start": 15.63,
+          "word": "are"
+        },
+        {
+          "conf": 1.0,
+          "end": 16.02,
+          "start": 15.78,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 16.53,
+          "start": 16.02,
+          "word": "also"
+        },
+        {
+          "conf": 1.0,
+          "end": 17.01,
+          "start": 16.53,
+          "word": "aware"
+        },
+        {
+          "conf": 1.0,
+          "end": 17.19,
+          "start": 17.01,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 17.4,
+          "start": 17.19,
+          "word": "on"
+        },
+        {
+          "conf": 0.680129,
+          "end": 17.88,
+          "start": 17.4,
+          "word": "november"
+        },
+        {
+          "conf": 1.0,
+          "end": 18.69,
+          "start": 17.91,
+          "word": "eighteen"
+        },
+        {
+          "conf": 1.0,
+          "end": 19.8,
+          "start": 19.14,
+          "word": "reporting"
+        },
+        {
+          "conf": 1.0,
+          "end": 19.95,
+          "start": 19.8,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 20.01,
+          "start": 19.95,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 20.16,
+          "start": 20.01,
+          "word": "new"
+        }
+      ],
+      "text": "him that you were quite delighted that all ya book was mega speeds anchor customer my colleagues sen rick it's just pointed out that all ya by is on the pentagon's list of chinese military companies are you also aware that on november eighteen reporting in the new"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 20.37,
+          "start": 20.16,
+          "word": "york"
+        },
+        {
+          "conf": 1.0,
+          "end": 21.0,
+          "start": 20.4,
+          "word": "times"
+        },
+        {
+          "conf": 1.0,
+          "end": 21.344584,
+          "start": 21.06,
+          "word": "that"
+        },
+        {
+          "conf": 0.266815,
+          "end": 21.722626,
+          "start": 21.36,
+          "word": "alley"
+        },
+        {
+          "conf": 0.38795,
+          "end": 21.93,
+          "start": 21.734418,
+          "word": "up"
+        },
+        {
+          "conf": 1.0,
+          "end": 21.99,
+          "start": 21.93,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 22.47,
+          "start": 21.99,
+          "word": "quote"
+        },
+        {
+          "conf": 1.0,
+          "end": 22.98,
+          "start": 22.77,
+          "word": "has"
+        },
+        {
+          "conf": 1.0,
+          "end": 23.37,
+          "start": 22.98,
+          "word": "used"
+        },
+        {
+          "conf": 0.561052,
+          "end": 23.58,
+          "start": 23.37,
+          "word": "it's"
+        },
+        {
+          "conf": 0.587455,
+          "end": 24.06,
+          "start": 23.64,
+          "word": "ai"
+        },
+        {
+          "conf": 1.0,
+          "end": 24.72,
+          "start": 24.06,
+          "word": "computing"
+        },
+        {
+          "conf": 1.0,
+          "end": 25.68,
+          "start": 24.72,
+          "word": "technology"
+        },
+        {
+          "conf": 1.0,
+          "end": 26.31,
+          "start": 26.01,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 26.79,
+          "start": 26.37,
+          "word": "aid"
+        },
+        {
+          "conf": 1.0,
+          "end": 27.03,
+          "start": 26.85,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 27.51,
+          "start": 27.03,
+          "word": "lab"
+        },
+        {
+          "conf": 1.0,
+          "end": 27.72,
+          "start": 27.51,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 28.11,
+          "start": 27.72,
+          "word": "links"
+        },
+        {
+          "conf": 1.0,
+          "end": 28.26,
+          "start": 28.11,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 28.8,
+          "start": 28.26,
+          "word": "china's"
+        },
+        {
+          "conf": 1.0,
+          "end": 29.61,
+          "start": 28.83,
+          "word": "military"
+        },
+        {
+          "conf": 0.773836,
+          "end": 30.33,
+          "start": 30.06,
+          "word": "where"
+        },
+        {
+          "conf": 1.0,
+          "end": 31.02,
+          "start": 30.33,
+          "word": "researchers"
+        },
+        {
+          "conf": 1.0,
+          "end": 31.44,
+          "start": 31.02,
+          "word": "worked"
+        },
+        {
+          "conf": 1.0,
+          "end": 31.68,
+          "start": 31.47,
+          "word": "on"
+        },
+        {
+          "conf": 1.0,
+          "end": 32.43,
+          "start": 31.71,
+          "word": "automating"
+        },
+        {
+          "conf": 1.0,
+          "end": 33.24,
+          "start": 32.49,
+          "word": "cyber"
+        },
+        {
+          "conf": 1.0,
+          "end": 33.99,
+          "start": 33.27,
+          "word": "attacks"
+        },
+        {
+          "conf": 1.0,
+          "end": 34.5,
+          "start": 34.29,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 34.77,
+          "start": 34.5,
+          "word": "war"
+        },
+        {
+          "conf": 1.0,
+          "end": 35.25,
+          "start": 34.77,
+          "word": "game"
+        },
+        {
+          "conf": 1.0,
+          "end": 36.36,
+          "start": 35.43,
+          "word": "simulation"
+        },
+        {
+          "conf": 1.0,
+          "end": 36.75,
+          "start": 36.54,
+          "word": "would"
+        },
+        {
+          "conf": 1.0,
+          "end": 36.9,
+          "start": 36.75,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 37.08,
+          "start": 36.9,
+          "word": "like"
+        },
+        {
+          "conf": 1.0,
+          "end": 37.2,
+          "start": 37.08,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 37.77,
+          "start": 37.2,
+          "word": "change"
+        },
+        {
+          "conf": 1.0,
+          "end": 38.16,
+          "start": 37.98,
+          "word": "your"
+        },
+        {
+          "conf": 1.0,
+          "end": 38.76,
+          "start": 38.16,
+          "word": "testimony"
+        },
+        {
+          "conf": 1.0,
+          "end": 38.97,
+          "start": 38.76,
+          "word": "about"
+        },
+        {
+          "conf": 1.0,
+          "end": 39.15,
+          "start": 38.97,
+          "word": "how"
+        },
+        {
+          "conf": 1.0,
+          "end": 39.75,
+          "start": 39.18,
+          "word": "delighted"
+        },
+        {
+          "conf": 1.0,
+          "end": 39.96,
+          "start": 39.75,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 40.29,
+          "start": 39.96,
+          "word": "are"
+        }
+      ],
+      "text": "york times that alley up a quote has used it's ai computing technology to aid a lab with links to china's military where researchers worked on automating cyber attacks and war game simulation would you like to change your testimony about how delighted you are"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 40.8,
+          "start": 40.62,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 40.95,
+          "start": 40.8,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 41.1,
+          "start": 40.95,
+          "word": "are"
+        },
+        {
+          "conf": 1.0,
+          "end": 41.22,
+          "start": 41.1,
+          "word": "an"
+        },
+        {
+          "conf": 1.0,
+          "end": 41.58,
+          "start": 41.22,
+          "word": "anchor"
+        },
+        {
+          "conf": 1.0,
+          "end": 42.15,
+          "start": 41.58,
+          "word": "customer"
+        },
+        {
+          "conf": 1.0,
+          "end": 42.54,
+          "start": 42.39,
+          "word": "at"
+        },
+        {
+          "conf": 1.0,
+          "end": 42.63,
+          "start": 42.54,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 43.05,
+          "start": 42.63,
+          "word": "time"
+        },
+        {
+          "conf": 1.0,
+          "end": 43.41,
+          "start": 43.05,
+          "word": "the"
+        },
+        {
+          "conf": 0.791311,
+          "end": 44.003298,
+          "start": 43.65,
+          "word": "biggest"
+        },
+        {
+          "conf": 1.0,
+          "end": 44.31,
+          "start": 44.003298,
+          "word": "speed"
+        },
+        {
+          "conf": 1.0,
+          "end": 44.52,
+          "start": 44.31,
+          "word": "was"
+        },
+        {
+          "conf": 1.0,
+          "end": 44.88,
+          "start": 44.52,
+          "word": "on"
+        },
+        {
+          "conf": 1.0,
+          "end": 45.39,
+          "start": 45.0,
+          "word": "was"
+        },
+        {
+          "conf": 1.0,
+          "end": 45.87,
+          "start": 45.63,
+          "word": "on"
+        },
+        {
+          "conf": 0.685601,
+          "end": 46.44,
+          "start": 45.87,
+          "word": "boarded"
+        },
+        {
+          "conf": 0.585787,
+          "end": 46.667878,
+          "start": 46.53,
+          "word": "a"
+        },
+        {
+          "conf": 0.763294,
+          "end": 46.92,
+          "start": 46.726282,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 47.13,
+          "start": 46.92,
+          "word": "were"
+        },
+        {
+          "conf": 1.0,
+          "end": 47.73,
+          "start": 47.13,
+          "word": "formed"
+        },
+        {
+          "conf": 1.0,
+          "end": 48.69,
+          "start": 48.48,
+          "word": "we"
+        },
+        {
+          "conf": 1.0,
+          "end": 48.9,
+          "start": 48.69,
+          "word": "were"
+        },
+        {
+          "conf": 1.0,
+          "end": 49.53,
+          "start": 48.9,
+          "word": "delighted"
+        },
+        {
+          "conf": 1.0,
+          "end": 50.13,
+          "start": 49.8,
+          "word": "that"
+        },
+        {
+          "conf": 1.0,
+          "end": 50.31,
+          "start": 50.13,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 50.61,
+          "start": 50.31,
+          "word": "had"
+        },
+        {
+          "conf": 1.0,
+          "end": 50.88,
+          "start": 50.64,
+          "word": "good"
+        },
+        {
+          "conf": 1.0,
+          "end": 51.12,
+          "start": 50.88,
+          "word": "cause"
+        },
+        {
+          "conf": 1.0,
+          "end": 51.18,
+          "start": 51.12,
+          "word": "i"
+        },
+        {
+          "conf": 1.0,
+          "end": 51.48,
+          "start": 51.18,
+          "word": "think"
+        },
+        {
+          "conf": 1.0,
+          "end": 51.6,
+          "start": 51.48,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 51.96,
+          "start": 51.6,
+          "word": "said"
+        },
+        {
+          "conf": 1.0,
+          "end": 52.08,
+          "start": 51.96,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 52.23,
+          "start": 52.08,
+          "word": "were"
+        },
+        {
+          "conf": 1.0,
+          "end": 53.04,
+          "start": 52.23,
+          "word": "delighted"
+        },
+        {
+          "conf": 1.0,
+          "end": 53.43,
+          "start": 53.16,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 54.03,
+          "start": 53.43,
+          "word": "day"
+        },
+        {
+          "conf": 0.526536,
+          "end": 54.3,
+          "start": 54.09,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 54.69,
+          "start": 54.3,
+          "word": "answer"
+        },
+        {
+          "conf": 1.0,
+          "end": 54.81,
+          "start": 54.69,
+          "word": "to"
+        },
+        {
+          "conf": 0.604909,
+          "end": 55.14,
+          "start": 54.81,
+          "word": "mr"
+        },
+        {
+          "conf": 1.0,
+          "end": 55.5,
+          "start": 55.14,
+          "word": "kim's"
+        },
+        {
+          "conf": 1.0,
+          "end": 55.98,
+          "start": 55.5,
+          "word": "question"
+        },
+        {
+          "conf": 0.510124,
+          "end": 56.79,
+          "start": 56.55,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 57.3,
+          "start": 56.88,
+          "word": "know"
+        },
+        {
+          "conf": 1.0,
+          "end": 57.42,
+          "start": 57.3,
+          "word": "we"
+        },
+        {
+          "conf": 1.0,
+          "end": 57.54,
+          "start": 57.42,
+          "word": "were"
+        },
+        {
+          "conf": 1.0,
+          "end": 57.93,
+          "start": 57.54,
+          "word": "talking"
+        },
+        {
+          "conf": 1.0,
+          "end": 58.23,
+          "start": 57.93,
+          "word": "about"
+        },
+        {
+          "conf": 1.0,
+          "end": 58.56,
+          "start": 58.23,
+          "word": "when"
+        },
+        {
+          "conf": 0.885015,
+          "end": 58.8,
+          "start": 58.56,
+          "word": "mega"
+        },
+        {
+          "conf": 1.0,
+          "end": 59.1,
+          "start": 58.806899,
+          "word": "speed"
+        },
+        {
+          "conf": 1.0,
+          "end": 59.31,
+          "start": 59.1,
+          "word": "was"
+        },
+        {
+          "conf": 0.55006,
+          "end": 59.79,
+          "start": 59.31,
+          "word": "for"
+        },
+        {
+          "conf": 0.774374,
+          "end": 60.03,
+          "start": 59.79,
+          "word": "now"
+        },
+        {
+          "conf": 0.774374,
+          "end": 60.146162,
+          "start": 60.03,
+          "word": "and"
+        },
+        {
+          "conf": 0.780264,
+          "end": 60.36,
+          "start": 60.146162,
+          "word": "mega"
+        },
+        {
+          "conf": 0.645566,
+          "end": 60.66,
+          "start": 60.36,
+          "word": "speed"
+        }
+      ],
+      "text": "that they are an anchor customer at the time the biggest speed was on was on boarded a that were formed we were delighted that they had good cause i think you said you were delighted to day in answer to mr kim's question the know we were talking about when mega speed was for now and mega speed"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 60.93,
+          "start": 60.72,
+          "word": "was"
+        },
+        {
+          "conf": 0.836931,
+          "end": 61.38,
+          "start": 60.93,
+          "word": "for"
+        },
+        {
+          "conf": 0.638707,
+          "end": 61.56,
+          "start": 61.38,
+          "word": "will"
+        },
+        {
+          "conf": 1.0,
+          "end": 61.74,
+          "start": 61.56,
+          "word": "go"
+        },
+        {
+          "conf": 1.0,
+          "end": 62.01,
+          "start": 61.74,
+          "word": "back"
+        },
+        {
+          "conf": 1.0,
+          "end": 62.1,
+          "start": 62.01,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 62.4,
+          "start": 62.1,
+          "word": "check"
+        },
+        {
+          "conf": 0.9627,
+          "end": 62.526841,
+          "start": 62.4,
+          "word": "when"
+        },
+        {
+          "conf": 0.282497,
+          "end": 62.91,
+          "start": 62.82,
+          "word": "are"
+        },
+        {
+          "conf": 0.786328,
+          "end": 63.09,
+          "start": 62.946028,
+          "word": "you"
+        },
+        {
+          "conf": 0.521632,
+          "end": 63.21,
+          "start": 63.09,
+          "word": "were"
+        },
+        {
+          "conf": 1.0,
+          "end": 63.78,
+          "start": 63.21,
+          "word": "delighted"
+        },
+        {
+          "conf": 1.0,
+          "end": 64.05,
+          "start": 63.78,
+          "word": "back"
+        },
+        {
+          "conf": 1.0,
+          "end": 64.2,
+          "start": 64.05,
+          "word": "then"
+        },
+        {
+          "conf": 1.0,
+          "end": 64.32,
+          "start": 64.2,
+          "word": "but"
+        },
+        {
+          "conf": 0.751195,
+          "end": 64.41,
+          "start": 64.32,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 64.62,
+          "start": 64.41,
+          "word": "didn't"
+        },
+        {
+          "conf": 1.0,
+          "end": 64.77,
+          "start": 64.62,
+          "word": "want"
+        },
+        {
+          "conf": 1.0,
+          "end": 64.83,
+          "start": 64.77,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 65.13,
+          "start": 64.83,
+          "word": "mention"
+        },
+        {
+          "conf": 1.0,
+          "end": 65.22,
+          "start": 65.13,
+          "word": "to"
+        },
+        {
+          "conf": 0.585006,
+          "end": 65.55,
+          "start": 65.22,
+          "word": "jagger"
+        },
+        {
+          "conf": 0.50517,
+          "end": 65.76,
+          "start": 65.55,
+          "word": "my"
+        },
+        {
+          "conf": 0.330139,
+          "end": 66.3,
+          "start": 65.782932,
+          "word": "delighted"
+        },
+        {
+          "conf": 0.861682,
+          "end": 66.84,
+          "start": 66.54,
+          "word": "but"
+        },
+        {
+          "conf": 1.0,
+          "end": 67.23,
+          "start": 67.02,
+          "word": "this"
+        },
+        {
+          "conf": 1.0,
+          "end": 67.35,
+          "start": 67.23,
+          "word": "is"
+        },
+        {
+          "conf": 1.0,
+          "end": 68.07,
+          "start": 67.35,
+          "word": "exactly"
+        },
+        {
+          "conf": 1.0,
+          "end": 68.55,
+          "start": 68.13,
+          "word": "why"
+        },
+        {
+          "conf": 1.0,
+          "end": 69.0,
+          "start": 68.88,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 69.33,
+          "start": 69.0,
+          "word": "people"
+        },
+        {
+          "conf": 1.0,
+          "end": 69.42,
+          "start": 69.33,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 69.51,
+          "start": 69.42,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 69.96,
+          "start": 69.51,
+          "word": "united"
+        },
+        {
+          "conf": 1.0,
+          "end": 70.41,
+          "start": 69.96,
+          "word": "states"
+        },
+        {
+          "conf": 0.77483,
+          "end": 70.74,
+          "start": 70.41,
+          "word": "believe"
+        },
+        {
+          "conf": 0.809686,
+          "end": 70.89,
+          "start": 70.748342,
+          "word": "the"
+        },
+        {
+          "conf": 0.866316,
+          "end": 71.37,
+          "start": 70.913408,
+          "word": "you"
+        },
+        {
+          "conf": 1.0,
+          "end": 71.61,
+          "start": 71.4,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 71.76,
+          "start": 71.61,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 72.0,
+          "start": 71.76,
+          "word": "other"
+        },
+        {
+          "conf": 1.0,
+          "end": 72.33,
+          "start": 72.0,
+          "word": "tech"
+        },
+        {
+          "conf": 0.820341,
+          "end": 72.87,
+          "start": 72.33,
+          "word": "giants"
+        },
+        {
+          "conf": 1.0,
+          "end": 73.53,
+          "start": 73.23,
+          "word": "should"
+        },
+        {
+          "conf": 1.0,
+          "end": 73.86,
+          "start": 73.53,
+          "word": "not"
+        },
+        {
+          "conf": 1.0,
+          "end": 74.01,
+          "start": 73.86,
+          "word": "be"
+        },
+        {
+          "conf": 1.0,
+          "end": 74.4,
+          "start": 74.01,
+          "word": "left"
+        },
+        {
+          "conf": 1.0,
+          "end": 74.61,
+          "start": 74.43,
+          "word": "in"
+        },
+        {
+          "conf": 1.0,
+          "end": 75.12,
+          "start": 74.61,
+          "word": "charge"
+        },
+        {
+          "conf": 1.0,
+          "end": 75.48,
+          "start": 75.21,
+          "word": "of"
+        },
+        {
+          "conf": 1.0,
+          "end": 75.96,
+          "start": 75.57,
+          "word": "writing"
+        },
+        {
+          "conf": 1.0,
+          "end": 76.08,
+          "start": 75.96,
+          "word": "your"
+        },
+        {
+          "conf": 1.0,
+          "end": 76.32,
+          "start": 76.08,
+          "word": "own"
+        },
+        {
+          "conf": 1.0,
+          "end": 76.77,
+          "start": 76.32,
+          "word": "rules"
+        },
+        {
+          "conf": 1.0,
+          "end": 76.95,
+          "start": 76.77,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 77.673413,
+          "start": 76.95,
+          "word": "investigating"
+        },
+        {
+          "conf": 0.75492,
+          "end": 78.3,
+          "start": 77.673413,
+          "word": "yourselves"
+        },
+        {
+          "conf": 1.0,
+          "end": 78.66,
+          "start": 78.45,
+          "word": "when"
+        },
+        {
+          "conf": 1.0,
+          "end": 79.02,
+          "start": 78.66,
+          "word": "things"
+        },
+        {
+          "conf": 1.0,
+          "end": 79.26,
+          "start": 79.02,
+          "word": "go"
+        },
+        {
+          "conf": 1.0,
+          "end": 79.62,
+          "start": 79.26,
+          "word": "wrong"
+        },
+        {
+          "conf": 1.0,
+          "end": 80.01,
+          "start": 79.89,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 80.55,
+          "start": 80.01,
+          "word": "american"
+        },
+        {
+          "conf": 1.0,
+          "end": 81.03,
+          "start": 80.55,
+          "word": "people"
+        }
+      ],
+      "text": "was for will go back and check when are you were delighted back then but you didn't want to mention to jagger my delighted but this is exactly why the people of the united states believe the you and the other tech giants should not be left in charge of writing your own rules and investigating yourselves when things go wrong the american people"
+    },
+    {
+      "result": [
+        {
+          "conf": 0.47662,
+          "end": 81.51,
+          "start": 81.36,
+          "word": "or"
+        },
+        {
+          "conf": 1.0,
+          "end": 81.78,
+          "start": 81.51,
+          "word": "not"
+        },
+        {
+          "conf": 1.0,
+          "end": 82.44,
+          "start": 81.78,
+          "word": "delighted"
+        }
+      ],
+      "text": "or not delighted"
+    },
+    {
+      "result": [
+        {
+          "conf": 1.0,
+          "end": 84.0,
+          "start": 83.85,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 84.09,
+          "start": 84.0,
+          "word": "is"
+        },
+        {
+          "conf": 1.0,
+          "end": 84.72,
+          "start": 84.09,
+          "word": "appalling"
+        },
+        {
+          "conf": 0.66316,
+          "end": 84.93,
+          "start": 84.72,
+          "word": "and"
+        },
+        {
+          "conf": 0.66316,
+          "end": 85.05,
+          "start": 84.93,
+          "word": "it"
+        },
+        {
+          "conf": 0.66316,
+          "end": 85.17,
+          "start": 85.05,
+          "word": "is"
+        },
+        {
+          "conf": 1.0,
+          "end": 85.86,
+          "start": 85.17,
+          "word": "outrageous"
+        },
+        {
+          "conf": 1.0,
+          "end": 86.07,
+          "start": 85.86,
+          "word": "and"
+        },
+        {
+          "conf": 1.0,
+          "end": 86.64,
+          "start": 86.07,
+          "word": "congress"
+        },
+        {
+          "conf": 1.0,
+          "end": 86.76,
+          "start": 86.64,
+          "word": "is"
+        },
+        {
+          "conf": 1.0,
+          "end": 86.97,
+          "start": 86.76,
+          "word": "going"
+        },
+        {
+          "conf": 1.0,
+          "end": 87.18,
+          "start": 87.03,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 87.63,
+          "start": 87.18,
+          "word": "stop"
+        },
+        {
+          "conf": 1.0,
+          "end": 87.81,
+          "start": 87.63,
+          "word": "your"
+        },
+        {
+          "conf": 1.0,
+          "end": 88.41,
+          "start": 87.81,
+          "word": "company"
+        },
+        {
+          "conf": 1.0,
+          "end": 89.01,
+          "start": 88.77,
+          "word": "from"
+        },
+        {
+          "conf": 1.0,
+          "end": 89.67,
+          "start": 89.01,
+          "word": "endangering"
+        },
+        {
+          "conf": 1.0,
+          "end": 89.88,
+          "start": 89.7,
+          "word": "our"
+        },
+        {
+          "conf": 1.0,
+          "end": 90.27,
+          "start": 89.88,
+          "word": "national"
+        }
+      ],
+      "text": "it is appalling and it is outrageous and congress is going to stop your company from endangering our national"
+    }
+  ],
+  "elapsed_s": 7.042471408843994
+}

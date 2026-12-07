@@ -1,0 +1,86 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-kentucky.wav",
+  "model": "D:\\AI-Studio\\models\\faster-whisper\\base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 3.97,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.3,
+      "end": 3.8,
+      "text": " I went to middle school in Kentucky, where I learned English.",
+      "avg_logprob": -0.35796976648271084,
+      "no_speech_prob": 0.017109813168644905,
+      "words": [
+        {
+          "start": 0.3,
+          "end": 0.74,
+          "word": " I",
+          "probability": 0.8596899509429932
+        },
+        {
+          "start": 0.74,
+          "end": 0.88,
+          "word": " went",
+          "probability": 0.996748685836792
+        },
+        {
+          "start": 0.88,
+          "end": 1.04,
+          "word": " to",
+          "probability": 0.9985694885253906
+        },
+        {
+          "start": 1.04,
+          "end": 1.28,
+          "word": " middle",
+          "probability": 0.6536706686019897
+        },
+        {
+          "start": 1.28,
+          "end": 1.58,
+          "word": " school",
+          "probability": 0.9947486519813538
+        },
+        {
+          "start": 1.58,
+          "end": 1.78,
+          "word": " in",
+          "probability": 0.9706773161888123
+        },
+        {
+          "start": 1.78,
+          "end": 2.18,
+          "word": " Kentucky,",
+          "probability": 0.9983591437339783
+        },
+        {
+          "start": 2.88,
+          "end": 3.26,
+          "word": " where",
+          "probability": 0.989788830280304
+        },
+        {
+          "start": 3.26,
+          "end": 3.36,
+          "word": " I",
+          "probability": 0.9951209425926208
+        },
+        {
+          "start": 3.36,
+          "end": 3.58,
+          "word": " learned",
+          "probability": 0.9824527502059937
+        },
+        {
+          "start": 3.58,
+          "end": 3.8,
+          "word": " English.",
+          "probability": 0.9540321230888367
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 0.49947023391723633
+}

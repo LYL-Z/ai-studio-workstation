@@ -1,0 +1,262 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\final-dx-verification\\DX10.wav",
+  "model": "base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 13.13,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.54,
+      "text": " Look, this is exactly why the people of the United States believe that you and the other",
+      "avg_logprob": -0.18208483477001605,
+      "no_speech_prob": 0.004781697876751423,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.3,
+          "word": " Look,",
+          "probability": 0.1960890293121338
+        },
+        {
+          "start": 0.62,
+          "end": 0.8,
+          "word": " this",
+          "probability": 0.995650589466095
+        },
+        {
+          "start": 0.8,
+          "end": 0.92,
+          "word": " is",
+          "probability": 0.9979881048202515
+        },
+        {
+          "start": 0.92,
+          "end": 1.16,
+          "word": " exactly",
+          "probability": 0.9944387674331665
+        },
+        {
+          "start": 1.16,
+          "end": 2.0,
+          "word": " why",
+          "probability": 0.9969608187675476
+        },
+        {
+          "start": 2.0,
+          "end": 2.6,
+          "word": " the",
+          "probability": 0.9403555393218994
+        },
+        {
+          "start": 2.6,
+          "end": 2.86,
+          "word": " people",
+          "probability": 0.9905188679695129
+        },
+        {
+          "start": 2.86,
+          "end": 3.0,
+          "word": " of",
+          "probability": 0.994147539138794
+        },
+        {
+          "start": 3.0,
+          "end": 3.14,
+          "word": " the",
+          "probability": 0.9965318441390991
+        },
+        {
+          "start": 3.14,
+          "end": 3.38,
+          "word": " United",
+          "probability": 0.9935646653175354
+        },
+        {
+          "start": 3.38,
+          "end": 3.86,
+          "word": " States",
+          "probability": 0.99857497215271
+        },
+        {
+          "start": 3.86,
+          "end": 4.26,
+          "word": " believe",
+          "probability": 0.9614222049713135
+        },
+        {
+          "start": 4.26,
+          "end": 4.48,
+          "word": " that",
+          "probability": 0.9940544962882996
+        },
+        {
+          "start": 4.48,
+          "end": 4.74,
+          "word": " you",
+          "probability": 0.9975670576095581
+        },
+        {
+          "start": 4.74,
+          "end": 5.16,
+          "word": " and",
+          "probability": 0.9743667840957642
+        },
+        {
+          "start": 5.16,
+          "end": 5.34,
+          "word": " the",
+          "probability": 0.9924744963645935
+        },
+        {
+          "start": 5.34,
+          "end": 5.54,
+          "word": " other",
+          "probability": 0.9986143112182617
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.54,
+      "end": 11.1,
+      "text": " tech giants should not be left in charge of writing your own rules and investigating",
+      "avg_logprob": -0.18208483477001605,
+      "no_speech_prob": 0.004781697876751423,
+      "words": [
+        {
+          "start": 5.54,
+          "end": 5.8,
+          "word": " tech",
+          "probability": 0.9262862205505371
+        },
+        {
+          "start": 5.8,
+          "end": 6.34,
+          "word": " giants",
+          "probability": 0.9955999851226807
+        },
+        {
+          "start": 6.34,
+          "end": 7.06,
+          "word": " should",
+          "probability": 0.9913791418075562
+        },
+        {
+          "start": 7.06,
+          "end": 7.32,
+          "word": " not",
+          "probability": 0.9978177547454834
+        },
+        {
+          "start": 7.32,
+          "end": 7.58,
+          "word": " be",
+          "probability": 0.9990954399108887
+        },
+        {
+          "start": 7.58,
+          "end": 7.82,
+          "word": " left",
+          "probability": 0.9994252920150757
+        },
+        {
+          "start": 7.82,
+          "end": 8.16,
+          "word": " in",
+          "probability": 0.9988085031509399
+        },
+        {
+          "start": 8.16,
+          "end": 8.48,
+          "word": " charge",
+          "probability": 0.9989480376243591
+        },
+        {
+          "start": 8.48,
+          "end": 8.94,
+          "word": " of",
+          "probability": 0.9987672567367554
+        },
+        {
+          "start": 8.94,
+          "end": 9.46,
+          "word": " writing",
+          "probability": 0.9711493253707886
+        },
+        {
+          "start": 9.46,
+          "end": 9.72,
+          "word": " your",
+          "probability": 0.9391712546348572
+        },
+        {
+          "start": 9.72,
+          "end": 9.86,
+          "word": " own",
+          "probability": 0.9994547963142395
+        },
+        {
+          "start": 9.86,
+          "end": 10.12,
+          "word": " rules",
+          "probability": 0.9978418350219727
+        },
+        {
+          "start": 10.12,
+          "end": 10.52,
+          "word": " and",
+          "probability": 0.9718708395957947
+        },
+        {
+          "start": 10.52,
+          "end": 11.1,
+          "word": " investigating",
+          "probability": 0.9977992177009583
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 11.1,
+      "end": 13.02,
+      "text": " yourselves when things go wrong.",
+      "avg_logprob": -0.18208483477001605,
+      "no_speech_prob": 0.004781697876751423,
+      "words": [
+        {
+          "start": 11.1,
+          "end": 11.62,
+          "word": " yourselves",
+          "probability": 0.9636372923851013
+        },
+        {
+          "start": 11.62,
+          "end": 12.22,
+          "word": " when",
+          "probability": 0.9906919598579407
+        },
+        {
+          "start": 12.22,
+          "end": 12.5,
+          "word": " things",
+          "probability": 0.9991338849067688
+        },
+        {
+          "start": 12.5,
+          "end": 12.8,
+          "word": " go",
+          "probability": 0.9979861974716187
+        },
+        {
+          "start": 12.8,
+          "end": 13.02,
+          "word": " wrong.",
+          "probability": 0.9991377592086792
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 0.8358922004699707
+}

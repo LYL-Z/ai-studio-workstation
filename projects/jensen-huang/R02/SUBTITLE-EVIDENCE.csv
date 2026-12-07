@@ -1,0 +1,53 @@
+﻿cue_id,dx_event,record_in,record_out,speaker,english,chinese,source_in_av02_seconds,evidence,official_url
+C001,DX01,6.150,9.440,WARNER,"So if you'll go along with me on that
+and answer my questions quickly, I'd appreciate it.","如果你同意这一点，请快速回答我的问题，
+我将不胜感激。",4305.780,AV-02 + official Warner transcript,https://www.warner.senate.gov/newsroom/press-releases/warner-questions-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing/
+C002,DX01,9.900,12.400,WARNER,"You would agree that being CEO,
+the buck stops with you?",你同意作为 CEO，最终责任由你承担吗？,4309.530,AV-02 + official Warner transcript,https://www.warner.senate.gov/newsroom/press-releases/warner-questions-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing/
+C003,DX01,14.100,17.980,HUANG,"I have the guidance and I rely on many people,
+but ultimately, yes.","我得到指导，也依靠许多人，
+但最终，是的。",4313.730,AV-02 + official Warner transcript,https://www.warner.senate.gov/newsroom/press-releases/warner-questions-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing/
+C004,DX02,18.240,23.540,HUANG,"My parents sent me to the United States when I was nine years old
+because they believed in the American dream.","我九岁时，父母把我送到美国，
+因为他们相信美国梦。",1722.690,AV-02 + expanded-window faster-whisper ASR,
+C005,DX03,24.350,27.850,HUANG,"I went to middle school in Kentucky,
+where I learned English,","我在肯塔基州读中学，
+在那里学习英语，",1729.250,AV-02 + expanded-window faster-whisper ASR,
+C006,DX04,29.500,33.680,HUANG,"and high school in Oregon, where I worked as a busboy
+and dishwasher at Denny's on weekends.","在俄勒冈州读高中，周末在 Denny's
+做服务员和洗碗工。",1734.950,AV-02 + expanded-window faster-whisper ASR,
+C007,DX05,35.180,37.800,HUANG,"I was interested in math and computing
+from an early age,",我从小就对数学和计算感兴趣，,1740.480,AV-02 + expanded-window faster-whisper ASR,
+C008,DX06,38.200,44.900,HUANG,"and I studied electrical engineering in school before
+co-founding NVIDIA 33 years ago here in the United States.","后来学习电机工程，并于 33 年前
+在美国共同创办 NVIDIA。",1744.150,AV-02 + expanded-window faster-whisper ASR,
+C009,DX07,90.250,96.060,HUANG,"The U.S. government sets policy,
+and NVIDIA's responsibility is to comply fully.","美国政府制定政策，
+NVIDIA 的责任是完全遵守。",1839.600,AV-02 + expanded-window faster-whisper ASR,
+C010,DX07,97.360,99.660,HUANG,America's national security comes first.,美国的国家安全放在第一位。,1846.710,AV-02 + expanded-window faster-whisper ASR,
+C011,DX08,113.320,117.520,HUANG,"For over 30 years, I focused NVIDIA on moving technology forward
+and growing the company.","三十多年来，我专注于推动 NVIDIA 的技术进步
+和公司发展。",2081.470,AV-02 + expanded-window faster-whisper ASR,
+C012,DX08,117.980,121.340,HUANG,"I've been devoted to engineering and building
+a world-leading technology business,","我一直致力于工程，
+打造世界领先的科技企业，",2086.130,AV-02 + expanded-window faster-whisper ASR,
+C013,DX08,121.340,126.900,HUANG,"and did not see clearly enough until recently
+NVIDIA's place in geopolitics.","但直到最近，我才足够清楚地看到
+NVIDIA 在地缘政治中的位置。",2089.490,AV-02 + expanded-window faster-whisper ASR,
+C014,DX08,127.480,129.860,HUANG,The company and I see it more clearly now.,现在，公司和我都看得更清楚了。,2095.630,AV-02 + expanded-window faster-whisper ASR,
+C015,DX09,130.000,135.740,WARREN,"So it appears that the President of the United States
+and his Attorney General have gotten to the bottom",所以，看起来美国总统和他的司法部长,11944.150,AV-02 + official Warren closing transcript,https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang
+C016,DX09,135.740,139.780,WARREN,"of this matter that you can't seem to get
+to the bottom of in your own company.","已经把这件事查清楚了，
+而你却似乎没能查清自己公司里的事。",11949.890,AV-02 + official Warren closing transcript,https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang
+C017,DX09,140.360,143.780,WARREN,So who's telling the truth — you or Donald Trump?,那么，谁在说真话——你还是唐纳德·特朗普？,11954.510,AV-02 + official Warren closing transcript,https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang
+C018,DX09,146.260,147.660,HUANG,"In a statement made by them,",那是他们作出的声明，,11960.410,AV-02 + official Warren closing transcript,https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang
+C019,DX09,148.380,149.780,HUANG,it is their assessment.,是他们的评估。,11962.530,AV-02 + official Warren closing transcript,https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang
+C020,DX10,150.250,153.860,WARREN,"Look, this is exactly why
+the people of the United States believe",看，这正是美国人民认为,12110.320,AV-02 + official Warren closing transcript,https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang
+C021,DX10,153.860,160.140,WARREN,"that you and the other tech giants
+should not be left in charge of writing your own rules","你和其他科技巨头不应被允许
+自行制定规则，",12113.930,AV-02 + official Warren closing transcript,https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang
+C022,DX10,160.140,163.100,WARREN,"and investigating yourselves
+when things go wrong.","也不应在出事后
+自行调查的原因。",12120.210,AV-02 + official Warren closing transcript,https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang

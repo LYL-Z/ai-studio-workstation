@@ -1,0 +1,122 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\dx\\early-dennys.wav",
+  "model": "D:\\AI-Studio\\models\\faster-whisper\\base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 4.5,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.18,
+      "text": " and high school in Oregon, where I worked as a busboy and dishwasher at Denny's on weekends.",
+      "avg_logprob": -0.335414048570853,
+      "no_speech_prob": 0.004228812176734209,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.18,
+          "word": " and",
+          "probability": 0.4463132619857788
+        },
+        {
+          "start": 0.18,
+          "end": 0.32,
+          "word": " high",
+          "probability": 0.7830181121826172
+        },
+        {
+          "start": 0.32,
+          "end": 0.54,
+          "word": " school",
+          "probability": 0.9866542220115662
+        },
+        {
+          "start": 0.54,
+          "end": 0.68,
+          "word": " in",
+          "probability": 0.9897221922874451
+        },
+        {
+          "start": 0.68,
+          "end": 0.96,
+          "word": " Oregon,",
+          "probability": 0.9979807734489441
+        },
+        {
+          "start": 1.48,
+          "end": 1.92,
+          "word": " where",
+          "probability": 0.9908192753791809
+        },
+        {
+          "start": 1.92,
+          "end": 2.02,
+          "word": " I",
+          "probability": 0.9964268803596497
+        },
+        {
+          "start": 2.02,
+          "end": 2.18,
+          "word": " worked",
+          "probability": 0.9700565934181213
+        },
+        {
+          "start": 2.18,
+          "end": 2.34,
+          "word": " as",
+          "probability": 0.9965242743492126
+        },
+        {
+          "start": 2.34,
+          "end": 2.46,
+          "word": " a",
+          "probability": 0.9900497198104858
+        },
+        {
+          "start": 2.46,
+          "end": 2.84,
+          "word": " busboy",
+          "probability": 0.7341187596321106
+        },
+        {
+          "start": 2.84,
+          "end": 2.98,
+          "word": " and",
+          "probability": 0.7901639342308044
+        },
+        {
+          "start": 2.98,
+          "end": 3.32,
+          "word": " dishwasher",
+          "probability": 0.9971691370010376
+        },
+        {
+          "start": 3.32,
+          "end": 3.62,
+          "word": " at",
+          "probability": 0.9898890852928162
+        },
+        {
+          "start": 3.62,
+          "end": 3.94,
+          "word": " Denny's",
+          "probability": 0.7281214793523153
+        },
+        {
+          "start": 3.94,
+          "end": 4.02,
+          "word": " on",
+          "probability": 0.5790676474571228
+        },
+        {
+          "start": 4.02,
+          "end": 4.18,
+          "word": " weekends.",
+          "probability": 0.9121928811073303
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 0.5449731349945068
+}

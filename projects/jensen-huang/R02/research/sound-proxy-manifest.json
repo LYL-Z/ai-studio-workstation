@@ -1,0 +1,66 @@
+[
+  {
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\licensed\\music\\chris-zabriskie-what-does-anybody-know.ccby4.ogg",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\MX\\mx-zabriskie-what-does-anybody-know.wav",
+    "group": "MX",
+    "status": "OK",
+    "bytes": 73893618,
+    "sha256": "EE97C3A392D97979B1CFCE9926BAA8627F3B226F71CA4FA05E087B51A224B4CE"
+  },
+  {
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\02-workbuddy\\originals\\music-ambient-yamaha-ck61-cc0.flac",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\MX\\mx-yamaha-ambient.wav",
+    "group": "MX",
+    "status": "OK",
+    "bytes": 56953278,
+    "sha256": "9DCD8A310E94DC22A9EC332F19D2C0B41737D1AF6BA0842D3397D0916D8D2156"
+  },
+  {
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\02-workbuddy\\originals\\music-drone-antti-luode-ccby3.mp3",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\MX\\mx-antti-luode.wav",
+    "group": "MX",
+    "status": "OK",
+    "bytes": 53178726,
+    "sha256": "C82A1988018B22F30B5CA530238526818DDE6090FABBBB32F5CEDCCA433B564A"
+  },
+  {
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\02-workbuddy\\originals\\sound-restaurant-ambience.ogg",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\FX\\fx-restaurant.wav",
+    "group": "FX",
+    "status": "OK",
+    "bytes": 21960516,
+    "sha256": "9BFDF08BB14EB4CDA310D72365108C2289E53BB4E5503F1AE183983F0CEB3312"
+  },
+  {
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\02-workbuddy\\originals\\sound-dishwasher-end.ogg",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\FX\\fx-dishwasher.wav",
+    "group": "FX",
+    "status": "OK",
+    "bytes": 79438266,
+    "sha256": "485F571B060964604A2311D4C990D7F060506D9E9AF8980624BFB8BD9685393D"
+  },
+  {
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\02-workbuddy\\originals\\sound-station-tunnel.ogg",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\FX\\fx-station-tunnel.wav",
+    "group": "FX",
+    "status": "OK",
+    "bytes": 45997350,
+    "sha256": "0399D23F8DF379F6341221B29D5D81A32C570C84FC95AAAAB3DF59EF2649CFDC"
+  },
+  {
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\02-workbuddy\\originals\\sound-typewriter-ding.wav",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\FX\\fx-typewriter-ding.wav",
+    "group": "FX",
+    "status": "OK",
+    "bytes": 304268,
+    "sha256": "F0AF7E266892567921789AF33CAFA1D67EEE1983EA50D92FFCA666AF442BB019"
+  },
+  {
+    "source": "D:\\AI-Studio\\projects\\jensen-huang\\R01\\02-workbuddy\\originals\\sound-typewriter.ogg",
+    "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\assets\\proxies\\audio\\FX\\fx-typewriter.wav",
+    "group": "FX",
+    "status": "OK",
+    "bytes": 7458588,
+    "sha256": "DF02A1D398ED21A9B86B979F45F2A62B87D11C918D4A615308C65571307349DD"
+  }
+]

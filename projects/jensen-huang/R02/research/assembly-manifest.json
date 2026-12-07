@@ -1,0 +1,178 @@
+{
+  "timeline_version": "TIMING-R3",
+  "clean_picture": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-CLEAN-TIMING-R3.mp4",
+  "outputs": {
+    "english_master": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-DIRECTORS-ASSEMBLY-V1.mp4",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "nb_frames": "4080",
+            "nb_read_frames": "4080"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "nb_frames": "7970",
+            "nb_read_frames": "7969"
+          }
+        ],
+        "format": {
+          "duration": "170.000000",
+          "size": "66096487",
+          "bit_rate": "3110422"
+        }
+      },
+      "sha256": "E2B5C09249B6A44F0EA622F88EB6720975A8C0B779698DFB00964D715BCAE761",
+      "frames_verified": 4080,
+      "audio_codec": "aac"
+    },
+    "chinese_review": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-ZH-REVIEW-V1.mp4",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "nb_frames": "4080",
+            "nb_read_frames": "4080"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "nb_frames": "7970",
+            "nb_read_frames": "7969"
+          }
+        ],
+        "format": {
+          "duration": "170.000000",
+          "size": "65493594",
+          "bit_rate": "3082051"
+        }
+      },
+      "sha256": "619E9B3DDB0568659696F1E736362AF12590B6BE392BA41C5D14C82D4680544F",
+      "frames_verified": 4080,
+      "audio_codec": "aac"
+    },
+    "no_hard_subs": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-NO-SUBS-V1.mp4",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "nb_frames": "4080",
+            "nb_read_frames": "4080"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "nb_frames": "7970",
+            "nb_read_frames": "7969"
+          }
+        ],
+        "format": {
+          "duration": "170.000000",
+          "size": "66915562",
+          "bit_rate": "3148967"
+        }
+      },
+      "sha256": "AD20A177DE301F98A9AEE42643F415D54AB32FDF713AC231D836F49EB545B6EA",
+      "frames_verified": 4080,
+      "audio_codec": "aac"
+    },
+    "review_proxy": {
+      "path": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\deliverables\\JENSEN-HUANG-R02-REVIEW-PROXY-V1.mp4",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 960,
+            "height": 540,
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "nb_frames": "4080",
+            "nb_read_frames": "4080"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "170.000000",
+            "nb_frames": "7970",
+            "nb_read_frames": "7969"
+          }
+        ],
+        "format": {
+          "duration": "170.000000",
+          "size": "7207335",
+          "bit_rate": "339168"
+        }
+      },
+      "sha256": "07D5B9BBE07AFFF7920279816E52D8F5046CBE0DBFC691B69DB0A197A010EC2E",
+      "frames_verified": 4080,
+      "audio_codec": "aac"
+    }
+  }
+}

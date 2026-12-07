@@ -1,0 +1,848 @@
+{
+  "source": "D:\\AI-Studio\\projects\\jensen-huang\\R02\\research\\audio-selections\\expanded-verification\\opening-window.wav",
+  "model": "D:\\AI-Studio\\models\\faster-whisper\\base.en",
+  "language": "en",
+  "language_probability": 1,
+  "duration": 38.0,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.7,
+      "text": " college, you're both a remarkably successful American company.",
+      "avg_logprob": -0.30012965112700496,
+      "no_speech_prob": 0.19568489491939545,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.2,
+          "word": " college,",
+          "probability": 0.03873489424586296
+        },
+        {
+          "start": 0.58,
+          "end": 0.74,
+          "word": " you're",
+          "probability": 0.6155996322631836
+        },
+        {
+          "start": 0.74,
+          "end": 0.84,
+          "word": " both",
+          "probability": 0.8323172926902771
+        },
+        {
+          "start": 0.84,
+          "end": 0.98,
+          "word": " a",
+          "probability": 0.9852787256240845
+        },
+        {
+          "start": 0.98,
+          "end": 1.42,
+          "word": " remarkably",
+          "probability": 0.8255645632743835
+        },
+        {
+          "start": 1.42,
+          "end": 1.74,
+          "word": " successful",
+          "probability": 0.9914412498474121
+        },
+        {
+          "start": 1.74,
+          "end": 2.2,
+          "word": " American",
+          "probability": 0.9855556488037109
+        },
+        {
+          "start": 2.2,
+          "end": 2.7,
+          "word": " company.",
+          "probability": 0.9921647310256958
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.62,
+      "end": 7.74,
+      "text": " Would you agree, and I don't want to, I'm not going to cut you off fairly regularly.",
+      "avg_logprob": -0.30012965112700496,
+      "no_speech_prob": 0.19568489491939545,
+      "words": [
+        {
+          "start": 3.62,
+          "end": 4.02,
+          "word": " Would",
+          "probability": 0.7533376812934875
+        },
+        {
+          "start": 4.02,
+          "end": 4.12,
+          "word": " you",
+          "probability": 0.9908706545829773
+        },
+        {
+          "start": 4.12,
+          "end": 4.32,
+          "word": " agree,",
+          "probability": 0.9965749382972717
+        },
+        {
+          "start": 4.48,
+          "end": 4.52,
+          "word": " and",
+          "probability": 0.6815425157546997
+        },
+        {
+          "start": 4.52,
+          "end": 4.94,
+          "word": " I",
+          "probability": 0.8922552466392517
+        },
+        {
+          "start": 4.94,
+          "end": 5.62,
+          "word": " don't",
+          "probability": 0.7142086029052734
+        },
+        {
+          "start": 5.62,
+          "end": 5.68,
+          "word": " want",
+          "probability": 0.82744961977005
+        },
+        {
+          "start": 5.68,
+          "end": 5.74,
+          "word": " to,",
+          "probability": 0.8675318360328674
+        },
+        {
+          "start": 5.9,
+          "end": 6.12,
+          "word": " I'm",
+          "probability": 0.9727440774440765
+        },
+        {
+          "start": 6.12,
+          "end": 6.18,
+          "word": " not",
+          "probability": 0.5870779156684875
+        },
+        {
+          "start": 6.18,
+          "end": 6.24,
+          "word": " going",
+          "probability": 0.712449848651886
+        },
+        {
+          "start": 6.24,
+          "end": 6.62,
+          "word": " to",
+          "probability": 0.9695209264755249
+        },
+        {
+          "start": 6.62,
+          "end": 6.76,
+          "word": " cut",
+          "probability": 0.7059488892555237
+        },
+        {
+          "start": 6.76,
+          "end": 6.9,
+          "word": " you",
+          "probability": 0.997772753238678
+        },
+        {
+          "start": 6.9,
+          "end": 7.04,
+          "word": " off",
+          "probability": 0.9684250354766846
+        },
+        {
+          "start": 7.04,
+          "end": 7.26,
+          "word": " fairly",
+          "probability": 0.996044397354126
+        },
+        {
+          "start": 7.26,
+          "end": 7.74,
+          "word": " regularly.",
+          "probability": 0.997363269329071
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8.3,
+      "end": 11.96,
+      "text": " I don't need, having been in the business for 20 years, I don't need a primer on how",
+      "avg_logprob": -0.30012965112700496,
+      "no_speech_prob": 0.19568489491939545,
+      "words": [
+        {
+          "start": 8.3,
+          "end": 8.5,
+          "word": " I",
+          "probability": 0.9931662678718567
+        },
+        {
+          "start": 8.5,
+          "end": 8.68,
+          "word": " don't",
+          "probability": 0.9959299564361572
+        },
+        {
+          "start": 8.68,
+          "end": 8.84,
+          "word": " need,",
+          "probability": 0.9519829154014587
+        },
+        {
+          "start": 9.02,
+          "end": 9.3,
+          "word": " having",
+          "probability": 0.8463549613952637
+        },
+        {
+          "start": 9.3,
+          "end": 9.48,
+          "word": " been",
+          "probability": 0.9910592436790466
+        },
+        {
+          "start": 9.48,
+          "end": 9.58,
+          "word": " in",
+          "probability": 0.940518319606781
+        },
+        {
+          "start": 9.58,
+          "end": 9.64,
+          "word": " the",
+          "probability": 0.9793453216552734
+        },
+        {
+          "start": 9.64,
+          "end": 9.8,
+          "word": " business",
+          "probability": 0.9981834292411804
+        },
+        {
+          "start": 9.8,
+          "end": 10.0,
+          "word": " for",
+          "probability": 0.9954148530960083
+        },
+        {
+          "start": 10.0,
+          "end": 10.12,
+          "word": " 20",
+          "probability": 0.9619694352149963
+        },
+        {
+          "start": 10.12,
+          "end": 10.36,
+          "word": " years,",
+          "probability": 0.9975107908248901
+        },
+        {
+          "start": 10.56,
+          "end": 10.58,
+          "word": " I",
+          "probability": 0.9964331388473511
+        },
+        {
+          "start": 10.58,
+          "end": 10.74,
+          "word": " don't",
+          "probability": 0.9991759955883026
+        },
+        {
+          "start": 10.74,
+          "end": 10.9,
+          "word": " need",
+          "probability": 0.9989681243896484
+        },
+        {
+          "start": 10.9,
+          "end": 11.1,
+          "word": " a",
+          "probability": 0.9924936294555664
+        },
+        {
+          "start": 11.1,
+          "end": 11.34,
+          "word": " primer",
+          "probability": 0.8888378143310547
+        },
+        {
+          "start": 11.34,
+          "end": 11.66,
+          "word": " on",
+          "probability": 0.9903178215026855
+        },
+        {
+          "start": 11.66,
+          "end": 11.96,
+          "word": " how",
+          "probability": 0.983754575252533
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 11.96,
+      "end": 13.18,
+      "text": " AI works or chips work.",
+      "avg_logprob": -0.30012965112700496,
+      "no_speech_prob": 0.19568489491939545,
+      "words": [
+        {
+          "start": 11.96,
+          "end": 12.18,
+          "word": " AI",
+          "probability": 0.9624528288841248
+        },
+        {
+          "start": 12.18,
+          "end": 12.5,
+          "word": " works",
+          "probability": 0.9527047276496887
+        },
+        {
+          "start": 12.5,
+          "end": 12.74,
+          "word": " or",
+          "probability": 0.8687425255775452
+        },
+        {
+          "start": 12.74,
+          "end": 12.88,
+          "word": " chips",
+          "probability": 0.8941138386726379
+        },
+        {
+          "start": 12.88,
+          "end": 13.18,
+          "word": " work.",
+          "probability": 0.9896543025970459
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 13.78,
+      "end": 16.78,
+      "text": " So if you'll go along with me on that and answer my questions quickly, I'd appreciate",
+      "avg_logprob": -0.30012965112700496,
+      "no_speech_prob": 0.19568489491939545,
+      "words": [
+        {
+          "start": 13.78,
+          "end": 13.86,
+          "word": " So",
+          "probability": 0.9662903547286987
+        },
+        {
+          "start": 13.86,
+          "end": 14.2,
+          "word": " if",
+          "probability": 0.7327031493186951
+        },
+        {
+          "start": 14.2,
+          "end": 14.38,
+          "word": " you'll",
+          "probability": 0.8958606123924255
+        },
+        {
+          "start": 14.38,
+          "end": 14.64,
+          "word": " go",
+          "probability": 0.9915152788162231
+        },
+        {
+          "start": 14.64,
+          "end": 14.86,
+          "word": " along",
+          "probability": 0.9963676929473877
+        },
+        {
+          "start": 14.86,
+          "end": 15.06,
+          "word": " with",
+          "probability": 0.9973399043083191
+        },
+        {
+          "start": 15.06,
+          "end": 15.2,
+          "word": " me",
+          "probability": 0.9958118200302124
+        },
+        {
+          "start": 15.2,
+          "end": 15.28,
+          "word": " on",
+          "probability": 0.9840942025184631
+        },
+        {
+          "start": 15.28,
+          "end": 15.42,
+          "word": " that",
+          "probability": 0.9986428618431091
+        },
+        {
+          "start": 15.42,
+          "end": 15.56,
+          "word": " and",
+          "probability": 0.9423635005950928
+        },
+        {
+          "start": 15.56,
+          "end": 15.72,
+          "word": " answer",
+          "probability": 0.9837532043457031
+        },
+        {
+          "start": 15.72,
+          "end": 15.86,
+          "word": " my",
+          "probability": 0.9904340505599976
+        },
+        {
+          "start": 15.86,
+          "end": 16.12,
+          "word": " questions",
+          "probability": 0.967989981174469
+        },
+        {
+          "start": 16.12,
+          "end": 16.36,
+          "word": " quickly,",
+          "probability": 0.982905387878418
+        },
+        {
+          "start": 16.44,
+          "end": 16.56,
+          "word": " I'd",
+          "probability": 0.9441946744918823
+        },
+        {
+          "start": 16.56,
+          "end": 16.78,
+          "word": " appreciate",
+          "probability": 0.9984561204910278
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 16.78,
+      "end": 17.08,
+      "text": " it.",
+      "avg_logprob": -0.30012965112700496,
+      "no_speech_prob": 0.19568489491939545,
+      "words": [
+        {
+          "start": 16.78,
+          "end": 17.08,
+          "word": " it.",
+          "probability": 0.9954581260681152
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 17.26,
+      "end": 20.04,
+      "text": " You would agree that being CEO of the Buckstops with you.",
+      "avg_logprob": -0.30012965112700496,
+      "no_speech_prob": 0.19568489491939545,
+      "words": [
+        {
+          "start": 17.26,
+          "end": 17.62,
+          "word": " You",
+          "probability": 0.6258546113967896
+        },
+        {
+          "start": 17.62,
+          "end": 17.72,
+          "word": " would",
+          "probability": 0.9800476431846619
+        },
+        {
+          "start": 17.72,
+          "end": 17.9,
+          "word": " agree",
+          "probability": 0.9985460042953491
+        },
+        {
+          "start": 17.9,
+          "end": 18.12,
+          "word": " that",
+          "probability": 0.9823833703994751
+        },
+        {
+          "start": 18.12,
+          "end": 18.64,
+          "word": " being",
+          "probability": 0.9535306692123413
+        },
+        {
+          "start": 18.64,
+          "end": 18.98,
+          "word": " CEO",
+          "probability": 0.9920859932899475
+        },
+        {
+          "start": 18.98,
+          "end": 19.28,
+          "word": " of",
+          "probability": 0.7840547561645508
+        },
+        {
+          "start": 19.28,
+          "end": 19.34,
+          "word": " the",
+          "probability": 0.9419910907745361
+        },
+        {
+          "start": 19.34,
+          "end": 19.7,
+          "word": " Buckstops",
+          "probability": 0.6569673220316569
+        },
+        {
+          "start": 19.7,
+          "end": 19.92,
+          "word": " with",
+          "probability": 0.07838816195726395
+        },
+        {
+          "start": 19.92,
+          "end": 20.04,
+          "word": " you.",
+          "probability": 0.9971908926963806
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 21.8,
+      "end": 25.22,
+      "text": " I have the guidance and I rely on the new people, but ultimately.",
+      "avg_logprob": -0.30012965112700496,
+      "no_speech_prob": 0.19568489491939545,
+      "words": [
+        {
+          "start": 21.8,
+          "end": 22.2,
+          "word": " I",
+          "probability": 0.31148117780685425
+        },
+        {
+          "start": 22.2,
+          "end": 22.34,
+          "word": " have",
+          "probability": 0.997954249382019
+        },
+        {
+          "start": 22.34,
+          "end": 22.48,
+          "word": " the",
+          "probability": 0.9255846738815308
+        },
+        {
+          "start": 22.48,
+          "end": 22.76,
+          "word": " guidance",
+          "probability": 0.9983869791030884
+        },
+        {
+          "start": 22.76,
+          "end": 23.12,
+          "word": " and",
+          "probability": 0.8604278564453125
+        },
+        {
+          "start": 23.12,
+          "end": 23.26,
+          "word": " I",
+          "probability": 0.9921272993087769
+        },
+        {
+          "start": 23.26,
+          "end": 23.52,
+          "word": " rely",
+          "probability": 0.9980518817901611
+        },
+        {
+          "start": 23.52,
+          "end": 23.82,
+          "word": " on",
+          "probability": 0.996086597442627
+        },
+        {
+          "start": 23.82,
+          "end": 23.96,
+          "word": " the",
+          "probability": 0.1274297684431076
+        },
+        {
+          "start": 23.96,
+          "end": 24.16,
+          "word": " new",
+          "probability": 0.3605015277862549
+        },
+        {
+          "start": 24.16,
+          "end": 24.42,
+          "word": " people,",
+          "probability": 0.9724023938179016
+        },
+        {
+          "start": 24.42,
+          "end": 24.72,
+          "word": " but",
+          "probability": 0.9524336457252502
+        },
+        {
+          "start": 24.72,
+          "end": 25.22,
+          "word": " ultimately.",
+          "probability": 0.9870293140411377
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 25.5,
+      "end": 25.6,
+      "text": " Yes.",
+      "avg_logprob": -0.30012965112700496,
+      "no_speech_prob": 0.19568489491939545,
+      "words": [
+        {
+          "start": 25.5,
+          "end": 25.6,
+          "word": " Yes.",
+          "probability": 0.6178352236747742
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 25.6,
+      "end": 29.2,
+      "text": " And again, I've seen many times your presentations,",
+      "avg_logprob": -0.41917650644169296,
+      "no_speech_prob": 0.020088499411940575,
+      "words": [
+        {
+          "start": 25.6,
+          "end": 25.84,
+          "word": " And",
+          "probability": 0.45868542790412903
+        },
+        {
+          "start": 25.84,
+          "end": 26.4,
+          "word": " again,",
+          "probability": 0.3612910211086273
+        },
+        {
+          "start": 26.4,
+          "end": 26.94,
+          "word": " I've",
+          "probability": 0.8832535445690155
+        },
+        {
+          "start": 26.94,
+          "end": 27.1,
+          "word": " seen",
+          "probability": 0.2059902846813202
+        },
+        {
+          "start": 27.1,
+          "end": 27.64,
+          "word": " many",
+          "probability": 0.8722176551818848
+        },
+        {
+          "start": 27.64,
+          "end": 28.02,
+          "word": " times",
+          "probability": 0.9975147247314453
+        },
+        {
+          "start": 28.02,
+          "end": 28.68,
+          "word": " your",
+          "probability": 0.6409543752670288
+        },
+        {
+          "start": 28.68,
+          "end": 29.2,
+          "word": " presentations,",
+          "probability": 0.9742781519889832
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 29.78,
+      "end": 33.92,
+      "text": " you are the king of AI, you make very clear,",
+      "avg_logprob": -0.41917650644169296,
+      "no_speech_prob": 0.020088499411940575,
+      "words": [
+        {
+          "start": 29.78,
+          "end": 29.82,
+          "word": " you",
+          "probability": 0.9101903438568115
+        },
+        {
+          "start": 29.82,
+          "end": 29.98,
+          "word": " are",
+          "probability": 0.8311554789543152
+        },
+        {
+          "start": 29.98,
+          "end": 30.12,
+          "word": " the",
+          "probability": 0.9910837411880493
+        },
+        {
+          "start": 30.12,
+          "end": 30.96,
+          "word": " king",
+          "probability": 0.7944939732551575
+        },
+        {
+          "start": 30.96,
+          "end": 31.16,
+          "word": " of",
+          "probability": 0.9975327253341675
+        },
+        {
+          "start": 31.16,
+          "end": 31.34,
+          "word": " AI,",
+          "probability": 0.8619356751441956
+        },
+        {
+          "start": 32.88,
+          "end": 32.88,
+          "word": " you",
+          "probability": 0.967589795589447
+        },
+        {
+          "start": 32.88,
+          "end": 33.26,
+          "word": " make",
+          "probability": 0.979701042175293
+        },
+        {
+          "start": 33.26,
+          "end": 33.52,
+          "word": " very",
+          "probability": 0.9797224402427673
+        },
+        {
+          "start": 33.52,
+          "end": 33.92,
+          "word": " clear,",
+          "probability": 0.9990587830543518
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 34.2,
+      "end": 36.3,
+      "text": " you have a unique 60 direct reports",
+      "avg_logprob": -0.41917650644169296,
+      "no_speech_prob": 0.020088499411940575,
+      "words": [
+        {
+          "start": 34.2,
+          "end": 34.2,
+          "word": " you",
+          "probability": 0.9906495213508606
+        },
+        {
+          "start": 34.2,
+          "end": 34.36,
+          "word": " have",
+          "probability": 0.8299502730369568
+        },
+        {
+          "start": 34.36,
+          "end": 34.44,
+          "word": " a",
+          "probability": 0.3088782727718353
+        },
+        {
+          "start": 34.44,
+          "end": 34.82,
+          "word": " unique",
+          "probability": 0.9944646954536438
+        },
+        {
+          "start": 34.82,
+          "end": 35.54,
+          "word": " 60",
+          "probability": 0.9232437014579773
+        },
+        {
+          "start": 35.54,
+          "end": 35.86,
+          "word": " direct",
+          "probability": 0.3562729060649872
+        },
+        {
+          "start": 35.86,
+          "end": 36.3,
+          "word": " reports",
+          "probability": 0.9928638935089111
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 37.23,
+      "end": 37.94,
+      "text": " because you want.",
+      "avg_logprob": -0.41917650644169296,
+      "no_speech_prob": 0.020088499411940575,
+      "words": [
+        {
+          "start": 37.23,
+          "end": 37.58,
+          "word": " because",
+          "probability": 0.47441473603248596
+        },
+        {
+          "start": 37.58,
+          "end": 37.76,
+          "word": " you",
+          "probability": 0.9909340143203735
+        },
+        {
+          "start": 37.76,
+          "end": 37.94,
+          "word": " want.",
+          "probability": 0.9362639784812927
+        }
+      ]
+    }
+  ],
+  "elapsed_s": 2.3475420475006104
+}

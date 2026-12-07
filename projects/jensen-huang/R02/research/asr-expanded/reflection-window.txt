@@ -1,0 +1,12 @@
+[00000.000 --> 00003.180] Sir, please, just one paragraph.
+[00003.820 --> 00004.540] Feel free.
+[00005.570 --> 00007.420] For over 30 years, I focused on NVIDIA
+[00007.420 --> 00009.680] on moving technology forward and growing the company.
+[00010.120 --> 00011.860] I've been devoted to engineering and building
+[00011.860 --> 00013.500] a world leading technology business
+[00013.830 --> 00016.800] and did not see clearly enough until recently
+[00017.480 --> 00019.000] NVIDIA's place in geopolitics.
+[00019.620 --> 00022.040] The company and I see it more clearly now.
+[00022.520 --> 00024.400] The methods China and others might employ
+[00024.400 --> 00026.580] to obtain restricted technology.
+[00026.580 --> 00029.980] We are taking steps to strengthen our prepared-
